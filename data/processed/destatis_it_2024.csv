@@ -1,0 +1,33 @@
+year,quarter,buyer_level_code,buyer_level,cpv_division,cpv_label,cpv_mentions,quality_flag
+2024,Q1,AG-B,Federal authorities,48,Software packages and information systems,165,e
+2024,Q1,AG-B,Federal authorities,72,"IT services: consulting, software, Internet and support",244,e
+2024,Q1,AG-K,Municipal authorities,48,Software packages and information systems,485,e
+2024,Q1,AG-K,Municipal authorities,72,"IT services: consulting, software, Internet and support",353,e
+2024,Q1,AG-L,State (Länder) authorities,48,Software packages and information systems,438,e
+2024,Q1,AG-L,State (Länder) authorities,72,"IT services: consulting, software, Internet and support",591,e
+2024,Q1,AG-X,Other contracting authorities,48,Software packages and information systems,151,e
+2024,Q1,AG-X,Other contracting authorities,72,"IT services: consulting, software, Internet and support",198,e
+2024,Q2,AG-B,Federal authorities,48,Software packages and information systems,201,e
+2024,Q2,AG-B,Federal authorities,72,"IT services: consulting, software, Internet and support",255,e
+2024,Q2,AG-K,Municipal authorities,48,Software packages and information systems,613,e
+2024,Q2,AG-K,Municipal authorities,72,"IT services: consulting, software, Internet and support",365,e
+2024,Q2,AG-L,State (Länder) authorities,48,Software packages and information systems,559,e
+2024,Q2,AG-L,State (Länder) authorities,72,"IT services: consulting, software, Internet and support",657,e
+2024,Q2,AG-X,Other contracting authorities,48,Software packages and information systems,134,e
+2024,Q2,AG-X,Other contracting authorities,72,"IT services: consulting, software, Internet and support",223,e
+2024,Q3,AG-B,Federal authorities,48,Software packages and information systems,227,e
+2024,Q3,AG-B,Federal authorities,72,"IT services: consulting, software, Internet and support",358,e
+2024,Q3,AG-K,Municipal authorities,48,Software packages and information systems,616,e
+2024,Q3,AG-K,Municipal authorities,72,"IT services: consulting, software, Internet and support",400,e
+2024,Q3,AG-L,State (Länder) authorities,48,Software packages and information systems,670,e
+2024,Q3,AG-L,State (Länder) authorities,72,"IT services: consulting, software, Internet and support",715,e
+2024,Q3,AG-X,Other contracting authorities,48,Software packages and information systems,136,e
+2024,Q3,AG-X,Other contracting authorities,72,"IT services: consulting, software, Internet and support",222,e
+2024,Q4,AG-B,Federal authorities,48,Software packages and information systems,312,e
+2024,Q4,AG-B,Federal authorities,72,"IT services: consulting, software, Internet and support",431,e
+2024,Q4,AG-K,Municipal authorities,48,Software packages and information systems,879,e
+2024,Q4,AG-K,Municipal authorities,72,"IT services: consulting, software, Internet and support",492,e
+2024,Q4,AG-L,State (Länder) authorities,48,Software packages and information systems,994,e
+2024,Q4,AG-L,State (Länder) authorities,72,"IT services: consulting, software, Internet and support",988,e
+2024,Q4,AG-X,Other contracting authorities,48,Software packages and information systems,315,e
+2024,Q4,AG-X,Other contracting authorities,72,"IT services: consulting, software, Internet and support",286,e
