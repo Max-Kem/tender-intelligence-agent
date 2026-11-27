@@ -1,0 +1,44 @@
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets/
+/governance/
+
+# Raw or restricted data
+data/raw/
+data/private/
+data/**/*.json
+data/**/*.csv
+data/**/*.xlsx
+data/**/*.zip
+*.parquet
+*.sqlite
+
+# Python caches and environments
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.venv/
+venv/
+env/
+ENV/
+pip-wheel-metadata/
+
+# Private course material and local working files
+course-material/
+course_material/
+private-course-material/
+private_course_material/
+Capstone_Intro_Deck*.pptx
+Eingefügter Text*.txt
+
+# OS/editor artifacts
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

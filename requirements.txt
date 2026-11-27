@@ -1,0 +1,2 @@
+# No Python dependencies are approved or required for repository initialization.
+# Add packages only when an implementation task establishes the need.
