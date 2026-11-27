@@ -12,7 +12,8 @@ data/raw/
 data/private/
 data/**/*.json
 data/**/*.csv
-!data/processed/destatis_it_2024.csv
+!data/processed/tender_demo.json
+!data/processed/ted_snapshot_metrics.csv
 data/**/*.xlsx
 data/**/*.zip
 *.parquet

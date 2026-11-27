@@ -51,3 +51,24 @@ All 32 selected source rows have quality flag `e`. Official statistical conventi
 - An award can be associated with multiple CPV divisions. Aggregating across divisions may double-count awards.
 - The dataset covers one reporting year only; it does not establish a trend or seasonality.
 - The output is an aggregate market-context dataset. It contains no individual notice text, bidder-level information, or evidence of a specific company's addressable market.
+
+## TED snapshot derivatives
+
+The local TED snapshot is dated **2026-11-27** and uses the query window beginning **2026-10-28**. `scripts/prepare_ted.py` reads only the local `raw/summary.json`, `raw/TED_review_sample.json`, and `raw/TED_IT_sector_overview.json` files. It makes no network requests. The full snapshot and automated candidate dataset remain ignored by Git. Only the aggregate metrics CSV and the reviewed limited-scope fixture are explicitly allowlisted.
+
+- `processed/ted_snapshot.json` — normalized, deduplicated notices with field-level source paths, status distinctions, retained conflicts, and deadline dates classified relative to the snapshot date.
+- `processed/ted_snapshot_metrics.csv` — query counts and field-completeness counts with populations, sample sizes, sources, and limitations.
+- `processed/ted_poc_candidates.json` — candidate-screening result and rejected near-matches; it contains no AI qualification.
+- `processed/tender_demo.json` — the approved minimized `825498-2026` excerpt for limited Round 1 POC use; it does not grant publication approval.
+
+Reproduce the outputs from the repository root with:
+
+```powershell
+python scripts/prepare_ted.py
+```
+
+The two notice extracts contain 34 records and 31 unique notice IDs after deduplication (three IDs overlap). Upstream summary coverage and fields retained in the flattened IT extract are reported separately. In particular, the summary reports selection criteria for 22/25 upstream IT sample records, while the IT overview file does not contain that field; the detailed review extract contributes criteria for three IT notices. Missing, null/unknown, and not-retained fields remain distinguishable. No publication dates are inferred.
+
+Contact fields and unneeded metadata are excluded. Links embedded in retained free text are removed; recognizable email, phone, tax/financial identifier, and contact-name patterns are redacted. Automated redaction is not privacy clearance. Raw TED data and derived notice text remain pending human privacy and reuse review. See [`ted_data_quality.md`](ted_data_quality.md) for measured checks, discrepancies, candidate limitations, and the official [TED legal notice and reuse policy](https://ted.europa.eu/en/legal-notice).
+
+The minimized `processed/tender_demo.json` excerpt for notice `825498-2026` is approved for limited Round 1 POC use. R1 and R2 are notice-level service-scope statements, not eligibility criteria. This approval does not authorize public release; final publication approval remains pending human review.

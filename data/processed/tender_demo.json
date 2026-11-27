@@ -1,0 +1,107 @@
+{
+  "fixture_status": "approved_for_limited_round1_poc_use",
+  "publication_approval": "pending_human_review",
+  "demonstration_use_case": "UC-02 AI Tender Qualification",
+  "qualification_performed": false,
+  "formal_eligibility_assessment": "not_performed",
+  "notice": {
+    "notice_id": "825498-2026",
+    "source_provenance": [
+      {
+        "source_file": "TED_IT_sector_overview.json",
+        "source_path": "TED_IT_sector_overview.json[2].publication_number"
+      },
+      {
+        "source_file": "TED_review_sample.json",
+        "source_path": "TED_review_sample.json.TED_IT.json[2].publication-number"
+      }
+    ],
+    "description": "The notice seeks maintenance and support for three database-based web applications. App-specific detail is referred to in tender documents that are not included in the local excerpt.",
+    "description_language": "English paraphrase of the German source excerpt",
+    "description_provenance": [
+      {
+        "source_file": "TED_IT_sector_overview.json",
+        "source_path": "TED_IT_sector_overview.json[2].description"
+      },
+      {
+        "source_file": "TED_review_sample.json",
+        "source_path": "TED_review_sample.json.TED_IT.json[2].description-proc.deu"
+      }
+    ]
+  },
+  "service_scope_statements": [
+    {
+      "statement_id": "R1",
+      "statement_type": "service_scope",
+      "text": "Provide maintenance and support for database-based web applications.",
+      "scope": "Notice-level service scope stated in the procedure description.",
+      "source_provenance": [
+        {
+          "source_file": "TED_IT_sector_overview.json",
+          "source_path": "TED_IT_sector_overview.json[2].description"
+        },
+        {
+          "source_file": "TED_review_sample.json",
+          "source_path": "TED_review_sample.json.TED_IT.json[2].description-proc.deu"
+        }
+      ]
+    },
+    {
+      "statement_id": "R2",
+      "statement_type": "service_scope",
+      "text": "The stated service covers three database-based web applications.",
+      "scope": "Notice-level summary only; no individual application is mapped to a lot.",
+      "source_provenance": [
+        {
+          "source_file": "TED_IT_sector_overview.json",
+          "source_path": "TED_IT_sector_overview.json[2].title"
+        },
+        {
+          "source_file": "TED_IT_sector_overview.json",
+          "source_path": "TED_IT_sector_overview.json[2].description"
+        },
+        {
+          "source_file": "TED_review_sample.json",
+          "source_path": "TED_review_sample.json.TED_IT.json[2].title-proc.deu"
+        }
+      ]
+    }
+  ],
+  "selection_criteria": {
+    "included": [],
+    "omission_reason": "Selection-criteria text is present in the detailed extract, but its lot association cannot be established from the available fields. No array-order mapping is inferred."
+  },
+  "deadline": {
+    "value": "2027-01-12",
+    "calendar_date": "2027-01-12",
+    "status_at_snapshot": "after_snapshot",
+    "snapshot_date": "2026-11-27",
+    "time_of_day": "unknown; source value is date-only",
+    "observed_occurrences": 3,
+    "lot_association": "unknown; repeated values are not mapped to lots",
+    "source_provenance": [
+      {
+        "source_file": "TED_IT_sector_overview.json",
+        "source_path": "TED_IT_sector_overview.json[2].deadline"
+      },
+      {
+        "source_file": "TED_review_sample.json",
+        "source_path": "TED_review_sample.json.TED_IT.json[2].deadline-receipt-tender-date-lot"
+      }
+    ],
+    "current_procedure_availability": "unknown"
+  },
+  "known_limitations": [
+    "This is a minimized notice excerpt, not the complete tender package; referenced tender documents are not included.",
+    "The detailed review extract contains multiple lot-description items but no explicit lot identifiers. No criterion-to-lot or deadline-to-lot relationship is asserted.",
+    "App-specific technical requirements, service levels, acceptance conditions, and complete selection criteria are unknown in this excerpt.",
+    "The deadline is future relative to the 2026-11-27 snapshot only; current availability is unknown.",
+    "This fixture does not determine eligibility, completeness, or whether Teuto Business Systems should bid. Human review is required."
+  ],
+  "privacy_review": {
+    "included_fields": "Notice ID, service description, limited scope statements, deadline, and field provenance only.",
+    "excluded": "Contact data, external links, and lot-specific criteria with uncertain scope.",
+    "automated_pattern_check": "No email, phone, URL, tax identifier, or named-contact pattern was detected in the selected sanitized excerpt.",
+    "residual_review": "Manual privacy and publication review remains required."
+  }
+}
