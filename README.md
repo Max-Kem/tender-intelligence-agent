@@ -1,6 +1,6 @@
 # AI Tender & Opportunity Intelligence Agent
 
-An Ironhack AI Consulting Capstone exploring transparent, human-reviewed tender qualification for the fictional Nexora Software Solutions GmbH. Company details and discovery pain points are synthetic assumptions; research findings and implementation evidence remain pending.
+An Ironhack AI Consulting Capstone exploring transparent, human-reviewed tender qualification for the fictional Teuto Business Systems GmbH (Teuto Business Systems). Company details and discovery pain points are synthetic assumptions; research findings and implementation evidence remain pending.
 
 ## Status
 
