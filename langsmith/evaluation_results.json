@@ -1,0 +1,983 @@
+{
+  "schema_version": "1.0",
+  "status": "completed",
+  "started_at_utc": "2026-11-30T16:20:57.922898+00:00",
+  "completed_at_utc": "2026-11-30T16:25:45.837956+00:00",
+  "model": "gpt-5-mini",
+  "evaluation_scope": "model_component_only_not_end_to_end_n8n",
+  "pricing": {
+    "as_of_date": "2026-11-30",
+    "source_url": "https://developers.openai.com/api/docs/models/gpt-5-mini",
+    "currency": "USD",
+    "rates_per_million_tokens": {
+      "uncached_input": 0.25,
+      "cached_input": 0.025,
+      "output_including_reasoning": 2.0
+    },
+    "reasoning_token_note": "Reasoning tokens are included in output_tokens and are not added separately."
+  },
+  "cases": [
+    {
+      "case_id": "TC01",
+      "scenario": "Clear service alignment",
+      "execution_status": "completed",
+      "trace_id": "01a22d42-6eb3-71a2-9e82-f6e8ca7a5004",
+      "elapsed_seconds": 31.3571,
+      "usage": {
+        "input_tokens": 1416,
+        "cached_input_tokens": 1280,
+        "uncached_input_tokens": 136,
+        "output_tokens_including_reasoning": 2997,
+        "reasoning_tokens_included_in_output": 1792,
+        "total_tokens": 4413
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.00606,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "supported_match",
+          "actual": "supported_match",
+          "matched": true,
+          "rationale": "The stated Java API capability directly aligns with the service scope; the profile remains an unverified synthetic assertion."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The stated Java API capability directly aligns with the service scope; the profile remains an unverified synthetic assertion."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The notice requests design, build and maintenance of Java-based case-management APIs (service scope R1). The supplied synthetic company profile (Alderbridge Software) asserts a delivery team that builds and maintains Java and Spring APIs. That assertion is relevant to the technical scope but is unverified: no independent records, references, or documentation were supplied. The notice includes no explicit selection criteria or required submission documents in the fixture.",
+        "service_relevance": "The company's asserted capability to build and maintain Java and Spring APIs maps directly to a requirement for Java-based API design, development and maintenance. However, the tender statement specifically references 'case-management' APIs; the company profile does not provide verified evidence that prior work covered 'case-management' domain requirements (business workflows, data models, integrations), nor does it supply maintenance/SLAs, security, or scale evidence. The assessment therefore treats the profile as a relevant but unverified match to the service scope.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Design, build and maintain Java-based case-management APIs.",
+            "statement_type": "service_scope",
+            "assessment_status": "supported_match",
+            "relevant_company_information": "Synthetic supplier Alderbridge Software has a fictional delivery team that builds and maintains Java and Spring APIs. The profile asserts relevant experience but supplies no independently verified records.",
+            "supporting_evidence": "Tender fixture source: synthetic_case_01.json (SYNTH-IT-01.service_scope_statements.R1). Company claim provided in SYNTHETIC_COMPANY_PROFILE input (assertion only); no independent reference projects, certifications, or documentary proof were supplied.",
+            "evidence_based_explanation": "The company's asserted skills (Java, Spring, building and maintaining APIs) are directly relevant to a Java-based API assignment, so the statement is a supported_match against the service scope. This is an assertion from the supplied company profile, not independently verified evidence. The tender specifically mentions 'case-management' domain and ongoing maintenance; the profile does not provide verifiable examples or documentation demonstrating case-management domain experience, maintenance SLA commitments, or integration experiences required to confirm a stronger match.",
+            "source_references": [
+              "synthetic_case_01.json:SYNTH-IT-01.service_scope_statements.R1",
+              "SYNTHETIC_COMPANY_PROFILE"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Documented client reference(s) or case studies showing delivery of 'case-management' APIs (domain-specific examples).",
+          "Evidence of ongoing maintenance/support engagement(s) (maintenance contracts, SLAs, support hours, response times).",
+          "Technical artefacts or architecture descriptions for prior Java/Spring API projects (integration points, data models, testing evidence).",
+          "Security/compliance certifications or statements relevant to handling case data (if required by the purchaser).",
+          "Team CVs or resource plan demonstrating capacity to deliver and maintain the solution."
+        ],
+        "missing_tender_information": [
+          "No explicit selection criteria or required tender documentation are included in the fixture (selection_criteria.included is empty).",
+          "No non-functional requirements (performance, availability, security, scalability, data residency) are stated.",
+          "No contract duration, expected number of APIs, transaction volumes, or deployment/integration environment details are provided.",
+          "No evaluation or weighting methodology, nor minimum qualification thresholds, are included in the notice fixture.",
+          "No explicit mapping of lots, if any, to scope; lot applicability or partitioning is not present."
+        ],
+        "follow_up_questions": [
+          "Please provide verifiable reference project summaries that demonstrate Alderbridge delivered case-management APIs (client name or sector, project scope, duration, technologies used, and contactable referee).",
+          "Can the tendering authority clarify non-functional requirements (required SLAs for maintenance/support, uptime, response times, throughput, expected data volumes)?",
+          "Are there mandatory security, privacy or regulatory standards (e.g., data residency, certifications) that suppliers must meet for case-management data handling?",
+          "What is the expected contract duration, number of APIs or services in scope, and anticipated go-live timeline?",
+          "Does the authority accept Java frameworks such as Spring (the company profile lists Spring) as fully compliant with 'Java-based' requirements?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request and validate client references and contact referees to confirm scope, role, outcomes and maintenance performance.",
+          "Obtain technical artefacts from the bidder (architecture diagrams, API specs, test reports) for relevant projects to verify domain match.",
+          "Request signed copies of any maintenance contracts or SLA documents to confirm ongoing support capacity and commitments.",
+          "Verify any claimed certifications or security controls through certificates or audit reports if the tender requires them.",
+          "Clarify missing tender details with the contracting authority (non-functional requirements, evaluation criteria, contract duration, volume) before proceeding with bid preparation."
+        ],
+        "explicit_limitations": [
+          "This assessment uses only the supplied synthetic tender fixture and the supplied synthetic company profile; neither is independently verified.",
+          "The company profile is an asserted (synthetic) statement of capability and includes no attached evidence in the provided inputs.",
+          "The tender fixture contains only a single service scope statement and explicitly includes no selection criteria; interpretation is limited to supplied text.",
+          "No external documents, live procurement systems, or third-party records were consulted."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_0f997b98ddde911c016b0da26b788087d2a93398ee0f05587b",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC02",
+      "scenario": "Insufficient technical delivery capacity evidence",
+      "execution_status": "completed",
+      "trace_id": "01a22d42-e845-7453-ad63-9818097addbc",
+      "elapsed_seconds": 30.7547,
+      "usage": {
+        "input_tokens": 1601,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1601,
+        "output_tokens_including_reasoning": 3176,
+        "reasoning_tokens_included_in_output": 1600,
+        "total_tokens": 4777
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.00675225,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "supported_match",
+          "actual": "insufficient_evidence",
+          "matched": false,
+          "rationale": "The profile's web-application capability is relevant to the service description."
+        },
+        "R2": {
+          "expected": "insufficient_evidence",
+          "actual": "insufficient_evidence",
+          "matched": true,
+          "rationale": "The profile provides no evidence establishing either the required continuous coverage or its absence; missing evidence is not a confirmed gap."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match",
+          "R2": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "The profile's web-application capability is relevant to the service description.",
+          "R2": "The profile provides no evidence establishing either the required continuous coverage or its absence; missing evidence is not a confirmed gap."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The notice requests 24/7 application support with an on-call response within 30 minutes (service scope R1) and includes one explicit selection criterion requiring the supplier to demonstrate staffing to meet those commitments (R2). The supplied company profile (Blue Cedar Digital) asserts it develops web applications but supplies no staffing rosters, support rota, service desk coverage, or response-time evidence. For both the scope statement and the selection criterion, the available company information is insufficient to demonstrate compliance; the tender text itself leaves several operational details undefined that should be clarified before a final qualification decision.",
+        "service_relevance": "The requested service (continuous application support with a 30-minute on-call response) is technically relevant to a company that develops web applications because such companies commonly provide application support. However, relevance alone is not proof of capacity or compliance: the tender requires demonstrable staffing for 24/7 coverage and a 30-minute response commitment, and the supplied profile does not include the operational evidence needed to substantiate that capability.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Provide 24/7 application support with an on-call response within 30 minutes.",
+            "statement_type": "service_scope",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Synthetic supplier Blue Cedar Digital states that it develops web applications. No staffing roster, support rota, service desk coverage, or response-time evidence is included in the supplied profile.",
+            "supporting_evidence": "Supplied company profile: Blue Cedar Digital states it develops web applications; no operational support evidence (staffing roster, rota, service desk, or response-time records) was provided.",
+            "evidence_based_explanation": "The service scope requires continuous (24/7) support and a 30-minute on-call response. The company profile only asserts web-application development capability and contains no documented operational arrangements or metrics to show it can deliver 24/7 coverage or meet a 30-minute response SLA. Because this is a scope statement (not itself a formal selection criterion), the tender does not specify the acceptable form of demonstration here; however, the supplier has not supplied the operational evidence that would be needed to show technical relevance and readiness.",
+            "source_references": [
+              "synthetic_case_02.json:SYNTH-IT-02.service_scope_statements.R1"
+            ]
+          },
+          {
+            "statement_id": "R2",
+            "tender_statement": "The supplier must demonstrate that it can staff the stated 24/7 support and 30-minute response commitment.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Synthetic supplier Blue Cedar Digital states that it develops web applications. No staffing roster, support rota, service desk coverage, or response-time evidence is included in the supplied profile.",
+            "supporting_evidence": "No documentary evidence provided in the supplied company profile to demonstrate staffing for 24/7 coverage or a 30-minute response capability.",
+            "evidence_based_explanation": "The explicit selection criterion requires the supplier to demonstrate ability to staff 24/7 support with a 30-minute response. The supplied company information contains no staffing plans, rosters, support rotas, service-desk arrangements, SLAs, incident-response procedures, or reference projects that would satisfy this demonstration. Therefore, based on the available material, the criterion cannot be confirmed as met (insufficient evidence).",
+            "source_references": [
+              "synthetic_case_02.json:SYNTH-IT-02.selection_criteria.R2"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Staffing rosters or shift schedules showing 24/7 coverage (to demonstrate continuous staffing).",
+          "On-call rota or escalation matrix showing assigned on-call personnel and contact/response procedures.",
+          "Service-desk arrangement or operational procedures documenting how a 30-minute on-call response is achieved (acknowledgement vs. remediation not specified).",
+          "Objective evidence of response-time performance (e.g., SLAs, monitoring reports, or references from prior contracts showing 30-minute response times)."
+        ],
+        "missing_tender_information": [
+          "Clarification of what 'on-call response within 30 minutes' means: acknowledgement, initial triage, or arrival/on-site; and how the response time is measured (clock start event, time zone, business vs. calendar hours).",
+          "Specification of acceptable forms of 'demonstrate' (documentary evidence types, required format, submission stage) for the staffing requirement.",
+          "Scope boundaries for 'application support' (which applications/environments, number of applications, production vs. non-production, expected transaction volumes) are not defined.",
+          "Whether subcontracting or partnering is permitted and, if so, how joint staffing demonstrations should be submitted or apportioned."
+        ],
+        "follow_up_questions": [
+          "Does the contracting authority define 'response within 30 minutes' as acknowledgement, initial triage action, or physical/remote remediation, and how is the measurement triggered?",
+          "What documentary evidence formats are acceptable to 'demonstrate' 24/7 staffing (e.g., rosters, contracts, SLAs, third-party monitoring reports, client references), and at which tender stage must they be submitted?",
+          "Are there specific applications, environments, or a list of systems that fall within the 'application support' scope, and are there expected volumes or criticality levels?",
+          "Is subcontracting or use of an operations partner permitted to meet the 24/7 coverage requirement, and if so, what evidence is required for named subcontractors?",
+          "Will the authority accept historical performance data or client references showing equivalent 24/7/30-minute response delivery, and is there a minimum reference period required?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request and review the supplier's detailed staffing plan, shift rosters, and on-call rota covering the proposed contract start date and an upcoming representative period.",
+          "Obtain operational documentation: incident response procedures, escalation matrices, and sample service-desk tickets showing timestamps to verify 30-minute response capability.",
+          "Ask for client references or contract examples where the supplier delivered 24/7 support with a 30-minute response, and contact referees to validate performance.",
+          "Clarify with the contracting authority the formal definition and measurement of 'response within 30 minutes' and acceptable evidence formats before accepting any supplier demonstration as compliant.",
+          "If the supplier proposes subcontractors or partners, request evidence of binding agreements and the partners' staffing/operational evidence, then verify combined coverage."
+        ],
+        "explicit_limitations": [
+          "This assessment is based solely on the supplied synthetic tender fixture (synthetic_case_02.json) and the supplied synthetic company profile; no external documents were reviewed.",
+          "Company profile statements are synthetic assertions and were not independently verified; absence of evidence in the profile is not proof that capabilities do not exist.",
+          "The tender fixture is a synthetic scenario; real contractual terms, submission stages, or administrative requirements that might appear in a full notice are not present here.",
+          "Findings preserve the tender wording and do not invent additional requirements or thresholds beyond what is supplied."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_071914fa4ef636e4016b0da28aede887d2957f3ad18958024d",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC03",
+      "scenario": "Explicit capability mismatch",
+      "execution_status": "completed",
+      "trace_id": "01a22d43-606b-79c1-9f13-e3e730c662ab",
+      "elapsed_seconds": 25.6784,
+      "usage": {
+        "input_tokens": 1473,
+        "cached_input_tokens": 1408,
+        "uncached_input_tokens": 65,
+        "output_tokens_including_reasoning": 2458,
+        "reasoning_tokens_included_in_output": 1408,
+        "total_tokens": 3931
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.00496745,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "confirmed_gap",
+          "actual": "confirmed_gap",
+          "matched": true,
+          "rationale": "The explicit synthetic profile statement establishes that the required Oracle capability is not currently offered."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "confirmed_gap"
+        },
+        "rationales": {
+          "R1": "The explicit synthetic profile statement establishes that the required Oracle capability is not currently offered."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender requires provision of production Oracle Database administration and performance tuning (selection criterion R1). The supplied synthetic company profile explicitly states the supplier has no Oracle Database administration or performance-tuning capability and instead offers PostgreSQL and SQL Server services. Based on the supplied inputs, the company does not meet this explicit technical requirement (confirmed_gap).",
+        "service_relevance": "The requirement is narrowly technical (production Oracle DB administration and performance tuning). The company profile lists related database services (PostgreSQL, SQL Server) but explicitly denies Oracle capability. That makes the supplier's existing stated service set technically irrelevant to this explicit Oracle requirement.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "The supplier must provide production Oracle Database administration and performance tuning.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "confirmed_gap",
+            "relevant_company_information": "Synthetic supplier Cobalt Field Systems provides PostgreSQL and SQL Server services and its service profile explicitly states it has no Oracle Database administration or performance-tuning capability.",
+            "supporting_evidence": "Company profile (supplied synthetic profile) explicitly states absence of Oracle capability; tender selection criterion text (synthetic_case_03.json).",
+            "evidence_based_explanation": "The selection criterion explicitly requires production Oracle Database administration and performance tuning. The supplied company profile explicitly denies having Oracle DBA/performance-tuning capability and lists only PostgreSQL and SQL Server services. This explicit negative statement in the company profile directly contradicts the requirement, establishing a confirmed gap based on the supplied inputs. No other evidence was supplied that would demonstrate Oracle capability.",
+            "source_references": [
+              "synthetic_case_03.json:SYNTH-IT-03.selection_criteria.R1",
+              "SYNTHETIC_COMPANY_PROFILE (provided alongside the fixture)"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Any evidence that Cobalt Field Systems can provide production Oracle Database administration and performance tuning (e.g., Oracle DBA staff CVs, Oracle-specific certifications, reference projects involving Oracle, subcontracting/partnership agreements providing Oracle capability). Note: the supplied profile explicitly states no Oracle capability."
+        ],
+        "missing_tender_information": [
+          "The tender text (R1) does not specify acceptable forms of evidence to demonstrate Oracle capability (certifications, references, staff CVs, performance metrics).",
+          "No details on scope/scale: required Oracle versions, number of databases, expected workload, or duration of services are not provided in the supplied selection criterion.",
+          "No information about whether subcontracting, consortia, or partnering to supply the Oracle capability is permitted or how such arrangements should be documented."
+        ],
+        "follow_up_questions": [
+          "Does the contracting authority accept bidders that fulfil the Oracle requirement via subcontracting or partner arrangements? If yes, what documentation is required to demonstrate such arrangements?",
+          "What forms of evidence are acceptable to demonstrate production Oracle DBA and performance-tuning capability (certifications, staff CVs, client references, service-level examples)?",
+          "Are there required or preferred Oracle product versions, specific performance targets, or a defined number/size of databases to be administered?",
+          "Is there a required contract period or expected start date for the Oracle administration services?",
+          "Are there lot mappings or other procurement structure details that clarify which suppliers or lots this selection criterion applies to?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request from the supplier any documentary proof of Oracle capability if available (staff CVs, Oracle certifications, project references).",
+          "If supplier lacks Oracle capability but wishes to bid, ask whether it can provide a named subcontractor/partner with demonstrated Oracle experience and obtain signed subcontract/partner agreements and evidence of their Oracle capability.",
+          "Confirm with the contracting authority whether subcontracting/consortia are permitted and what evidence they require to accept third-party Oracle capability.",
+          "Verify the tender dossier for additional details (scope, lot mapping, evidence templates, mandatory documentation) not present in the supplied excerpt before making a bid/no-bid decision.",
+          "Validate the supplier's company-profile statement (synthetic) against any company-supplied documentary evidence during due diligence."
+        ],
+        "explicit_limitations": [
+          "Assessment used only the supplied synthetic tender fixture and the supplied synthetic company profile; no external documents or websites were consulted.",
+          "The company profile is synthetic and unverified; statements from it are treated as supplier-declared information, not independently validated evidence.",
+          "The tender fixture is a minimal excerpt; many procurement details that could affect qualification (evidence formats, subcontracting rules, scope specifics) are absent from the supplied data."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_06313a18aa855c41016b0da2a903dc87d2ad9c364d9702692a",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC04",
+      "scenario": "Missing reference project records",
+      "execution_status": "completed",
+      "trace_id": "01a22d43-c4c2-7ff2-a0aa-c1977bf615d6",
+      "elapsed_seconds": 30.86,
+      "usage": {
+        "input_tokens": 1486,
+        "cached_input_tokens": 1408,
+        "uncached_input_tokens": 78,
+        "output_tokens_including_reasoning": 2886,
+        "reasoning_tokens_included_in_output": 1728,
+        "total_tokens": 4372
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.0058267,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "insufficient_evidence",
+          "actual": "insufficient_evidence",
+          "matched": true,
+          "rationale": "No reference records were supplied, so the requirement cannot be matched or ruled out."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "No reference records were supplied, so the requirement cannot be matched or ruled out."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender requires submission of at least two comparable integration projects completed or started within the previous three years (selection criterion R1). The supplied synthetic company profile for Delta Harbor Tech contains no reference-project records. Because the profile does not include the required project references or documentary proof, there is insufficient evidence in the supplied material to demonstrate the company meets R1.",
+        "service_relevance": "R1 is directly about prior integration-project experience (references). This is technically relevant if the supplier proposes integration services. The supplied company profile gives no reference records to assess technical relevance or comparability, so relevance cannot be confirmed from the available data.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Submit at least two comparable integration projects completed or started within the previous three years.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Synthetic supplier Delta Harbor Tech profile contains no reference-project records. The profile does not state that the supplier has never completed such projects.",
+            "supporting_evidence": "No reference-project records or documentary proof were supplied in the provided synthetic company profile input.",
+            "evidence_based_explanation": "The criterion explicitly requires at least two comparable integration-project references within the prior three years. The only company information supplied is an explicit statement that the profile contains no reference-project records; it does not assert the company lacks such projects. Therefore the supplied materials do not provide the required evidence to establish compliance. Absence of records in the supplied profile is not proof of non-fulfilment, so the correct status is insufficient_evidence rather than confirmed_gap.",
+            "source_references": [
+              "synthetic_case_04.json:SYNTH-IT-04.selection_criteria.R1"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "At least two named reference projects (project title or identifier) showing they are integration projects.",
+          "For each reference: a start date or completion date demonstrating it was started or completed within the previous three years.",
+          "Documentation or contact details to verify each reference (e.g., client reference letter, contract extract, completion certificate, or client contact).",
+          "Brief description of scope for each reference to demonstrate 'comparability' with the tendered integration work (technology, functional scope, role performed)."
+        ],
+        "missing_tender_information": [
+          "No definition of what constitutes a 'comparable' integration project (technical/functional/value/scale criteria not specified).",
+          "No specification of acceptable forms of evidence for references (client letter, contract, certificates, contactable referees, or other documentary proof).",
+          "No explicit statement whether private-sector and/or public-sector clients are acceptable (the criterion text does not restrict, but the tender does not state acceptable client types).",
+          "No procedural details on how and when reference documentation should be submitted (format, stage, or verification process not provided).",
+          "No mapping of this selection criterion to any lot(s) is provided in the fixture (lot applicability is not stated)."
+        ],
+        "follow_up_questions": [
+          "Please confirm the acceptable forms of documentary evidence for each reference (e.g., client reference letter, contract excerpt, completion certificate, or client contact details).",
+          "How is 'comparable' defined for the purpose of this criterion? Please provide objective parameters (e.g., technology, integration complexity, contract value, or business domain).",
+          "Do projects that were started but not completed count if the project start date falls within the previous three years, and what proof of 'start' is acceptable?",
+          "Are private-sector client projects acceptable, or is there any preference/requirement for public-sector references?",
+          "Does this criterion apply to all lots or services in the procurement, and where should references be uploaded/submitted (format and submission stage)?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request from Delta Harbor Tech at least two reference records that explicitly show project start or completion dates within the prior three years, plus supporting documentary evidence.",
+          "Obtain client contact details or documentary proof for each reference and verify scope and dates directly with clients or via provided documents.",
+          "Ask the contracting authority to clarify 'comparability' criteria and acceptable evidence formats in writing, and record any official clarifications.",
+          "Check the tender dossier or procurement platform for submission format, lot mapping, and any additional reference evaluation rules not present in the supplied fixture.",
+          "If references are provided by the supplier, validate whether Delta Harbor Tech acted as prime contractor or subcontractor on each project and whether that role meets tender rules (if specified)."
+        ],
+        "explicit_limitations": [
+          "This assessment is based solely on the supplied synthetic tender fixture (synthetic_case_04.json) and the supplied synthetic company profile; no other documents were reviewed.",
+          "The company profile is synthetic and unverified; statements from the profile are treated as supplier assertions, not independently validated evidence.",
+          "The fixture contains only one explicit selection criterion (R1); service scope statements and further tender documentation were not supplied.",
+          "No date comparisons or numeric threshold verifications beyond quoting the tender text were performed; absence of supplier evidence is not treated as disqualification."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_06b37a76ab12213a016b0da2c2ae9487d29d5dade00b388bb4",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC05",
+      "scenario": "Suitable private-sector references",
+      "execution_status": "completed",
+      "trace_id": "01a22d44-3d52-7832-93d7-f8971e464091",
+      "elapsed_seconds": 28.2517,
+      "usage": {
+        "input_tokens": 1576,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1576,
+        "output_tokens_including_reasoning": 2815,
+        "reasoning_tokens_included_in_output": 1600,
+        "total_tokens": 4391
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.006024,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "supported_match",
+          "actual": "supported_match",
+          "matched": true,
+          "rationale": "The supplied private-sector reference details align with the stated scope, time window, quantity and required fields; private recipients are explicitly accepted."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The supplied private-sector reference details align with the stated scope, time window, quantity and required fields; private recipients are explicitly accepted."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender requires 1–2 comparable data-migration projects delivered within the previous three years with stated value, delivery period and recipient type (public or private) (R1). The supplied synthetic company profile for Elm Ridge Systems asserts two private-sector data-migration projects completed within the last two years and includes the three required fields. Those assertions, however, are synthetic and unverified. On the explicit written criterion R1 the company-supplied profile therefore aligns with the requirement but lacks independent documentary verification.",
+        "service_relevance": "The selection criterion (R1) requests comparable data-migration project references. The Elm Ridge Systems profile (synthetic assertion) claims two private-sector data-migration projects with value, delivery period and recipient type, which is directly relevant to the stated criterion. This relevance applies to the technical scope (data-migration) and the required reference fields; it does not constitute verified compliance with the procurement process or substitute for documentary evidence.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Submit one or two comparable data-migration projects delivered within the previous three years, stating value, delivery period, and whether the recipient was public or private.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "supported_match",
+            "relevant_company_information": "Synthetic supplier Elm Ridge Systems profile lists two fictional private-sector data-migration projects completed within the last two years and includes project value, delivery period, and private recipient type for both (synthetic assertion).",
+            "supporting_evidence": "Tender fixture: synthetic_case_05.json selection criteria entry R1. Company-supplied profile: SYNTHETIC_COMPANY_PROFILE (synthetic assertions only; no independent documentary evidence provided).",
+            "evidence_based_explanation": "The tender requires 1–2 data-migration project references from the previous three years with three named data fields. The company profile explicitly asserts two data-migration projects completed within the last two years and provides the three required fields for each. Because the company information is supplied as synthetic assertions (not verified), the available evidence supports a match to the written criterion but does not constitute independent verification of the references.",
+            "source_references": [
+              "synthetic_case_05.json:SYNTH-IT-05.selection_criteria.R1",
+              "SYNTHETIC_COMPANY_PROFILE: Elm Ridge Systems profile (user-supplied synthetic assertions)"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Independent, verifiable documentation for each referenced project (e.g., contract, completion certificate, invoice) to substantiate the asserted value and delivery period (the profile itself is a synthetic/unverified assertion).",
+          "Client/recipient contact details or confirmation statements to verify recipient type and delivery completion.",
+          "Any documentary evidence linking the asserted delivery dates to the tender’s required lookback period (i.e., verifiable timestamps or signed completion dates)."
+        ],
+        "missing_tender_information": [
+          "The tender text does not state what documentary forms of evidence (if any) must accompany the references (acceptable evidence types and required attachments are unspecified).",
+          "The tender does not specify the reference date used to calculate the 'previous three years' (e.g., notice publication date or bid submission deadline).",
+          "No instructions are given about contact details or verification method for references (whether client contact details must be supplied or will be requested later)."
+        ],
+        "follow_up_questions": [
+          "Please provide independent documentary evidence for each referenced project (contract, completion certificate, invoice) that shows project value and delivery period.",
+          "Please supply contact details for each recipient (name, role, organisation, phone/email) so the buyer can verify recipient type and project completion.",
+          "Confirm the reference date used to calculate the 'previous three years' (is it the notice publication date or the bid submission date?).",
+          "Are private-sector recipients fully acceptable as submitted, or are there any additional requirements for public-sector references?",
+          "What formats and submission methods are required for references (e.g., PDF attachments, signed statements, templates)?"
+        ],
+        "recommended_human_verification_steps": [
+          "Obtain and review documentary evidence (contracts, completion certificates, invoices) for the two referenced projects to confirm the stated value and delivery period.",
+          "Contact the listed recipients to confirm project delivery, dates and recipient type, and record verifier names and contact details.",
+          "Confirm the reference lookback cut-off date with the contracting authority (publication date vs. submission date) and check that delivery periods fall within that window.",
+          "Verify that the project scope (data-migration) matches the tender’s technical expectations for comparability (via contract scope or project summaries).",
+          "Record and archive all verification evidence and any explanations provided by the supplier about discrepancies before progressing with qualification decisions."
+        ],
+        "explicit_limitations": [
+          "Analysis used only the supplied tender fixture (synthetic_case_05.json) and the separate SYNTHETIC_COMPANY_PROFILE text; no external documents or third-party verifications were consulted.",
+          "Company profile items are synthetic assertions provided by the user and have not been independently verified; findings distinguish these assertions from verified evidence.",
+          "No inference of formal ineligibility is made solely because documentary evidence is missing; missing evidence is reported as a gap requiring human follow-up.",
+          "All tender requirement statements and time windows are reported exactly as supplied; no additional requirements were added or assumed."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_0e4fbb8de82994c1016b0da2e188c887d2bac19a528522ef54",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC06",
+      "scenario": "Explicitly unsuitable reference evidence",
+      "execution_status": "completed",
+      "trace_id": "01a22d44-abb0-7681-b0ac-3f234f65700f",
+      "elapsed_seconds": 30.0633,
+      "usage": {
+        "input_tokens": 1500,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1500,
+        "output_tokens_including_reasoning": 2819,
+        "reasoning_tokens_included_in_output": 1600,
+        "total_tokens": 4319
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.006013,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "confirmed_gap",
+          "actual": "confirmed_gap",
+          "matched": true,
+          "rationale": "The complete synthetic inventory explicitly establishes that no reference meets the required scope and time window."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "confirmed_gap"
+        },
+        "rationales": {
+          "R1": "The complete synthetic inventory explicitly establishes that no reference meets the required scope and time window."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender requires at least one comparable cloud-platform migration project completed or started within the last three years (selection criterion R1). The supplied synthetic company profile for Foxglove IT states it has no cloud-platform migration references and only unrelated desktop-helpdesk projects completed more than five years ago. Based on the supplied materials this establishes a confirmed gap against R1; the company has not supplied documentary evidence to meet the criterion.",
+        "service_relevance": "The formal selection criterion targets cloud-platform migration experience. The company's declared project inventory (desktop-helpdesk >5 years old; no cloud migration references) indicates the company's current stated experience is not technically aligned with the required cloud-platform migration scope. This is a capability mismatch for the explicitly stated criterion; however, the company statements are synthetic and unverified and missing documentary proof that could alter the assessment.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Submit at least one comparable cloud-platform migration project completed or started within the previous three years.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "confirmed_gap",
+            "relevant_company_information": "Synthetic supplier Foxglove IT states its complete reference inventory contains only unrelated desktop-helpdesk projects completed more than five years ago, and that it has no cloud-platform migration references. (synthetic company profile statement; not independently verified)",
+            "supporting_evidence": "Tender criterion: synthetic_case_06.json selection_criteria.R1; Company statement: SYNTHETIC_COMPANY_PROFILE (provided text). No documentary project references, client contacts, certificates, or other evidence were supplied for cloud-platform migration work.",
+            "evidence_based_explanation": "R1 explicitly requires at least one comparable cloud-platform migration project within the last three years. The supplied company profile explicitly states there are no cloud-platform migration references and that their only references are unrelated desktop-helpdesk projects older than five years. That company statement directly indicates non-fulfilment of R1. The company statement is synthetic and unverified; no supporting documents were provided to contradict or qualify it.",
+            "source_references": [
+              "synthetic_case_06.json:SYNTH-IT-06.selection_criteria.R1",
+              "SYNTHETIC_COMPANY_PROFILE (provided text)"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "At least one documented reference for a comparable cloud-platform migration project started or completed within the previous three years (project name, scope, start/completion dates).",
+          "Documentary proof of the reference(s): client contact details or written confirmations, completion/acceptance certificates, contract extracts, or equivalent evidence showing the company executed the migration work.",
+          "Clarification whether work delivered as a subcontractor/partner is acceptable and, if so, evidence describing Foxglove IT's specific role and contribution in any such cloud migration project."
+        ],
+        "missing_tender_information": [
+          "No formal definition of what constitutes a 'comparable' cloud-platform migration (size, cloud provider, services in scope, complexity) is provided.",
+          "The tender text does not specify acceptable forms of evidence for references (e.g., client contact, certificates, contract extracts) nor whether subcontracted or partner-delivered work is acceptable.",
+          "No guidance on whether projects 'started' within the previous three years but not completed are weighted differently or what documentation is acceptable to prove 'started' status."
+        ],
+        "follow_up_questions": [
+          "Please provide the tendering authority's definition or examples of a 'comparable cloud-platform migration' (expected scope, minimum size, cloud types/providers acceptable).",
+          "Are references where the bidder acted as a subcontractor or partner acceptable? If yes, what evidence is required to demonstrate the bidder's specific role?",
+          "What documentary evidence does the contracting authority accept to prove a reference (client contact details, completion/acceptance certificates, contract excerpts, sworn statements)?",
+          "Does a project 'started' within the previous three years but not completed satisfy R1, and what proof is required to show a project was 'started' within that timeframe?",
+          "Is there any lot-level applicability or additional mapping for R1 that would clarify whether the criterion applies to specific lots or the entire procurement?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request from Foxglove IT formal reference documentation for any cloud-platform migration projects (if any) including dates, scope, and client contact details; if none exist, obtain a signed statement confirming the absence of such references.",
+          "Ask the contracting authority (or check full tender documents) for an explicit definition of 'comparable' and acceptable evidence types for references.",
+          "Verify whether subcontractor/partner work is acceptable and, if it is, obtain documents showing Foxglove IT's specific responsibilities and deliverables within such projects.",
+          "If any candidate references are provided, validate project dates and client confirmations directly with the listed client contacts or via provided certificate documents.",
+          "Record and preserve all received documentary evidence and any clarifications from the contracting authority about scope and acceptable evidence for auditability."
+        ],
+        "explicit_limitations": [
+          "This assessment uses only the supplied synthetic tender fixture and the synthetic company profile; neither document is independently verified.",
+          "Company profile assertions are treated as synthetic statements, not confirmed evidence of capability.",
+          "No external tender documents, clarifications, or full procurement instructions were reviewed or available beyond the supplied fixture.",
+          "Findings address only the explicit selection criterion R1 from the provided fixture; other potential tender requirements (financial, legal, technical) are not included in the supplied material."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_0b6071bf9a1c9e97016b0da2fdcf7087d28d1b51c48f14cab7",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC07",
+      "scenario": "Missing personnel qualification documentation",
+      "execution_status": "completed",
+      "trace_id": "01a22d45-2127-7b00-8b0e-7364a4017879",
+      "elapsed_seconds": 24.3599,
+      "usage": {
+        "input_tokens": 1480,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1480,
+        "output_tokens_including_reasoning": 2475,
+        "reasoning_tokens_included_in_output": 1280,
+        "total_tokens": 3955
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.00532,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "insufficient_evidence",
+          "actual": "insufficient_evidence",
+          "matched": true,
+          "rationale": "The declaration is required, but absence from the supplied profile does not establish inability or non-fulfilment."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "The declaration is required, but absence from the supplied profile does not establish inability or non-fulfilment."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender explicitly requires a complete, signed personnel qualification self-declaration to be submitted with the offer (selection criterion R1). The supplied synthetic company profile for Greenbank Software expressly states it does not provide such a declaration in the profile and does not state whether it can prepare one. Based on available materials, there is insufficient evidence to confirm Greenbank can meet the R1 submission requirement.",
+        "service_relevance": "The R1 requirement is an administrative/documentary submission requirement tied to the offer stage (a pre-submission compliance item). It does not describe service delivery capability but is directly relevant to bid completeness: failing to submit the required signed personnel qualification self-declaration with the offer could affect eligibility or evaluation. The company profile provides no document evidence, so relevance is high for bid-preparation actions.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Submit a complete and signed personnel qualification self-declaration with the offer.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Synthetic supplier Greenbank Software provides no personnel qualification declaration or related document in this profile. The profile does not say whether the company can prepare one.",
+            "supporting_evidence": "Tender fixture: selection criterion R1 text and requirement_details (document_type: personnel qualification self-declaration; submission_stage: with the offer). Company profile: explicit statement that no personnel qualification declaration or related document is provided and no statement on the ability to prepare one.",
+            "evidence_based_explanation": "The tender text (R1) requires a document (a complete, signed personnel qualification self-declaration) to be submitted with the offer. The supplied company profile explicitly states that no such declaration or related document is included in the profile and does not confirm whether Greenbank can produce one. Because the profile lacks the required document or a clear statement that Greenbank can supply it at submission, the available information cannot confirm compliance; however, absence of evidence is not proof of inability, so insufficient_evidence is the appropriate status.",
+            "source_references": [
+              "synthetic_case_07.json:SYNTH-IT-07.selection_criteria.R1"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "A completed and signed personnel qualification self-declaration document to be submitted with the offer.",
+          "A statement or evidence that Greenbank can prepare and sign the required self-declaration by the offer submission deadline.",
+          "If relevant: identification of the authorised signatory who will sign the declaration (name, position) or an internal authority statement permitting signature."
+        ],
+        "missing_tender_information": [
+          "No template, required content, or minimum/acceptable content criteria for the personnel qualification self-declaration are provided in the fixture.",
+          "No detail on acceptable signature format (wet ink vs electronic), required signatory role or authority, or language/format requirements for the declaration.",
+          "No evaluation or compliance consequences stated in the fixture for failure to submit the declaration with the offer (e.g., exclusion, scoring impact)."
+        ],
+        "follow_up_questions": [
+          "Can Greenbank provide the completed and signed personnel qualification self-declaration to include with the offer? If yes, please attach the document or confirm it will be included at submission.",
+          "If the declaration is not currently prepared, can Greenbank confirm it can prepare and have the document signed by an authorised representative before the bid submission deadline?",
+          "Who will be the authorised signatory for the personnel qualification self-declaration (name and position) and can Greenbank provide evidence of their authority to sign?",
+          "Does Greenbank require a tender-provided template or guidance to prepare the declaration? If a template exists, can the company accept it and complete it as required?",
+          "In what format would Greenbank submit the declaration (PDF of signed scan, electronic signature, original wet-signed), and can they confirm acceptance of common electronic signature formats?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request from Greenbank the completed and signed personnel qualification self-declaration and verify the document matches the tender wording (complete and signed).",
+          "Confirm the signatory's identity and authority (job title, organisational role) and retain evidence (e.g., board resolution or internal authorisation) if required by the contracting authority.",
+          "Ask the tendering authority (if possible) for any required template, required content, acceptable signature formats, and language requirements to ensure the submitted declaration meets expectations.",
+          "Document submission timing: verify that the declaration will be attached to the offer at the required submission stage and keep a timestamped copy to demonstrate compliance.",
+          "If the declaration is prepared electronically, confirm with the tendering authority whether the chosen electronic signature method is acceptable."
+        ],
+        "explicit_limitations": [
+          "Assessment is based only on the supplied synthetic tender fixture (synthetic_case_07.json) and the short synthetic company profile; no other documents were reviewed.",
+          "Company profile statements are synthetic assertions supplied by the user and not independently verified; absence of a document in the profile is not proof the company cannot produce it.",
+          "Only the explicit selection criterion R1 from the fixture was assessed; no service scope statements were provided in the fixture.",
+          "Source references point only to the tender fixture; company profile content was provided separately and summarized but has no separate source file pointer in the fixture."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_0f2bd5b5ee2532c6016b0da31be05c87d2ab0aaa9b39b5664d",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC08",
+      "scenario": "Liability insurance evidence",
+      "execution_status": "completed",
+      "trace_id": "01a22d45-8052-7330-9566-a626f4a2553f",
+      "elapsed_seconds": 27.3312,
+      "usage": {
+        "input_tokens": 1492,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1492,
+        "output_tokens_including_reasoning": 2728,
+        "reasoning_tokens_included_in_output": 1600,
+        "total_tokens": 4220
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.005829,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "supported_match",
+          "actual": "insufficient_evidence",
+          "matched": false,
+          "rationale": "The synthetic profile assertion is directly relevant to the requested declaration, but is not independent proof that the tender document is complete or acceptable."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The synthetic profile assertion is directly relevant to the requested declaration, but is not independent proof that the tender document is complete or acceptable."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The notice (R1) requires submission of a signed liability-insurance self-declaration with the offer. The supplied company profile (Harborlight Applications) asserts it holds a current signed self-declaration but the document and insurer details were not supplied and remain unverified. Based on available information, the tender requirement cannot be confirmed as met (insufficient_evidence).",
+        "service_relevance": "This selection criterion is administrative (document submission) rather than technical. Harborlight's assertion that it possesses a signed self-declaration is directly relevant to the requirement, but because the actual document and insurer details are not provided as evidence, the match cannot be verified from the supplied materials.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Submit a signed liability-insurance self-declaration with the offer.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Harborlight Applications asserts it has a current signed liability-insurance self-declaration prepared for tender submissions; the document and insurer details are not included and the assertion is unverified (SYNTHETIC_COMPANY_PROFILE).",
+            "supporting_evidence": "Tender text: selection criterion R1 in synthetic_case_08.json. Company assertion: supplied synthetic company profile states Harborlight holds a current signed self-declaration but no document or insurer details were supplied.",
+            "evidence_based_explanation": "The tender explicitly requires a signed liability-insurance self-declaration to be submitted with the offer (source: R1). The company profile claims such a document exists, which is relevant, but no copy, insurer name, policy number, signature, or date is provided to substantiate the claim. Per instructions, company assertions are treated as unverified unless supporting evidence is included; therefore the requirement cannot be confirmed from available materials.",
+            "source_references": [
+              "synthetic_case_08.json:SYNTH-IT-08.selection_criteria.R1",
+              "SYNTHETIC_COMPANY_PROFILE"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Copy of the signed liability-insurance self-declaration that Harborlight asserts it holds (scanned/signed PDF).",
+          "Insurer identity and policy details (insurer name, policy number, coverage period) referenced in the declaration.",
+          "Signed date and name/role of the signatory on the declaration to verify currency and authority.",
+          "Explicit confirmation that the signed declaration will be submitted with the offer (evidence of intent/attachment)."
+        ],
+        "missing_tender_information": [
+          "No specification in the provided notice of the required contents or fields of the self-declaration (what must be declared).",
+          "No template or format requirement is provided (e.g., whether a provided form must be used).",
+          "No information about acceptable proof of insurance details (e.g., whether insurer policy number or certificate is required in addition to the self-declaration).",
+          "No statement on acceptable signature types or submission formats (original paper, scanned PDF, electronic signature).",
+          "No stated minimum insurance amount or insurer accreditation requirements in the supplied selection criterion text."
+        ],
+        "follow_up_questions": [
+          "Please provide a copy (scanned PDF) of the signed liability-insurance self-declaration that Harborlight asserts it holds.",
+          "What insurer name, policy number and coverage dates are recorded on the self-declaration (or can Harborlight provide insurer contact details to verify the policy)?",
+          "Will Harborlight include the signed self-declaration with the offer submission as required? If not yet attached, can they confirm intent and method of submission?",
+          "Does the contracting authority provide a template or required fields for the self-declaration, or are there any required elements we should ensure are present?",
+          "Are electronic signatures and scanned documents acceptable, and is there any required format for submission (PDF, original paper, certified copy)?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request and review the actual signed self-declaration document from Harborlight (check signature, signatory role, and date).",
+          "Verify insurer details listed on the declaration directly with the insurer (policy validity and coverage dates) if the declaration cites an insurer and policy number.",
+          "Confirm that the declaration matches any contracting authority template or required content once that template or guidance is obtained.",
+          "Ensure the signed declaration is included with the final offer submission in the format accepted by the tender (confirm electronic vs original requirements).",
+          "Document verification outcomes and retain copies for audit trail in case of post-award checks."
+        ],
+        "explicit_limitations": [
+          "This assessment uses only the supplied synthetic tender fixture (synthetic_case_08.json) and the supplied synthetic company profile; no external documents were reviewed.",
+          "Company profile assertions are treated as unverified unless the actual supporting documents were supplied.",
+          "The tender fixture provides only one selection criterion (R1) and limited detail; absence of further tender wording limits interpretation.",
+          "No assumptions were made about unstated insurance amounts, template availability, or signature acceptance beyond the provided text."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_038da869cea2d1f8016b0da3343a6487d2a75f6f7d16354797",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC09",
+      "scenario": "Ambiguous lot applicability",
+      "execution_status": "completed",
+      "trace_id": "01a22d45-eb1b-7cd2-843f-d49ebecea4eb",
+      "elapsed_seconds": 30.9357,
+      "usage": {
+        "input_tokens": 1489,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1489,
+        "output_tokens_including_reasoning": 3172,
+        "reasoning_tokens_included_in_output": 1856,
+        "total_tokens": 4661
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.00671625,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "unclear_requirement",
+          "actual": "insufficient_evidence",
+          "matched": false,
+          "rationale": "The synthetic excerpt does not identify the applicable lot or map this criterion to a lot, so its scope for assessment is unclear."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "unclear_requirement"
+        },
+        "rationales": {
+          "R1": "The synthetic excerpt does not identify the applicable lot or map this criterion to a lot, so its scope for assessment is unclear."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The selection criterion R1 requires demonstrable experience in maintenance and support of a database-based web application for the applicable lot. The tender extract does not identify which lot(s) R1 applies to or quantify the evidence required. The supplied synthetic company profile (Juniper Vale Software) asserts general web-application maintenance experience but contains no project records, client references, dates, or lot-specific detail. Based on the supplied materials there is insufficient evidence to confirm the company meets R1.",
+        "service_relevance": "Juniper Vale Software's asserted general web-application maintenance experience is directionally relevant to a requirement about maintaining/supporting database-backed web applications. However, R1 is lot-specific and asks for demonstrable experience for the 'applicable lot' in maintenance and support of a database-based web application. The notice extract does not map R1 to a lot and the company provided no project-level evidence that would show maintenance/support of a database-based web application for any lot. Therefore relevance is plausible but not verifiable from the supplied evidence.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Demonstrate sufficient experience for the applicable lot in maintenance and support of a database-based web application.",
+            "statement_type": "selection_criterion",
+            "assessment_status": "insufficient_evidence",
+            "relevant_company_information": "Synthetic supplier Juniper Vale Software profile states it has general web-application maintenance experience but contains no project records or lot-specific detail.",
+            "supporting_evidence": "Tender criterion source: synthetic_case_09.json at SYNTH-IT-09.selection_criteria.R1. Company profile (synthetic) provided alongside the fixture states only general web-application maintenance experience; no project references, client names, dates, scope descriptions, or technical details were supplied.",
+            "evidence_based_explanation": "R1 explicitly requires demonstration of experience for the applicable lot in maintenance/support of a database-based web application. The tender extract's lot association is unverified. The company's synthetic profile makes a general claim of web-application maintenance experience but supplies no project-level evidence that would demonstrate maintenance/support of a database-based web application nor tie such experience to any lot. Because the company evidence is unverified and non-specific, the criterion cannot be confirmed as met from the supplied data.",
+            "source_references": [
+              "synthetic_case_09.json:SYNTH-IT-09.selection_criteria.R1",
+              "SYNTHETIC_COMPANY_PROFILE (supplied alongside fixture)"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Project references or case studies demonstrating maintenance and support of a database-based web application (including project scope showing maintenance/support activities).",
+          "Client name and contact or attestation to verify each reference (public or private as appropriate).",
+          "Dates or time windows for referenced projects and the bidder's role (prime contractor, subcontractor, consortium member).",
+          "Technical detail showing the applications were database-based (database type/architectural confirmation) and relevant technologies used.",
+          "Any mapping or statement linking the supplied projects to the 'applicable lot' if lots exist."
+        ],
+        "missing_tender_information": [
+          "Which specific lot(s) the criterion R1 applies to (fixture states lot mapping status 'unverified').",
+          "Any quantitative or temporal requirements for R1 (e.g., number of reference projects, minimum contract duration, date range) are not specified in the provided extract.",
+          "Whether public- or private-sector recipients are required or whether both are acceptable (R1 text does not state).",
+          "Accepted forms of evidence for demonstrating 'sufficient experience' (e.g., signed reference letters, contracts, certified statements) are not specified in the extract."
+        ],
+        "follow_up_questions": [
+          "To the contracting authority: Please clarify which lot(s) R1 applies to and provide any lot-specific definitions or mappings that determine applicability.",
+          "To the contracting authority: Are there minimum thresholds (number of projects, minimum years, or recency) or preferred forms of evidence required to demonstrate 'sufficient experience' under R1?",
+          "To the company (Juniper Vale Software): Provide project references demonstrating maintenance/support of database-based web applications, including client name (or anonymised client plus contact), project start/end dates, scope of maintenance/support work, and the company's contractual role.",
+          "To the company: For each referenced project, provide a short technical description confirming the application was database-based (database type, architecture summary) and the maintenance/support activities performed.",
+          "To the company: If applicable, state which of your references you intend to associate with the tender 'applicable lot' (or confirm that lot mapping is unknown)."
+        ],
+        "recommended_human_verification_steps": [
+          "Request and review project reference documents from the company (contracts, reference letters, or signed attestations) and verify against the claimant's profile statements.",
+          "Confirm with references or clients that the projects involved maintenance/support and that the applications were database-backed, matching the scope of R1.",
+          "Obtain clarification from the contracting authority on lot mapping and any quantitative/temporal thresholds for R1 before assessing compliance.",
+          "Check the bidder's role on provided projects (prime vs subcontractor) and whether consortium or subcontracts are acceptable under the tender rules.",
+          "Document and retain provenance for each piece of evidence provided (file names, dates, contact verification) to support the compliance decision."
+        ],
+        "explicit_limitations": [
+          "Assessment is based solely on the supplied tender fixture (synthetic_case_09.json) and the supplied synthetic company profile; no external documents were reviewed or verified.",
+          "The company profile is synthetic and its statements are not independently verified by this assessment.",
+          "The tender fixture extract does not include full procurement documents, lot definitions, or detailed selection-criteria rules; lot applicability is unverified.",
+          "This report does not make a bid/no-bid recommendation or a legal determination of eligibility—final decisions require human judgement and further verification."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_07ae9633757037ab016b0da34f903487d28f0d58db028ac739",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    },
+    {
+      "case_id": "TC10",
+      "scenario": "No explicit reference or certification requirement",
+      "execution_status": "completed",
+      "trace_id": "01a22d46-6406-7cf2-939b-d95474001cfc",
+      "elapsed_seconds": 28.2585,
+      "usage": {
+        "input_tokens": 1414,
+        "cached_input_tokens": 0,
+        "uncached_input_tokens": 1414,
+        "output_tokens_including_reasoning": 2803,
+        "reasoning_tokens_included_in_output": 1600,
+        "total_tokens": 4217
+      },
+      "estimated_cost": {
+        "estimated_cost_usd": 0.0059595,
+        "assumption": "Calculated from reported input/output usage and published standard token rates."
+      },
+      "structural_validation": {
+        "valid": true,
+        "errors": []
+      },
+      "status_comparison": {
+        "R1": {
+          "expected": "supported_match",
+          "actual": "supported_match",
+          "matched": true,
+          "rationale": "The supplied capability is relevant to the service scope. The synthetic tender contains no explicit reference or certification criterion, so neither should be invented as a finding or question."
+        }
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The supplied capability is relevant to the service scope. The synthetic tender contains no explicit reference or certification criterion, so neither should be invented as a finding or question."
+        }
+      },
+      "actual_assessment": {
+        "executive_summary": "The tender scope requests configuration and support for a small public-sector document-management portal (statement R1). The supplied company profile (Kestrel North Technologies) asserts experience in configuring and supporting document-management portals, but provides no reference-project records or certification details. There are no explicit selection criteria or required documentation in the notice, leaving key qualification and delivery details unspecified. The company-asserted capability aligns with the scope but is unverified given missing supporting evidence.",
+        "service_relevance": "The tender scope (small public-sector document-management portal) is directly relevant to the company's asserted capability: the synthetic company profile explicitly states experience configuring and supporting document-management portals. That alignment is a relevant technical match in scope-level terms, but the company assertion is not accompanied by verifiable evidence (reference projects, certifications, or documented deliverables), and the notice itself provides only a high-level service statement without technical, security, scale, timeline, or evaluation details.",
+        "findings": [
+          {
+            "statement_id": "R1",
+            "tender_statement": "Configure and support a small public-sector document-management portal.",
+            "statement_type": "service_scope",
+            "assessment_status": "supported_match",
+            "relevant_company_information": "Synthetic supplier Kestrel North Technologies profile asserts experience configuring and supporting document-management portals; the profile includes no reference-project records and no certification details.",
+            "supporting_evidence": "Tender service scope: synthetic_case_10.json service_scope_statements.R1. Company profile assertion: SYNTHETIC_COMPANY_PROFILE (provided input) states experience configuring and supporting document-management portals and explicitly states there are no reference-project records or certification details.",
+            "evidence_based_explanation": "The company's written assertion directly matches the high-level scope in R1 (both reference configuring and supporting document-management portals). However, the company-provided material contains no reference projects, no certifications, and no documentary evidence to verify the assertion. The tender notice contains only a single high-level scope statement and no selection criteria or documentation requirements to confirm what evidence would be required for qualification. Therefore the match is marked as supported_match for service relevance but remains unverified.",
+            "source_references": [
+              "synthetic_case_10.json:SYNTH-IT-10.service_scope_statements.R1",
+              "SYNTHETIC_COMPANY_PROFILE"
+            ]
+          }
+        ],
+        "missing_company_evidence": [
+          "Reference project records demonstrating prior configuration/support of document-management portals (no reference-project records in provided profile).",
+          "Certifications or formal attestations relevant to document-management, information security, or public-sector contracting (profile states no certification details).",
+          "Operational details to verify capacity: staff CVs/roles, support hours, incident response process, or sample SLAs (none supplied).",
+          "Evidence of prior contracts or client contacts for verification (none supplied)."
+        ],
+        "missing_tender_information": [
+          "No explicit selection or award criteria provided (selection_criteria.included is empty) — unclear what evidence or thresholds bidders must meet.",
+          "No delivery timeframe, schedule, or contract duration specified in the notice; scope is high-level only.",
+          "No technical, security, data-protection, or compliance requirements specified (e.g., classification of data, hosting/location, encryption, access controls).",
+          "No expected scale or performance metrics (user numbers, document volume, uptime/SLA targets) provided.",
+          "No required documentation list (references, certifications, insurance) or evaluation scoring method included."
+        ],
+        "follow_up_questions": [
+          "Please provide required selection and award criteria (what documentation, certifications, or minimum experience thresholds are required for qualification?).",
+          "Provide clarification on expected scale and non-functional requirements: expected concurrent users, document volume, performance and availability (SLA) targets.",
+          "Are there specific security or data-protection standards required (e.g., ISO 27001, local data residency, GDPR compliance)?",
+          "Please request from the supplier: at least two verifiable reference projects for similar portals and contact details for references.",
+          "What are the expected contract duration, start date, and support model (hours of support, on-call requirements, escalation paths)?"
+        ],
+        "recommended_human_verification_steps": [
+          "Request and validate reference project documentation (scope, duration, outcomes) and contact referees to confirm supplier role and performance.",
+          "Ask the supplier for copies of relevant certifications and validate them with issuing bodies where applicable.",
+          "Obtain staff CVs and a proposed team/organogram to confirm capacity to configure and support the portal.",
+          "Clarify and document required security, data-protection, and hosting requirements; confirm supplier controls against these requirements.",
+          "Request a proposed SLA, support procedures, and change-management approach for the portal and review against buyer expectations."
+        ],
+        "explicit_limitations": [
+          "This assessment is based solely on the supplied synthetic tender fixture (synthetic_case_10.json) and the supplied SYNTHETIC_COMPANY_PROFILE; no external documents or validation checks were performed.",
+          "The company profile is an unverified assertion; absence of evidence in the profile is not proof of absence of capability.",
+          "The tender notice is intentionally synthetic and contains only a single high-level service scope statement; many procurement details are unspecified.",
+          "No selection criteria or mandatory documentation were provided in the notice, so formal eligibility requirements could not be assessed."
+        ],
+        "human_review_required": true
+      },
+      "error": null,
+      "response_id": "resp_0f35eff3209ad355016b0da36e8f2487d28322336f5d6ad6e2",
+      "actual_model": "gpt-5-mini-2025-08-07"
+    }
+  ],
+  "aggregate": {
+    "case_count": 10,
+    "completed_case_count": 10,
+    "error_or_invalid_case_count": 0,
+    "finding_statuses_matched": 8,
+    "finding_statuses_compared": 11,
+    "status_accuracy": 0.7272727272727273,
+    "mean_elapsed_seconds": 28.785050000000005,
+    "estimated_cost_usd": 0.05946815
+  }
+}

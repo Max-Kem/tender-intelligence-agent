@@ -16,5 +16,5 @@ When available in the local workspace, `governance/CAPSTONE_PROJECT_CHARTER.md` 
 
 - Mark unfinished work as **Pending** and document what evidence is needed.
 - Keep documentation concise, in English, and trace claims to sources.
-- Never put credentials in Git. `.env.example` contains names only; actual secrets belong in an ignored local `.env`.
+- Never put credentials in Git. `.env.example` contains blank credential placeholders and non-secret configuration; actual secrets belong in an ignored local `.env`.
 - Before claiming completion, inspect the changed files and report actual verification results and blockers.

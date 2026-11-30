@@ -102,4 +102,4 @@ Open the Tableau view and read the three labeled sections from market context, t
 
 ## Screenshots
 
-No dashboard screenshots are included in the repository. Add screenshots only when captured from the actual published dashboard and reviewed; do not use mockups or fabricated views as evidence.
+The repository includes a static [dashboard screenshot](dashboard_screenshot.png) for reference. It is an illustrative snapshot and may not reflect the current live Tableau Public view; use the Tableau Public link above for the published dashboard.

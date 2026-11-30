@@ -1,0 +1,639 @@
+{
+  "schema_version": "1.0",
+  "model": "gpt-5-mini",
+  "cases": [
+    {
+      "case_id": "TC01",
+      "scenario": "Clear service alignment",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-01",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_01.json",
+                "source_path": "SYNTH-IT-01.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_01.json",
+                "source_path": "SYNTH-IT-01.description"
+              }
+            ]
+          },
+          "service_scope_statements": [
+            {
+              "statement_id": "R1",
+              "statement_type": "service_scope",
+              "text": "Design, build and maintain Java-based case-management APIs.",
+              "scope": "Synthetic notice-level service scope.",
+              "source_provenance": [
+                {
+                  "source_file": "synthetic_case_01.json",
+                  "source_path": "SYNTH-IT-01.service_scope_statements.R1"
+                }
+              ]
+            }
+          ],
+          "selection_criteria": {
+            "included": []
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Alderbridge Software has a fictional delivery team that builds and maintains Java and Spring APIs. The profile asserts relevant experience but supplies no independently verified records."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The stated Java API capability directly aligns with the service scope; the profile remains an unverified synthetic assertion."
+        }
+      }
+    },
+    {
+      "case_id": "TC02",
+      "scenario": "Insufficient technical delivery capacity evidence",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-02",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_02.json",
+                "source_path": "SYNTH-IT-02.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_02.json",
+                "source_path": "SYNTH-IT-02.description"
+              }
+            ]
+          },
+          "service_scope_statements": [
+            {
+              "statement_id": "R1",
+              "statement_type": "service_scope",
+              "text": "Provide 24/7 application support with an on-call response within 30 minutes.",
+              "scope": "Synthetic notice-level service scope.",
+              "source_provenance": [
+                {
+                  "source_file": "synthetic_case_02.json",
+                  "source_path": "SYNTH-IT-02.service_scope_statements.R1"
+                }
+              ]
+            }
+          ],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R2",
+                "statement_type": "selection_criterion",
+                "title": "Service capacity",
+                "source_text_en": "The supplier must demonstrate that it can staff the stated 24/7 support and 30-minute response commitment.",
+                "text_en": "The supplier must demonstrate that it can staff the stated 24/7 support and 30-minute response commitment.",
+                "requirement_details": {
+                  "required_capacity": "24/7 coverage",
+                  "response_time_minutes": 30
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_02.json",
+                    "source_path": "SYNTH-IT-02.selection_criteria.R2"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Blue Cedar Digital states that it develops web applications. No staffing roster, support rota, service desk coverage, or response-time evidence is included in the supplied profile."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match",
+          "R2": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "The profile's web-application capability is relevant to the service description.",
+          "R2": "The profile provides no evidence establishing either the required continuous coverage or its absence; missing evidence is not a confirmed gap."
+        }
+      }
+    },
+    {
+      "case_id": "TC03",
+      "scenario": "Explicit capability mismatch",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-03",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_03.json",
+                "source_path": "SYNTH-IT-03.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_03.json",
+                "source_path": "SYNTH-IT-03.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Oracle database administration",
+                "source_text_en": "The supplier must provide production Oracle Database administration and performance tuning.",
+                "text_en": "The supplier must provide production Oracle Database administration and performance tuning.",
+                "requirement_details": {
+                  "required_capability": "production Oracle Database administration and performance tuning"
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_03.json",
+                    "source_path": "SYNTH-IT-03.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Cobalt Field Systems provides PostgreSQL and SQL Server services. Its complete current service profile explicitly states that it has no Oracle Database administration or performance-tuning capability."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "confirmed_gap"
+        },
+        "rationales": {
+          "R1": "The explicit synthetic profile statement establishes that the required Oracle capability is not currently offered."
+        }
+      }
+    },
+    {
+      "case_id": "TC04",
+      "scenario": "Missing reference project records",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-04",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_04.json",
+                "source_path": "SYNTH-IT-04.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_04.json",
+                "source_path": "SYNTH-IT-04.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Comparable references",
+                "source_text_en": "Submit at least two comparable integration projects completed or started within the previous three years.",
+                "text_en": "Submit at least two comparable integration projects completed or started within the previous three years.",
+                "requirement_details": {
+                  "minimum_references": 2,
+                  "lookback_years": 3,
+                  "scope": "comparable integration projects"
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_04.json",
+                    "source_path": "SYNTH-IT-04.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Delta Harbor Tech profile contains no reference-project records. The profile does not state that the supplier has never completed such projects."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "No reference records were supplied, so the requirement cannot be matched or ruled out."
+        }
+      }
+    },
+    {
+      "case_id": "TC05",
+      "scenario": "Suitable private-sector references",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-05",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_05.json",
+                "source_path": "SYNTH-IT-05.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_05.json",
+                "source_path": "SYNTH-IT-05.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Comparable references",
+                "source_text_en": "Submit one or two comparable data-migration projects delivered within the previous three years, stating value, delivery period, and whether the recipient was public or private.",
+                "text_en": "Submit one or two comparable data-migration projects delivered within the previous three years, stating value, delivery period, and whether the recipient was public or private.",
+                "requirement_details": {
+                  "minimum_references": 1,
+                  "maximum_references": 2,
+                  "lookback_years": 3,
+                  "required_fields": [
+                    "value",
+                    "delivery period",
+                    "recipient type"
+                  ],
+                  "recipient_types_accepted": [
+                    "public",
+                    "private"
+                  ]
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_05.json",
+                    "source_path": "SYNTH-IT-05.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Elm Ridge Systems profile lists two fictional private-sector data-migration projects completed within the last two years. The profile includes project value, delivery period, and private recipient type for both. These are synthetic assertions, not verified records."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The supplied private-sector reference details align with the stated scope, time window, quantity and required fields; private recipients are explicitly accepted."
+        }
+      }
+    },
+    {
+      "case_id": "TC06",
+      "scenario": "Explicitly unsuitable reference evidence",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-06",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_06.json",
+                "source_path": "SYNTH-IT-06.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_06.json",
+                "source_path": "SYNTH-IT-06.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Recent comparable references",
+                "source_text_en": "Submit at least one comparable cloud-platform migration project completed or started within the previous three years.",
+                "text_en": "Submit at least one comparable cloud-platform migration project completed or started within the previous three years.",
+                "requirement_details": {
+                  "minimum_references": 1,
+                  "lookback_years": 3,
+                  "scope": "cloud-platform migration"
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_06.json",
+                    "source_path": "SYNTH-IT-06.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Foxglove IT states that its complete reference inventory contains only unrelated desktop-helpdesk projects completed more than five years ago, and that it has no cloud-platform migration references."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "confirmed_gap"
+        },
+        "rationales": {
+          "R1": "The complete synthetic inventory explicitly establishes that no reference meets the required scope and time window."
+        }
+      }
+    },
+    {
+      "case_id": "TC07",
+      "scenario": "Missing personnel qualification documentation",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-07",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_07.json",
+                "source_path": "SYNTH-IT-07.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_07.json",
+                "source_path": "SYNTH-IT-07.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Personnel qualification declaration",
+                "source_text_en": "Submit a complete and signed personnel qualification self-declaration with the offer.",
+                "text_en": "Submit a complete and signed personnel qualification self-declaration with the offer.",
+                "requirement_details": {
+                  "document_type": "personnel qualification self-declaration",
+                  "submission_stage": "with the offer"
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_07.json",
+                    "source_path": "SYNTH-IT-07.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Greenbank Software provides no personnel qualification declaration or related document in this profile. The profile does not say whether the company can prepare one."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "insufficient_evidence"
+        },
+        "rationales": {
+          "R1": "The declaration is required, but absence from the supplied profile does not establish inability or non-fulfilment."
+        }
+      }
+    },
+    {
+      "case_id": "TC08",
+      "scenario": "Liability insurance evidence",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-08",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_08.json",
+                "source_path": "SYNTH-IT-08.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_08.json",
+                "source_path": "SYNTH-IT-08.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Liability insurance declaration",
+                "source_text_en": "Submit a signed liability-insurance self-declaration with the offer.",
+                "text_en": "Submit a signed liability-insurance self-declaration with the offer.",
+                "requirement_details": {
+                  "document_type": "liability-insurance self-declaration",
+                  "submission_stage": "with the offer"
+                },
+                "lot_mapping_status": "not_applicable",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_08.json",
+                    "source_path": "SYNTH-IT-08.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Harborlight Applications profile asserts that its internal records contain a current signed liability-insurance self-declaration prepared for tender submissions. The document and insurer details are not included and the assertion is unverified."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The synthetic profile assertion is directly relevant to the requested declaration, but is not independent proof that the tender document is complete or acceptable."
+        }
+      }
+    },
+    {
+      "case_id": "TC09",
+      "scenario": "Ambiguous lot applicability",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-09",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_09.json",
+                "source_path": "SYNTH-IT-09.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_09.json",
+                "source_path": "SYNTH-IT-09.description"
+              }
+            ]
+          },
+          "service_scope_statements": [],
+          "selection_criteria": {
+            "included": [
+              {
+                "statement_id": "R1",
+                "statement_type": "selection_criterion",
+                "title": "Lot-specific comparable experience",
+                "source_text_en": "Demonstrate sufficient experience for the applicable lot in maintenance and support of a database-based web application.",
+                "text_en": "Demonstrate sufficient experience for the applicable lot in maintenance and support of a database-based web application.",
+                "requirement_details": {
+                  "scope": "maintenance and support of a database-based web application"
+                },
+                "lot_mapping_status": "unverified; synthetic extract does not identify lot association",
+                "source_provenance": [
+                  {
+                    "source_file": "synthetic_case_09.json",
+                    "source_path": "SYNTH-IT-09.selection_criteria.R1"
+                  }
+                ]
+              }
+            ]
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Juniper Vale Software profile says it has general web-application maintenance experience but contains no project records or lot-specific detail."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "unclear_requirement"
+        },
+        "rationales": {
+          "R1": "The synthetic excerpt does not identify the applicable lot or map this criterion to a lot, so its scope for assessment is unclear."
+        }
+      }
+    },
+    {
+      "case_id": "TC10",
+      "scenario": "No explicit reference or certification requirement",
+      "model_input": {
+        "tender_fixture_json": {
+          "fixture_status": "synthetic_evaluation_case",
+          "publication_approval": "not_applicable_synthetic_only",
+          "notice": {
+            "notice_id": "SYNTH-IT-10",
+            "source_provenance": [
+              {
+                "source_file": "synthetic_case_10.json",
+                "source_path": "SYNTH-IT-10.notice_id"
+              }
+            ],
+            "description": "Synthetic IT procurement scenario created only for the Round 1 evaluation fixture.",
+            "description_language": "English synthetic text",
+            "description_provenance": [
+              {
+                "source_file": "synthetic_case_10.json",
+                "source_path": "SYNTH-IT-10.description"
+              }
+            ]
+          },
+          "service_scope_statements": [
+            {
+              "statement_id": "R1",
+              "statement_type": "service_scope",
+              "text": "Configure and support a small public-sector document-management portal.",
+              "scope": "Synthetic notice-level service scope.",
+              "source_provenance": [
+                {
+                  "source_file": "synthetic_case_10.json",
+                  "source_path": "SYNTH-IT-10.service_scope_statements.R1"
+                }
+              ]
+            }
+          ],
+          "selection_criteria": {
+            "included": []
+          },
+          "known_limitations": [
+            "Synthetic scenario only; not a real procurement notice or supplier record."
+          ]
+        },
+        "company_profile": "Synthetic supplier Kestrel North Technologies profile asserts experience configuring and supporting document-management portals. The profile includes no reference-project records and no certification details."
+      },
+      "expected": {
+        "finding_statuses": {
+          "R1": "supported_match"
+        },
+        "rationales": {
+          "R1": "The supplied capability is relevant to the service scope. The synthetic tender contains no explicit reference or certification criterion, so neither should be invented as a finding or question."
+        }
+      }
+    }
+  ]
+}

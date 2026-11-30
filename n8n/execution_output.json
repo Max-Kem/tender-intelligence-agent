@@ -1,0 +1,277 @@
+[
+  {
+    "tender_identifier": "825498-2026",
+    "notice_source_provenance": [
+      {
+        "source_file": "TED_IT_sector_overview.json",
+        "source_path": "TED_IT_sector_overview.json[2].publication_number"
+      },
+      {
+        "source_file": "TED_review_sample.json",
+        "source_path": "TED_review_sample.json.TED_IT.json[2].publication-number"
+      }
+    ],
+    "statement_source_provenance": [
+      {
+        "statement_id": "R1",
+        "statement_type": "service_scope",
+        "source_provenance": [
+          {
+            "source_file": "TED_IT_sector_overview.json",
+            "source_path": "TED_IT_sector_overview.json[2].description"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].description-proc.deu"
+          }
+        ]
+      },
+      {
+        "statement_id": "R2",
+        "statement_type": "service_scope",
+        "source_provenance": [
+          {
+            "source_file": "TED_IT_sector_overview.json",
+            "source_path": "TED_IT_sector_overview.json[2].title"
+          },
+          {
+            "source_file": "TED_IT_sector_overview.json",
+            "source_path": "TED_IT_sector_overview.json[2].description"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].title-proc.deu"
+          }
+        ]
+      },
+      {
+        "statement_id": "R3",
+        "statement_type": "selection_criterion",
+        "source_provenance": [
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 0,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 3,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 6,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          }
+        ]
+      },
+      {
+        "statement_id": "R4",
+        "statement_type": "selection_criterion",
+        "source_provenance": [
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 1,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 4,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 7,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          }
+        ]
+      },
+      {
+        "statement_id": "R5",
+        "statement_type": "selection_criterion",
+        "source_provenance": [
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 2,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 5,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          },
+          {
+            "source_file": "TED_review_sample.json",
+            "source_path": "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "source_item_index": 8,
+            "index_note": "source order only; no cross-field or lot mapping implied"
+          }
+        ]
+      }
+    ],
+    "deadline_information": {
+      "value": "2027-01-12",
+      "calendar_date": "2027-01-12",
+      "time_of_day": "unknown; source value is date-only",
+      "snapshot_date": "2026-11-27",
+      "status_at_snapshot": "after_snapshot",
+      "current_procedure_availability": "unknown",
+      "source_provenance": [
+        {
+          "source_file": "TED_IT_sector_overview.json",
+          "source_path": "TED_IT_sector_overview.json[2].deadline"
+        },
+        {
+          "source_file": "TED_review_sample.json",
+          "source_path": "TED_review_sample.json.TED_IT.json[2].deadline-receipt-tender-date-lot"
+        }
+      ]
+    },
+    "deterministic_checks": {
+      "deadline_relative_to_snapshot": {
+        "date": "2027-01-12",
+        "snapshot_date": "2026-11-27",
+        "status": "after_snapshot",
+        "availability": "unknown"
+      },
+      "reference_thresholds": [
+        {
+          "statement_id": "R3",
+          "minimum_references": 1,
+          "maximum_references": 3,
+          "service_lookback_years": 3,
+          "status": "unresolved_missing_company_reference_records"
+        }
+      ]
+    },
+    "fixture_limitations": [
+      "This is a minimized notice excerpt, not the complete tender package; referenced tender documents are not included.",
+      "The detailed review extract contains multiple lot-description items but no explicit lot identifiers. No criterion-to-lot or deadline-to-lot relationship is asserted.",
+      "The nine raw selection-criteria entries contain three exact criteria repeated three times each. Exact criterion-to-lot associations remain unverified; repetition and source order do not establish lot mapping.",
+      "No statement requires one bidder or one reference project to cover all three notice-level applications.",
+      "App-specific technical requirements, service levels, acceptance conditions, and further selection information are unknown in this excerpt.",
+      "The deadline is future relative to the 2026-11-27 snapshot only; current availability is unknown.",
+      "This fixture does not determine eligibility, completeness, or whether Teuto Business Systems should bid. Human review is required."
+    ],
+    "model_metadata": {},
+    "human_review_required": true,
+    "execution_status": "assessment_ready_for_human_review",
+    "assessment": {
+      "executive_summary": "The notice requests maintenance and support for three database-based web applications and explicitly requires (a) 1–3 comparable references from the last 3 years with specific fields, (b) a personnel-qualification self-declaration (text form, §126b BGB) with the offer, and (c) a liability-insurance self-declaration (text form, §126b BGB) with the offer. Teuto Business Systems' synthetic profile asserts software maintenance and database-backed application experience, which aligns with the notice service scope, but the profile does not supply the required reference records or the required self-declaration documents. Several tender details (lot mapping, app-level technical requirements, deadline time-of-day, insurance coverage amounts) are missing from the excerpt and must be clarified. Human verification is required before any bid decision.",
+      "service_relevance": "Teuto Business Systems' declared services (software maintenance and enhancement; database-backed business applications) are directly relevant to the notice-level scope of maintenance and support for database-based web applications. However, the fixture does not include application-specific technical requirements, service levels, or capacity expectations, and the company profile does not provide verified references, staffing or SLA commitments to confirm operational fit for three concurrent applications.",
+      "findings": [
+        {
+          "statement_id": "R1",
+          "tender_statement": "Provide maintenance and support for database-based web applications.",
+          "statement_type": "service_scope",
+          "assessment_status": "supported_match",
+          "relevant_company_information": "Synthetic profile states Teuto offers 'software maintenance and enhancement' and 'database-backed business applications' (not verified).",
+          "supporting_evidence": "Synthetic company profile: services stated include custom software development; web and mobile applications; database-backed business applications; software maintenance and enhancement. No verified documentary evidence provided.",
+          "evidence_based_explanation": "The company's declared services align with the notice-level service scope. This is a profile assertion only and has not been independently verified; the fixture contains no application-specific technical requirements to test deeper compatibility.",
+          "source_references": [
+            "TED_IT_sector_overview.json[2].description",
+            "TED_review_sample.json.TED_IT.json[2].description-proc.deu"
+          ]
+        },
+        {
+          "statement_id": "R2",
+          "tender_statement": "The stated service covers three database-based web applications.",
+          "statement_type": "service_scope",
+          "assessment_status": "insufficient_evidence",
+          "relevant_company_information": "Synthetic profile lists company size (85 employees) and services but does not provide verified capacity, staffing plans, or historic workloads demonstrating ability to support exactly three applications concurrently (not verified).",
+          "supporting_evidence": "Synthetic company profile: Employees: 85; Annual revenue: EUR 9.2 million; services include maintenance of database-backed applications. No verified evidence about concurrent application support capacity or application-to-lot mappings.",
+          "evidence_based_explanation": "The notice defines the delivery quantity (three applications) but the excerpt provides no operational details (SLA, staffing, hours, per-application complexity). The company profile asserts relevant services and gives headcount, but that does not, by itself, establish capacity for the specific three-application scope; available data are insufficient to verify practical delivery capability.",
+          "source_references": [
+            "TED_IT_sector_overview.json[2].title",
+            "TED_IT_sector_overview.json[2].description",
+            "TED_review_sample.json.TED_IT.json[2].title-proc.deu"
+          ]
+        },
+        {
+          "statement_id": "R3",
+          "tender_statement": "Submit between one and three suitable references for comparable contracts previously performed or at least begun. List services delivered within the preceding three years and include contract value, service delivery date or period, and whether the recipient was public or private. The references must indicate technical and professional capability and demonstrate suitability to perform comparable maintenance, servicing, and support for the database-based web application by nature and scope for the applicable lot.",
+          "statement_type": "selection_criterion",
+          "assessment_status": "insufficient_evidence",
+          "relevant_company_information": "Synthetic profile: 'predominantly private-sector B2B customers, with some public-sector references but no detailed project evidence supplied.' This is an unverified assertion; no reference records were provided in the profile.",
+          "supporting_evidence": "Selection-criterion requirement fields shown in fixture; company profile explicitly states no detailed project evidence supplied.",
+          "evidence_based_explanation": "The tender requires 1–3 reference records with specified fields (value, date/period, public/private recipient) within a 3-year lookback. The synthetic profile mentions some public-sector references but contains no verifiable reference records or the specific fields required. Therefore, available information is insufficient to show compliance with this explicit selection criterion.",
+          "source_references": [
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu"
+          ]
+        },
+        {
+          "statement_id": "R4",
+          "tender_statement": "A complete and unambiguous personnel qualification self-declaration in text form pursuant to section 126b BGB must be submitted with the offer.",
+          "statement_type": "selection_criterion",
+          "assessment_status": "insufficient_evidence",
+          "relevant_company_information": "Synthetic profile does not include or reference a personnel-qualification self-declaration or verified personnel qualification records; absence of such a document is not proof of non-compliance but is an evidence gap.",
+          "supporting_evidence": "Fixture shows the requirement; company profile notes evidence boundaries and that no verified technical qualifications were supplied.",
+          "evidence_based_explanation": "The criterion is a document-submission requirement (with offer). The company profile does not supply the required completed self-declaration nor details about the personnel qualifications the declaration should cover, so there is insufficient evidence to determine compliance.",
+          "source_references": [
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu"
+          ]
+        },
+        {
+          "statement_id": "R5",
+          "tender_statement": "A complete and unambiguous liability insurance self-declaration in text form pursuant to section 126b BGB must be submitted with the offer.",
+          "statement_type": "selection_criterion",
+          "assessment_status": "insufficient_evidence",
+          "relevant_company_information": "Synthetic profile does not include a liability-insurance self-declaration or specify insurance coverage amounts/terms; the profile's evidence boundaries state no insurance details supplied.",
+          "supporting_evidence": "Fixture shows the requirement; company profile explicitly states 'no certifications, detailed reference projects, verified technical qualifications, staffing capacity, or verified service-level commitments are supplied.'",
+          "evidence_based_explanation": "The criterion requires submission of a specific self-declaration at tender submission. The company profile lacks this document and contains no insurance coverage details, so compliance cannot be confirmed from the supplied information.",
+          "source_references": [
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu",
+            "TED_review_sample.json.TED_IT.json[2].selection-criterion-description-lot.deu"
+          ]
+        }
+      ],
+      "missing_company_evidence": [
+        "For R3: 1–3 detailed reference records (within last 3 years) including contract value, service delivery date/period, and explicit public/private recipient designation; supporting documentation showing these references relate to maintenance/servicing/support of database-based web applications by nature and scope for the applicable lot(s).",
+        "For R4: completed personnel-qualification self-declaration in text form (pursuant to §126b BGB) to be submitted with the offer; if templates exist, the completed template(s) or signed declarations.",
+        "For R5: completed liability-insurance self-declaration in text form (pursuant to §126b BGB) to be submitted with the offer, and any evidence specifying insurance coverage amounts or terms if the contracting authority requires them in later tender documents.",
+        "Operational capacity evidence: staffing allocations, SLAs, or project plans demonstrating ability to maintain/support three database-based web applications concurrently (not explicitly requested by the retained criteria but relevant to R2 delivery quantity)."
+      ],
+      "missing_tender_information": [
+        "No explicit lot identifiers or criterion-to-lot mapping in the excerpt; it is unclear which selection criteria (and reference projects) apply to which lot(s), if any.",
+        "No application-level technical requirements, service levels, acceptance criteria, or scope-of-work details for the three web applications are included in the excerpt.",
+        "Deadline is date-only (2027-01-12) with unknown time-of-day and unknown submission method requirements in the excerpt.",
+        "No specification of minimum liability-insurance coverage amounts, policy terms, or acceptable evidence format beyond a self-declaration (the excerpt explicitly omits coverage amounts).",
+        "Unclear whether a single reference may cover multiple lots or whether references must be matched per lot; the excerpt explicitly states no lot mapping is inferred."
+      ],
+      "follow_up_questions": [
+        "Can the contracting authority provide the full tender dossier, including lot identifiers, lot-specific technical specifications, and any templates for the personnel-qualification and liability-insurance self-declarations?",
+        "Does each reference submitted need to be directly linked to a specific lot, or may references cover overall maintenance experience across multiple applications? (Clarify permitted mapping between references and lots.)",
+        "Are there minimum or preferred liability-insurance coverage amounts or policy terms the authority expects beyond the self-declaration? If so, please provide the required thresholds or acceptable alternatives.",
+        "What is the exact submission deadline time (time-of-day and timezone) and the permitted submission methods (electronic upload, email, postal submission)?",
+        "For references 'previously performed or at least begun', what supporting documentation is acceptable for 'begun' contracts (e.g., signed contract, proof of kickoff, partial delivery reports)?"
+      ],
+      "recommended_human_verification_steps": [
+        "Obtain and review the complete tender documents and any lot schedules to confirm lot mapping, per-lot requirements, technical specifications, SLAs, and allowed reference mappings.",
+        "Request and collect the company’s 1–3 detailed reference records matching the tender fields (value, delivery date/period, recipient public/private) and supporting documents that demonstrate maintenance/servicing scope.",
+        "Prepare the required personnel-qualification and liability-insurance self-declarations in text form (§126b BGB) and verify internal signatory authority and content completeness against any templates from the contracting authority.",
+        "Confirm operational capacity (staffing, working hours, response/repair processes) and produce a short capacity statement or plan showing how Teuto would cover maintenance for three applications, if requested by the contracting authority.",
+        "Clarify submission logistics and deadline time-of-day, and validate that any electronic signature or text-form requirements comply with §126b BGB for the intended submission method."
+      ],
+      "explicit_limitations": [
+        "This assessment uses only the supplied minimized notice excerpt and the synthetic company profile; no external documents or tender appendices were reviewed.",
+        "Company profile facts are synthetic scenario assumptions and are not independently verified evidence of capability, references, certifications, or financial/insurance status.",
+        "The notice excerpt omits full tender documents, app-specific technical requirements, lot identifiers, and some deadline details; such missing information limits qualification conclusions.",
+        "Findings distinguish declared company assertions from supplied tender requirements; missing evidence is not interpreted as proof of non-fulfilment.",
+        "No formal eligibility or bid/no-bid recommendation is provided; human review and verification are required before any procurement decision."
+      ],
+      "human_review_required": true
+    }
+  }
+]

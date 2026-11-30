@@ -1,6 +1,7 @@
 #!/usr/bin/env python3
 """Prepare a privacy-minimized, reproducible TED snapshot from local extracts."""
 
+import argparse
 import csv
 import datetime as dt
 import json
@@ -24,6 +25,7 @@ INPUTS = {
 OUTPUT_JSON = PROCESSED / "ted_snapshot.json"
 OUTPUT_METRICS = PROCESSED / "ted_snapshot_metrics.csv"
 OUTPUT_CANDIDATES = PROCESSED / "ted_poc_candidates.json"
+OUTPUT_TENDER_DEMO = PROCESSED / "tender_demo.json"
 METRIC_FIELDS = [
     "metric_id",
     "metric_label",
@@ -592,6 +594,228 @@ def source_counts(summary: dict[str, Any], review: dict[str, Any], overview: lis
     }
 
 
+def build_tender_demo_fixture(review: dict[str, Any], overview: list[Any]) -> dict[str, Any]:
+    """Build the reviewed, privacy-minimized UC-02 fixture from local TED extracts."""
+    notice_id = "825498-2026"
+    review_records = review.get("TED_IT.json")
+    if not isinstance(review_records, list):
+        stop("TED review extract has no TED_IT.json record list")
+    review_matches = [
+        (index, record)
+        for index, record in enumerate(review_records)
+        if isinstance(record, dict) and str(record.get("publication-number")) == notice_id
+    ]
+    overview_matches = [
+        (index, record)
+        for index, record in enumerate(overview)
+        if isinstance(record, dict) and str(record.get("publication_number")) == notice_id
+    ]
+    if len(review_matches) != 1 or len(overview_matches) != 1:
+        stop(f"expected one review and one IT overview record for notice {notice_id}")
+
+    review_index, review_record = review_matches[0]
+    overview_index, _ = overview_matches[0]
+    review_source = {
+        "file": "TED_review_sample.json",
+        "record_path": f"TED_review_sample.json.TED_IT.json[{review_index}]",
+    }
+    overview_source = {
+        "file": "TED_IT_sector_overview.json",
+        "record_path": f"TED_IT_sector_overview.json[{overview_index}]",
+    }
+
+    criterion_path = f"{review_source['record_path']}.selection-criterion-description-lot.deu"
+    raw_criteria = review_record.get("selection-criterion-description-lot", {}).get("deu")
+    if not isinstance(raw_criteria, list) or len(raw_criteria) != 9 or not all(isinstance(item, str) for item in raw_criteria):
+        stop("expected nine German selection-criteria entries for the reviewed notice")
+    exact_occurrences: dict[str, list[int]] = defaultdict(list)
+    for item_index, text in enumerate(raw_criteria):
+        exact_occurrences[text].append(item_index)
+    if len(exact_occurrences) != 3 or any(len(indices) != 3 for indices in exact_occurrences.values()):
+        stop("expected three exact criteria repeated three times each; refusing ambiguous deduplication")
+
+    criterion_specs = {
+        "references": {
+            "statement_id": "R3",
+            "title": "Comparable reference projects",
+            "text_en": "Submit between one and three suitable references for comparable contracts previously performed or at least begun. List services delivered within the preceding three years and include contract value, service delivery date or period, and whether the recipient was public or private. The references must indicate technical and professional capability and demonstrate suitability to perform comparable maintenance, servicing, and support for the database-based web application by nature and scope for the applicable lot.",
+            "requirement_details": {
+                "minimum_references": 1,
+                "maximum_references": 3,
+                "contract_must_be": ["previously performed", "or at least begun"],
+                "service_lookback_years": 3,
+                "required_reference_fields": ["contract value", "service delivery date or period", "public or private recipient"],
+                "recipient_types_accepted": ["public", "private"],
+                "comparable_service_scope": "Maintenance, servicing, and support for a database-based web application, by nature and scope for the applicable lot.",
+                "reference_evidence_available_in_company_profile": False,
+                "numeric_check_status": "unresolved_missing_company_reference_records",
+            },
+        },
+        "personnel": {
+            "statement_id": "R4",
+            "title": "Personnel qualification self-declaration",
+            "text_en": "A complete and unambiguous personnel qualification self-declaration in text form pursuant to section 126b BGB must be submitted with the offer.",
+            "requirement_details": {
+                "submission_stage": "with the offer",
+                "document_type": "self-declaration",
+                "must_be_complete_and_unambiguous": True,
+                "specific_personnel_qualifications": "not specified in the retained criterion text",
+            },
+        },
+        "insurance": {
+            "statement_id": "R5",
+            "title": "Liability insurance self-declaration",
+            "text_en": "A complete and unambiguous liability insurance self-declaration in text form pursuant to section 126b BGB must be submitted with the offer.",
+            "requirement_details": {
+                "submission_stage": "with the offer",
+                "document_type": "self-declaration",
+                "must_be_complete_and_unambiguous": True,
+                "coverage_amount_or_terms": "not specified in the retained criterion text",
+            },
+        },
+    }
+    privacy_counts: Counter[str] = Counter()
+    criteria = []
+    seen_ids = set()
+    for source_text, item_indices in exact_occurrences.items():
+        folded = source_text.casefold()
+        if "referenz" in folded:
+            category = "references"
+        elif "personalqualifikation" in folded or "personalqualfikation" in folded:
+            category = "personnel"
+        elif "haftpflicht" in folded:
+            category = "insurance"
+        else:
+            stop("encountered an unrecognized source selection criterion")
+        spec = criterion_specs[category]
+        if spec["statement_id"] in seen_ids:
+            stop("multiple distinct source criteria map to one statement type")
+        seen_ids.add(spec["statement_id"])
+        sanitized, redactions = clean_text(source_text)
+        privacy_counts.update(redactions)
+        if not sanitized:
+            stop(f"source criterion {spec['statement_id']} was empty after privacy filtering")
+        criteria.append(
+            {
+                "statement_id": spec["statement_id"],
+                "statement_type": "selection_criterion",
+                "title": spec["title"],
+                "source_text_de": sanitized,
+                "text_en": spec["text_en"],
+                "requirement_details": spec["requirement_details"],
+                "lot_mapping_status": "unverified; array positions are source provenance only",
+                "source_provenance": [
+                    provenance(review_source, criterion_path, item_index)
+                    for item_index in item_indices
+                ],
+            }
+        )
+    criteria.sort(key=lambda item: item["statement_id"])
+
+    title_path = f"{overview_source['record_path']}.title"
+    description_path = f"{overview_source['record_path']}.description"
+    review_title_path = f"{review_source['record_path']}.title-proc.deu"
+    review_description_path = f"{review_source['record_path']}.description-proc.deu"
+    if not overview_matches[0][1].get("title") or not overview_matches[0][1].get("description"):
+        stop("notice title or description is missing from the IT overview source")
+    if not review_record.get("title-proc", {}).get("deu") or not review_record.get("description-proc", {}).get("deu"):
+        stop("notice title or description is missing from the detailed review source")
+
+    raw_deadlines = review_record.get("deadline-receipt-tender-date-lot")
+    if not isinstance(raw_deadlines, list):
+        stop("notice deadline source is not a list")
+    parsed_deadlines = [parse_deadline(item) for item in raw_deadlines if isinstance(item, str)]
+    if len(parsed_deadlines) != 3 or any(item is None for item in parsed_deadlines):
+        stop("expected three parseable date-only deadline occurrences")
+    deadline_dates = {item[1] for item in parsed_deadlines if item is not None}
+    if len(deadline_dates) != 1:
+        stop("repeated deadline occurrences conflict; human review required")
+    deadline_date = next(iter(deadline_dates))
+    snapshot_status = "before_snapshot" if deadline_date < SNAPSHOT_DATE else "on_snapshot_date" if deadline_date == SNAPSHOT_DATE else "after_snapshot"
+    deadline = {
+        "value": deadline_date.isoformat(),
+        "calendar_date": deadline_date.isoformat(),
+        "status_at_snapshot": snapshot_status,
+        "snapshot_date": SNAPSHOT_DATE.isoformat(),
+        "time_of_day": "unknown; source value is date-only",
+        "observed_occurrences": len(parsed_deadlines),
+        "lot_association": "unknown; repeated values are not mapped to lots",
+        "source_provenance": [
+            provenance(overview_source, f"{overview_source['record_path']}.deadline"),
+            provenance(review_source, f"{review_source['record_path']}.deadline-receipt-tender-date-lot"),
+        ],
+        "current_procedure_availability": "unknown",
+    }
+    limitations = [
+        "This is a minimized notice excerpt, not the complete tender package; the complete original notice and referenced tender documents were not independently reviewed and are not included.",
+        "The detailed review extract contains multiple lot-description items but no explicit lot identifiers. No criterion-to-lot or deadline-to-lot relationship is asserted.",
+        "The nine raw selection-criteria entries contain three exact criteria repeated three times each. Exact criterion-to-lot associations remain unverified; repetition and source order do not establish lot mapping.",
+        "No statement requires one bidder or one reference project to cover all three notice-level applications.",
+        "App-specific technical requirements, service levels, acceptance conditions, and further selection information are unknown in this excerpt.",
+        "The deadline is future relative to the 2026-11-27 snapshot only; current availability is unknown.",
+        "This fixture does not determine eligibility, completeness, or whether Teuto Business Systems should bid. Human review is required.",
+    ]
+    return {
+        "fixture_status": "approved_for_limited_round1_poc_use",
+        "publication_approval": "approved_for_limited_publication",
+        "demonstration_use_case": "UC-02 AI Tender Qualification",
+        "qualification_performed": False,
+        "formal_eligibility_assessment": "not_performed",
+        "notice": {
+            "notice_id": notice_id,
+            "source_provenance": [
+                provenance(overview_source, f"{overview_source['record_path']}.publication_number"),
+                provenance(review_source, f"{review_source['record_path']}.publication-number"),
+            ],
+            "description": "The notice seeks maintenance and support for three database-based web applications. App-specific detail is referred to in tender documents that are not included in the local excerpt.",
+            "description_language": "English paraphrase of the German source excerpt",
+            "description_provenance": [
+                provenance(overview_source, description_path),
+                provenance(review_source, review_description_path),
+            ],
+        },
+        "service_scope_statements": [
+            {
+                "statement_id": "R1",
+                "statement_type": "service_scope",
+                "text": "Provide maintenance and support for database-based web applications.",
+                "scope": "Notice-level service scope stated in the procedure description.",
+                "source_provenance": [
+                    provenance(overview_source, description_path),
+                    provenance(review_source, review_description_path),
+                ],
+            },
+            {
+                "statement_id": "R2",
+                "statement_type": "service_scope",
+                "text": "The stated service covers three database-based web applications.",
+                "scope": "Notice-level delivery quantity only; it does not set the quantity of previous reference projects or require one reference to cover all three applications. No individual application is mapped to a lot.",
+                "source_provenance": [
+                    provenance(overview_source, title_path),
+                    provenance(overview_source, description_path),
+                    provenance(review_source, review_title_path),
+                ],
+            },
+        ],
+        "selection_criteria": {
+            "included": criteria,
+            "source_item_count": len(raw_criteria),
+            "unique_statement_count": len(criteria),
+            "deduplication": "Exact duplicate German criterion texts are represented once per statement; every original occurrence remains listed in source_provenance.",
+            "lot_mapping_status": "unverified; source positions are not lot identifiers",
+            "omission_reason": "The original minimized fixture excluded all selection-criteria text because the extract had ambiguous lot mapping. The reviewed criterion texts are now retained with their source provenance, but no lot association is inferred.",
+        },
+        "deadline": deadline,
+        "known_limitations": limitations,
+        "privacy_review": {
+            "included_fields": "Notice ID, sanitized description, R1/R2 service-scope statements, three deduplicated selection criteria with source wording and occurrence provenance, date-only deadline, and field provenance.",
+            "excluded": "Contact data, external links, and unsupported lot associations.",
+            "automated_pattern_check": f"The retained notice excerpt and criteria were scanned with the local privacy patterns; redactions applied to criterion text: {dict(sorted(privacy_counts.items())) or 'none'}.",
+            "residual_review": "The user approved publication of this reviewed minimized fixture and its derivatives on 2026-11-30. The complete original notice and referenced documents were not independently reviewed; deeper TED data and reuse review is planned before Round 2 live API integration.",
+        },
+    }
+
+
 def build_candidate_assessment(notices: list[dict[str, Any]]) -> dict[str, Any]:
     review = []
     for notice in notices:
@@ -734,7 +958,7 @@ def build_snapshot(summary: dict[str, Any], review: dict[str, Any], overview: li
             "Deadline status is relative only to 2026-11-27; it does not establish present availability.",
             "Lot identifiers are absent; no criterion-to-lot relationship is inferred from array order.",
             "Unresolved external-document dependencies and free-text privacy risks require human review.",
-            "TED reuse terms must be reviewed before publication; this prepared data is not cleared for publication.",
+            "The full normalized snapshot and candidate outputs remain subject to TED reuse review and are not cleared for publication; the separate minimized demo fixture and its identified derivatives were approved for limited publication on 2026-11-30.",
         ],
     }
     metrics = build_metrics(summary, overview, review, notices)
@@ -743,15 +967,34 @@ def build_snapshot(summary: dict[str, Any], review: dict[str, Any], overview: li
 
 
 def main() -> None:
+    parser = argparse.ArgumentParser(description="Prepare reproducible TED snapshot data from local extracts.")
+    parser.add_argument(
+        "--tender-demo-only",
+        action="store_true",
+        help="rebuild only the reviewed 825498-2026 demonstration fixture",
+    )
+    args = parser.parse_args()
+    if args.tender_demo_only:
+        review = read_json(INPUTS["review"])
+        overview = read_json(INPUTS["it"])
+        if not isinstance(review, dict) or not isinstance(overview, list):
+            stop("unexpected review or IT overview schema")
+        fixture = build_tender_demo_fixture(review, overview)
+        write_json(OUTPUT_TENDER_DEMO, fixture)
+        print(f"Wrote {OUTPUT_TENDER_DEMO.relative_to(ROOT)}")
+        return
+
     summary = read_json(INPUTS["summary"])
     review = read_json(INPUTS["review"])
     overview = read_json(INPUTS["it"])
     if not isinstance(summary, dict) or not isinstance(review, dict) or not isinstance(overview, list):
         stop("unexpected top-level input schema")
     snapshot, metrics, candidates = build_snapshot(summary, review, overview)
+    fixture = build_tender_demo_fixture(review, overview)
     write_json(OUTPUT_JSON, snapshot)
     write_metrics(metrics)
     write_json(OUTPUT_CANDIDATES, candidates)
+    write_json(OUTPUT_TENDER_DEMO, fixture)
     print(
         f"Prepared {snapshot['notice_count']} unique notices; "
         f"metrics={len(metrics)}; conflicts={len(snapshot['conflicts'])}; "
@@ -760,6 +1003,7 @@ def main() -> None:
     print(f"Wrote {OUTPUT_JSON.relative_to(ROOT)}")
     print(f"Wrote {OUTPUT_METRICS.relative_to(ROOT)}")
     print(f"Wrote {OUTPUT_CANDIDATES.relative_to(ROOT)}")
+    print(f"Wrote {OUTPUT_TENDER_DEMO.relative_to(ROOT)}")
 
 
 if __name__ == "__main__":

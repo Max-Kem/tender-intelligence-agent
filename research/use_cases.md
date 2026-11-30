@@ -2,7 +2,7 @@
 
 ## Client context and evidence
 
-Teuto Business Systems GmbH (short name: Teuto Business Systems) is a fictional German software services company with 85 employees and EUR 9.2 million annual revenue. Its assumed work includes custom software, web and mobile applications, database-backed systems, integration, and software maintenance. These company details and the proposed workflow are synthetic planning assumptions, not findings from client interviews (governance v1.1, §4; DEC-026).
+Teuto Business Systems GmbH (short name: Teuto Business Systems) is a fictional German software services company with 85 employees and EUR 9.2 million annual revenue. Its assumed work includes custom software, web and mobile applications, database-backed systems, integration, and software maintenance. These company details and the proposed workflow are synthetic planning assumptions, not findings from client interviews.
 
 The business problem is a discovery hypothesis: finding tenders, understanding requirements, and collecting comparable evidence may consume capacity and leave decision-makers with incomplete information. External studies support investigating these frictions, but do not establish that Teuto experiences them. KOINNO respondents reported search effort and difficulty finding references [S4]; an EU SME consultation reported burdens around bid preparation and documentation [S11]; a separate SME study reported difficulty understanding requirements and evidence [S12]. The samples are cross-sector or outside Germany and are not representative of this fictional company. See `sector_research.md` for methods and limitations.
 
@@ -50,7 +50,7 @@ The planned Round 1 demonstration is deliberately small: one sanitized notice ex
 
 ## Round 1 and Round 2 boundary
 
-Round 1 proposes only a minimal UC-02 proof of concept; UC-01 and UC-03 remain distinct use cases, not implemented components. The proposed Round 2 MVP is a broader end-to-end qualification workflow using a selected tender, a structured synthetic company profile and a small reference set, with source-linked findings, targeted questions and human reassessment. Neither workflow is claimed as implemented here. The Round 2 scope does not include autonomous bidding, binding certification, or a full tender platform (governance v1.1, §§6.1–6.2; DEC-017–DEC-018).
+Round 1 proposes only a minimal UC-02 proof of concept; UC-01 and UC-03 remain distinct use cases, not implemented components. The proposed Round 2 MVP is a broader end-to-end qualification workflow using a selected tender, a structured synthetic company profile and a small reference set, with source-linked findings, targeted questions and human reassessment. Neither workflow is claimed as implemented here. The Round 2 scope does not include autonomous bidding, binding certification, or a full tender platform.
 
 ## Sources
 

@@ -2,7 +2,7 @@
 
 ## Opportunity and risk register
 
-Benefits below are proposed hypotheses, not measured client outcomes. Teuto Business Systems GmbH is a fictional German software services company (85 employees; EUR 9.2 million annual revenue); its workflow, internal evidence and pain points are synthetic assumptions (governance v1.1, §4; DEC-026).
+Benefits below are proposed hypotheses, not measured client outcomes. Teuto Business Systems GmbH is a fictional German software services company (85 employees; EUR 9.2 million annual revenue); its workflow, internal evidence and pain points are synthetic assumptions.
 
 | Area | Opportunity and evidence | Material risk | Mitigation / decision rule |
 |---|---|---|---|
@@ -21,7 +21,7 @@ Benefits below are proposed hypotheses, not measured client outcomes. Teuto Busi
 - **Binding eligibility or compliance certification:** any status is decision support, not a legal or contractual determination.
 - **Automated bid submission:** no offer is submitted by the system; proposal preparation and submission remain outside scope.
 
-These exclusions are approved scope boundaries (governance v1.1, §6.2; DEC-014, DEC-017–DEC-018, DEC-025). This document is not a legal compliance audit or production-readiness claim.
+These exclusions are approved scope boundaries. This document is not a legal compliance audit or production-readiness claim.
 
 ## Transparency approach for Chleo
 
@@ -31,7 +31,7 @@ For every material UC-02 finding, show the tender source passage, the company ev
 
 The approved Round 1 fixture is only a minimized excerpt stating that maintenance and support covers three database-based web applications. Its R1 and R2 entries are service-scope statements, not formal eligibility criteria. No complete criteria set, lot mapping, qualification result, model accuracy, savings or client validation is claimed. The proposed minimal POC may illustrate interpretation of that bounded excerpt and explicit unknowns; it has not been represented here as an implemented capability.
 
-The proposed Round 2 MVP would add structured company evidence, a small reference set, source-linked requirement comparison, targeted questions and human reassessment. Repeated gap analysis for strategic planning is a longer-term possibility, not a feature of the limited Round 1 demonstration (governance v1.1, §§6.1–6.2).
+The proposed Round 2 MVP would add structured company evidence, a small reference set, source-linked requirement comparison, targeted questions and human reassessment. Repeated gap analysis for strategic planning is a longer-term possibility, not a feature of the limited Round 1 demonstration.
 
 ## Evidence sources
 
