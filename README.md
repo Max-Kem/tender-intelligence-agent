@@ -4,7 +4,7 @@ An Ironhack AI Consulting Capstone exploring transparent, human-reviewed tender 
 
 ## Status
 
-Repository initialization only. Round 1 research, dashboard, n8n proof of concept, LangSmith evidence, cost analysis, and instructor feedback decision are pending. No result or customer outcome is claimed here.
+Round 1 research and dashboard artifacts are available for review. The n8n proof of concept, LangSmith evidence, cost analysis, and instructor feedback decision remain pending. No validated customer outcome is claimed here.
 
 ## Project map
 
@@ -24,4 +24,4 @@ Use cited public evidence and clearly labeled synthetic assumptions. Do not pres
 
 ## Deliverables
 
-All unfinished deliverables are marked pending in their documentation. Tableau workbook/public link, screenshots, workflow, and test evidence will be added only when actually produced and reviewed.
+The Round 1 dashboard deliverables are `dashboard/tender_opportunity_dashboard.twbx`, `dashboard/dashboard_metrics.csv`, and `dashboard/dashboard_documentation.md`. View the published [Executive Opportunity Assessment on Tableau Public](https://public.tableau.com:9443/views/UnlockingPublicTenderOpportunities/ExecutiveOpportunityAssessment?:language=de-DE&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). Repository screenshots are not included. Other unfinished deliverables remain pending in their documentation; no validated customer outcome is claimed.
