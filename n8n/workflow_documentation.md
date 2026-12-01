@@ -1,6 +1,6 @@
 # Tender Intelligence — Round 1 n8n POC
 
-**Status: successfully executed for one development case; publication of the reviewed minimized TED fixture and this derivative artifact was approved on 2026-11-30.** The complete original notice and referenced documents were not independently reviewed; deeper TED data and reuse review is planned before Round 2 live API integration. This is a bounded proof of concept for UC-02, not a production qualification service or an independent model benchmark.
+**Status: one development case has a successful recorded execution.** The record documents an earlier fixture version; the current fixture has not been executed in n8n or included in a model evaluation. This is a bounded proof of concept for UC-02, not a production qualification service or an independent model benchmark. The complete original notice and referenced documents were not independently reviewed; check their contents and reuse terms before broader data use or live TED integration.
 
 ## Business objective and UC-02 scope
 
@@ -10,7 +10,7 @@ Teuto Business Systems GmbH is a fictional German software services company. The
 
 ## Inputs and source provenance
 
-The workflow embeds the approved, minimized fixture for TED notice `825498-2026` and the fictional Teuto profile. The fixture is synchronized with `data/processed/tender_demo.json`. It contains:
+The workflow embeds the minimized fixture for TED notice `825498-2026` and the fictional Teuto profile. The fixture is synchronized with `data/processed/tender_demo.json`. It contains:
 
 - R1 and R2: notice-level service-scope statements about maintenance and support for three database-based web applications.
 - R3: a reference-project selection criterion, including one to three comparable contracts performed or begun within the preceding three years, with stated reference details.
@@ -36,7 +36,7 @@ To reproduce the run:
 2. Assign an existing OpenAI credential to **AI Tender Qualification** and save the workflow.
 3. Execute the manual trigger and inspect **Qualification Output** against the fixture and source pointers.
 
-The fixture can be rebuilt from local TED extracts with `python scripts/prepare_ted.py --tender-demo-only`; the workflow's embedded copy should then be checked against the generated fixture. Runtime behavior depends on the target n8n version and account configuration. No LangSmith instrumentation is implemented.
+The fixture can be rebuilt from local TED extracts with `python scripts/prepare_ted.py --tender-demo-only`; the workflow's embedded copy should then be checked against the generated fixture. Runtime behavior depends on the target n8n version and credential configuration. No LangSmith instrumentation is implemented.
 
 ## Assessment statuses and oversight
 
@@ -63,6 +63,6 @@ During development, the original fixture omitted selection criteria because lot 
 - Structural JSON validation does not establish semantic correctness. Add semantic consistency checks in Round 2, such as checking that conclusions and questions are supported by cited requirements and identified gaps.
 - Improve model metadata and token-usage capture so the model identifier, available usage data and execution cost can be reviewed. The supplied execution output contains no usage or cost values; none are estimated here.
 
-## Privacy and publication status
+## Privacy and source limitations
 
-The execution output was reviewed for obvious email addresses, API-key patterns and contact data. No email or API-key pattern was found; automated pattern checks do not replace source review. The user approved publication of the reviewed minimized fixture and its derivative artifacts on 2026-11-30. The complete original notice and referenced documents were not independently reviewed; deeper TED data and reuse review is planned before Round 2 live API integration.
+The fixture omits contact fields, external document links, and unrelated metadata. Pattern checks cannot establish that every free-text risk has been removed. The complete original notice and referenced documents were not independently reviewed; their requirements and reuse conditions must be checked before broader data use or live TED integration.

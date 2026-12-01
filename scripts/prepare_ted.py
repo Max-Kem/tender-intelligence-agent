@@ -756,8 +756,6 @@ def build_tender_demo_fixture(review: dict[str, Any], overview: list[Any]) -> di
         "This fixture does not determine eligibility, completeness, or whether Teuto Business Systems should bid. Human review is required.",
     ]
     return {
-        "fixture_status": "approved_for_limited_round1_poc_use",
-        "publication_approval": "approved_for_limited_publication",
         "demonstration_use_case": "UC-02 AI Tender Qualification",
         "qualification_performed": False,
         "formal_eligibility_assessment": "not_performed",
@@ -811,7 +809,7 @@ def build_tender_demo_fixture(review: dict[str, Any], overview: list[Any]) -> di
             "included_fields": "Notice ID, sanitized description, R1/R2 service-scope statements, three deduplicated selection criteria with source wording and occurrence provenance, date-only deadline, and field provenance.",
             "excluded": "Contact data, external links, and unsupported lot associations.",
             "automated_pattern_check": f"The retained notice excerpt and criteria were scanned with the local privacy patterns; redactions applied to criterion text: {dict(sorted(privacy_counts.items())) or 'none'}.",
-            "residual_review": "The user approved publication of this reviewed minimized fixture and its derivatives on 2026-11-30. The complete original notice and referenced documents were not independently reviewed; deeper TED data and reuse review is planned before Round 2 live API integration.",
+            "residual_review": "The complete original notice and referenced documents were not independently reviewed; a deeper TED data and reuse review is planned before Round 2 live API integration.",
         },
     }
 
@@ -958,7 +956,7 @@ def build_snapshot(summary: dict[str, Any], review: dict[str, Any], overview: li
             "Deadline status is relative only to 2026-11-27; it does not establish present availability.",
             "Lot identifiers are absent; no criterion-to-lot relationship is inferred from array order.",
             "Unresolved external-document dependencies and free-text privacy risks require human review.",
-            "The full normalized snapshot and candidate outputs remain subject to TED reuse review and are not cleared for publication; the separate minimized demo fixture and its identified derivatives were approved for limited publication on 2026-11-30.",
+            "The full normalized snapshot and candidate outputs have not undergone the field-level review applied to the minimized demo fixture; verify TED reuse terms and review original sources before redistributing them.",
         ],
     }
     metrics = build_metrics(summary, overview, review, notices)
@@ -971,7 +969,7 @@ def main() -> None:
     parser.add_argument(
         "--tender-demo-only",
         action="store_true",
-        help="rebuild only the reviewed 825498-2026 demonstration fixture",
+        help="rebuild only the 825498-2026 demonstration fixture",
     )
     args = parser.parse_args()
     if args.tender_demo_only:

@@ -2,7 +2,7 @@
 
 **Project:** AI Tender & Opportunity Intelligence Agent  
 **Research date:** 2026-11-27  
-**Status:** Consolidated research draft following supplementary source review; operational dataset suitability and publication clearance pending R1-03.
+**Scope:** Consolidated evidence on the market context and supplier challenges; dataset and source-reuse limitations are described below.
 
 ## 1. Sector and client context
 
@@ -122,17 +122,17 @@ For Teuto Business Systems, semantic interpretation of service fit, extraction o
 
 The primary candidate is Tenders Electronic Daily (TED), the EU procurement notices service [S7]. It offers structured metadata and text for discovery and qualification. Coverage is not the whole German procurement market, especially below EU publication thresholds.
 
-The existing local API spike dated 2026-11-27 reported the following results in its summary (provided via project handover; raw results not independently inspected in this research step):
+The 2026-11-27 local TED query summary, documented in [`data/ted_data_quality.md`](../data/ted_data_quality.md), reports the following upstream observations. The underlying response payloads were not independently re-inspected for these figures:
 
 - Seven successful TED requests; 7,715 active-standard notice matches from German buyers and 378 CPV 72 matches for publication dates 2026-10-28 to 2026-11-27.
 - In the 25-record IT sample: descriptions present in 25, selection-criteria field present in 22, future parseable deadlines in 18 and unknown/unparseable dates in 7.
 - A separate nine-notice detailed review identified heterogeneous criteria and potential multi-lot ambiguity.
 
-The counts represent query matches, not unique procedures or confirmed open opportunities. CPV 72 is broader than Teuto Business Systems's service portfolio. The convenience sample is not representative; a criteria field does not establish complete requirements or correct lot mapping. Earlier manual service-fit labels are illustrative, not measured model accuracy or ground truth.
+The counts represent query matches, not unique procedures or confirmed open opportunities. CPV 72 is broader than Teuto Business Systems's service portfolio. The convenience sample is not representative; a criteria field does not establish complete requirements or correct lot mapping. Manual service-fit labels, where used, are illustrative and do not represent model-accuracy measurements or ground truth.
 
 The GENESIS export is a separate candidate for descriptive market context, not a POC input. It contains quarter, buyer level, CPV classification and count, but no tender text, individual eligibility requirements, deadlines, bidder identities or contract-level values. The verified CPV subset supports descriptive analysis; it cannot demonstrate individual qualification accuracy. A small source-attributed table of aggregate study findings is another candidate for the dashboard's problem-evidence layer. Keep those aggregates separate from TED notice records; no row-level join or pooled survey rate is justified. The 2021 report explicitly permits reuse under CC BY 4.0 unless otherwise specified, with attribution and indication of changes; third-party elements may need separate permission. Check GENESIS terms, the 2026 report's reuse conditions and other sources before redistribution. Do not commit source PDFs merely for documentation.
 
-Dataset approval remains pending. R1-03 must verify source terms, field provenance, sampling and deduplication, deadline interpretation, privacy redaction, lot mapping, and safe use in the dashboard, model calls, traces and repository. Public availability is not automatic permission to redistribute every field. A clearly labeled synthetic company profile will provide the comparison context; no real internal or personal data will be used.
+Assess each source's terms, provenance, sampling and deduplication, deadline interpretation, privacy protections, lot mapping and permitted uses. Public availability does not automatically permit redistribution of every field. Use a clearly labeled synthetic company profile as the comparison context; do not use real internal or personal data.
 
 ## 7. Evidence gaps and validation plan
 
@@ -150,11 +150,11 @@ The public evidence supports investigating early-stage tender qualification as a
 
 ## Sources
 
-All web sources consulted on 2026-11-27. Links point to public sources; no private training materials are reproduced.
+All web sources were consulted on 2026-11-27.
 
-- **S1:** German Federal Ministry for Economic Affairs and Energy (BMWE), *Vergabestatistik – Gesamtjahr 2024*. [Publication](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Wirtschaft/vergabestatistik-gesamtjahr-2024.html). Full report supplied and inspected (August 2026), pp. 8–12, 13, 16, 38–45 and 64–65; the previous landing-page access limitation no longer prevents verification of these figures.
+- **S1:** German Federal Ministry for Economic Affairs and Energy (BMWE), *Vergabestatistik – Gesamtjahr 2024*. [Publication](https://www.bundeswirtschaftsministerium.de/Redaktion/DE/Publikationen/Wirtschaft/vergabestatistik-gesamtjahr-2024.html). Report published in August 2026; cited pages: 8–12, 13, 16, 38–45 and 64–65.
 - **S2:** Destatis, *Vergabestatistik*. [Official statistics overview](https://www.destatis.de/DE/Themen/Staat/Oeffentliche-Finanzen/Vergabestatistik/_inhalt.html). Indexed official extract corroborates the award count; direct access returned HTTP 403.
-- **S3:** Bitkom, *Digitalbranche zeigt sich weiterhin stabil*, 7 July 2026. [Press release](https://www.bitkom.org/Presse/Presseinformation/Digitalbranche-weiterhin-stabil). Full relevant text inspected; industry forecast, not final annual results.
+- **S3:** Bitkom, *Digitalbranche zeigt sich weiterhin stabil*, 7 July 2026. [Press release](https://www.bitkom.org/Presse/Presseinformation/Digitalbranche-weiterhin-stabil). Industry forecast, not final annual results.
 - **S4:** KOINNO, *Vergabereport – Startups und KMU 2025*. [Report PDF](https://www.koinno-bmwk.de/fileadmin/user_upload/publikationen/Vergabereport_Startups_KMU_05_2025.pdf), pp. 5, 22–23, 28, 39–40. Relevant text inspected; figures 1, 21, 29 and 30 visually checked. Cross-sector survey with limited representation of medium-sized firms; no software-specific inference.
 - **S5:** German Procurement Ordinance (VgV), [section 45](https://www.gesetze-im-internet.de/vgv_2016/__45.html).
 - **S6:** German Procurement Ordinance (VgV), [section 46](https://www.gesetze-im-internet.de/vgv_2016/__46.html).
@@ -162,6 +162,6 @@ All web sources consulted on 2026-11-27. Links point to public sources; no priva
 - **S8:** Tender Republic, [product website](https://www.tenderrepublic.de/). Vendor claims only.
 - **S9:** validait, [product website](https://www.validait.de/produkt). Indexed product extract; direct product-page fetch unavailable. Vendor claims only.
 
-- **S10:** Destatis, GENESIS-Online, [table 79994-0011](https://genesis.destatis.de/datenbank/online/table/79994-0011), supplied export `79994-0011_de_flat.csv`, reporting year 2024. Own aggregation of CPV 48/72; compared with S1. Export date not established; review date 2026-11-27. Reuse terms and quality-marker definitions pending.
-- **S11:** European Commission, *Impact Assessment Report — Public Procurement Act*, SWD(2026) 591 final, 9 September 2026. [Official PDF](https://single-market-economy.ec.europa.eu/document/download/a7bd4700-7601-4c63-b5ab-21f6a532e6b8_en?filename=Impact+assessment+-+Public+Procurement+Act.pdf). Supplied PDF, Annex 6, PDF pages 130–137 (physical PDF page numbers). SME panel counts and percentages checked against the report.
-- **S12:** Celotti, P. et al. (2021), *SME Needs Analysis in Public Procurement: Final Report*, prepared for the European Commission, February 2021. [DOI: 10.2873/86199](https://doi.org/10.2873/86199). Supplied PDF, Table 1, pp. 16–18, Figs. 16, 18–19, Annex A Tables 14 and 18. CC BY 4.0 subject to exceptions (copyright page); statistics paraphrased and selected.
+- **S10:** Destatis, GENESIS-Online, [table 79994-0011](https://genesis.destatis.de/datenbank/online/table/79994-0011), export `79994-0011_de_flat.csv`, reporting year 2024. Own aggregation of CPV 48/72; compared with S1. Export date not established; review date 2026-11-27. Reuse terms and quality-marker definitions remain unverified.
+- **S11:** European Commission, *Impact Assessment Report — Public Procurement Act*, SWD(2026) 591 final, 9 September 2026. [Official PDF](https://single-market-economy.ec.europa.eu/document/download/a7bd4700-7601-4c63-b5ab-21f6a532e6b8_en?filename=Impact+assessment+-+Public+Procurement+Act.pdf). Annex 6, PDF pages 130–137 (physical PDF page numbers). SME panel counts and percentages checked against the report.
+- **S12:** Celotti, P. et al. (2021), *SME Needs Analysis in Public Procurement: Final Report*, prepared for the European Commission, February 2021. [DOI: 10.2873/86199](https://doi.org/10.2873/86199). Table 1, pp. 16–18, Figs. 16, 18–19, Annex A Tables 14 and 18. CC BY 4.0 subject to exceptions (copyright page); statistics paraphrased and selected.

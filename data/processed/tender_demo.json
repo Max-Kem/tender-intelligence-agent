@@ -1,6 +1,4 @@
 {
-  "fixture_status": "approved_for_limited_round1_poc_use",
-  "publication_approval": "approved_for_limited_publication",
   "demonstration_use_case": "UC-02 AI Tender Qualification",
   "qualification_performed": false,
   "formal_eligibility_assessment": "not_performed",
@@ -226,6 +224,6 @@
     "included_fields": "Notice ID, sanitized description, R1/R2 service-scope statements, three deduplicated selection criteria with source wording and occurrence provenance, date-only deadline, and field provenance.",
     "excluded": "Contact data, external links, and unsupported lot associations.",
     "automated_pattern_check": "The retained notice excerpt and criteria were scanned with the local privacy patterns; redactions applied to criterion text: none.",
-    "residual_review": "The user approved publication of this reviewed minimized fixture and its derivatives on 2026-11-30. The complete original notice and referenced documents were not independently reviewed; deeper TED data and reuse review is planned before Round 2 live API integration."
+    "residual_review": "The complete original notice and referenced documents were not independently reviewed; a deeper TED data and reuse review is planned before Round 2 live API integration."
   }
 }

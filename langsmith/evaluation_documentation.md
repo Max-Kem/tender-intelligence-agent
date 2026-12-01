@@ -1,6 +1,6 @@
 # Tender Qualification Evaluation
 
-**Status: executed; publication approved by the user on 2026-11-30.** All 10 synthetic cases completed with valid output structures and successful LangSmith EU traces. The user confirmed that the visible email address was removed from the screenshot before approval.
+**Status: executed.** All 10 synthetic cases completed with valid output structures and successful LangSmith EU traces. The evaluation cases contain synthetic data.
 
 ## Purpose and evaluation boundary
 
@@ -20,7 +20,7 @@ Copy `.env.example` to `.env` if needed. Set `OPENAI_API_KEY`, `LANGSMITH_API_KE
 
 The LangSmith `wrap_openai` wrapper records the OpenAI Responses API call as a trace. The runner also creates one parent trace per case, so actual messages, model output, elapsed time, usage, errors and a trace ID can be reviewed in the configured LangSmith project. Expected statuses and rationales are never passed to the model or included in trace inputs.
 
-The official GPT-5-mini model page currently marks the model as deprecated. The evaluation keeps the POC's specified model unchanged; availability must be confirmed in the user's OpenAI project. If the API rejects it, do not silently substitute a different model—record the blocker and obtain approval for a configuration change.
+The official GPT-5-mini model page currently marks the model as deprecated. The evaluation keeps the POC's specified model unchanged. Model availability is environment-dependent; if the API rejects it, the evaluation cannot be reproduced with the recorded configuration.
 
 ## Test cases and expected answers
 
@@ -63,7 +63,7 @@ python scripts/run_evaluation.py
 
 The first runner command is offline and makes no API calls. The second command makes ten paid model requests and sends synthetic test inputs and outputs to LangSmith. Each case uses a single attempt; the runner disables automatic OpenAI SDK retries and continues after case-level failures.
 
-The runner writes actual per-case data to `evaluation_results.json` and regenerates `evaluation_summary.md`. Trace IDs are stored for successful calls and API failures when the parent trace was created. The runner itself does not grant publication approval; the user's approval of the reviewed LangSmith evaluation artifacts is recorded above.
+The runner writes actual per-case data to `evaluation_results.json` and regenerates `evaluation_summary.md`. Trace IDs are stored for successful calls and API failures when the parent trace was created. The documented scope and limitations apply to interpretation of these outputs.
 
 ## Results and limitations
 
