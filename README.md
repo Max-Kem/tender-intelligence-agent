@@ -30,6 +30,10 @@ The Round 1 dashboard deliverables are `dashboard/tender_opportunity_dashboard.t
 
 Files: `n8n/workflow.json`, `n8n/qualification_prompt.txt`, `n8n/workflow_documentation.md`, and the recorded `n8n/execution_output.json`. The export specifies GPT-5-mini and contains no account credential binding. To rebuild the local reviewed fixture only, run `python scripts/prepare_ted.py --tender-demo-only`. In n8n, import the workflow, assign an existing OpenAI credential to **AI Tender Qualification**, save, then select **Execute workflow**. The supplied execution record completed and requires human review. Publication of the reviewed minimized fixture and these derivative artifacts was approved on 2026-11-30; the complete original notice and referenced documents were not independently reviewed.
 
+The existing Round 1 POC is retained unchanged; no separate or stronger POC or POC recording is required. Round 2 plans one working end-to-end MVP in n8n or LangGraph, optionally with a Streamlit or similar UI. Record a 2–5 minute MVP demo; the final presentation uses a 2–4 minute live MVP demo with that recording as backup and has no separate POC section. See [`poc/poc_documentation.md`](poc/poc_documentation.md).
+
+Illustrative synthetic workload scenario: at 40 assessments per month, 45 minutes per manual assessment implies 30 staff hours monthly. Assuming 25 minutes per assisted assessment including human review, the scenario implies 13 hours 20 minutes of potential capacity released monthly. These are planning assumptions, not measured client data, observed time savings, or validated savings.
+
 Other unfinished deliverables remain pending in their documentation. No validated customer outcome is claimed.
 
 ### LangSmith model-component evaluation

@@ -74,12 +74,12 @@ The recorded run completed **10/10 cases** with valid JSON output structures. Th
 
 ### Manual review findings
 
-- **TC02 and TC08:** The model's conservative assessments are defensible, but the status definitions and expected labels need refinement.
+- **TC02/R1 and TC08/R1:** Both expected `supported_match` but returned `insufficient_evidence`. These are conservative mismatches; status definitions and expected labels need refinement.
 - **TC05:** The response asks a redundant clarification about private-sector references even though the tender explicitly accepts them.
-- **TC09:** The expected `unclear_requirement` status was returned as `insufficient_evidence`, treating unclear tender applicability as missing company evidence.
-- **TC10:** The model asks for at least two reference projects even though the synthetic tender contains no explicit reference requirement.
+- **TC09/R1:** The expected `unclear_requirement` status was returned as `insufficient_evidence`, treating unclear tender applicability as missing company evidence.
+- **TC10/R1:** The status matched the expected `supported_match`, but the model still asked for at least two reference projects although the synthetic tender contained no reference requirement.
 
-Status agreement alone does not establish semantic correctness. These observations come from manual review of this small evaluation set and do not establish general model performance. Separating `company_questions` from `tender_clarification_questions`, with each linked to a requirement and evidence gap, remains a Round 2 implementation improvement.
+Across 11 findings, six were classified as `insufficient_evidence`; zero actual `supported_match` labels contradicted the original expected labels. Unknowns can be useful when they preserve uncertainty and avoid invented eligibility claims. However, status agreement alone does not establish semantic correctness: TC10 matched its expected status while producing an unsupported follow-up question. These observations come from this small synthetic evaluation and do not establish general model performance. Separating `company_questions` from `tender_clarification_questions`, with each linked to a requirement and evidence gap, remains a Round 2 implementation improvement.
 
 The GPT-4o-mini versus GPT-5-mini development comparison documented in `n8n/workflow_documentation.md` used one development case. The LangSmith evaluation used ten separate synthetic test cases; its results are not additional trials of that comparison.
 
