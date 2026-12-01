@@ -98,7 +98,7 @@ Open the Tableau view and read the three labeled sections from market context, t
 - **Dashboard title:** Unlocking Public Tender Opportunities
 - **Packaged workbook:** `dashboard/tender_opportunity_dashboard.twbx`
 - **Metrics source:** `dashboard/dashboard_metrics.csv`
-- **Tableau Public:** [Executive Opportunity Assessment](https://public.tableau.com:9443/views/UnlockingPublicTenderOpportunities/ExecutiveOpportunityAssessment?:language=de-DE&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link)
+- **Tableau Public:** [Executive Opportunity Assessment](https://public.tableau.com/app/profile/maximilian.kempa/viz/UnlockingPublicTenderOpportunities/ExecutiveOpportunityAssessment)
 
 ## Screenshots
 

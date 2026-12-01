@@ -24,7 +24,7 @@ Use cited public evidence and clearly labeled synthetic assumptions. Do not pres
 
 ## Deliverables
 
-The Round 1 dashboard deliverables are `dashboard/tender_opportunity_dashboard.twbx`, `dashboard/dashboard_metrics.csv`, and `dashboard/dashboard_documentation.md`. View the published [Executive Opportunity Assessment on Tableau Public](https://public.tableau.com:9443/views/UnlockingPublicTenderOpportunities/ExecutiveOpportunityAssessment?:language=de-DE&:sid=&:redirect=auth&:display_count=n&:origin=viz_share_link). A static [dashboard screenshot](dashboard/dashboard_screenshot.png) is included for reference; the Tableau Public view is the live dashboard.
+The Round 1 dashboard deliverables are `dashboard/tender_opportunity_dashboard.twbx`, `dashboard/dashboard_metrics.csv`, and `dashboard/dashboard_documentation.md`. View the published [Executive Opportunity Assessment on Tableau Public](https://public.tableau.com/app/profile/maximilian.kempa/viz/UnlockingPublicTenderOpportunities/ExecutiveOpportunityAssessment). A static [dashboard screenshot](dashboard/dashboard_screenshot.png) is included for reference; the Tableau Public view is the live dashboard.
 
 ### n8n Tender Qualification POC
 
