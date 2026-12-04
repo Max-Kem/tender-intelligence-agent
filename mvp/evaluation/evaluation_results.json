@@ -1,0 +1,3069 @@
+{
+  "evidence_type": "synthetic_independent_mvp_evaluation",
+  "started_at": "2026-12-02T11:59:08.101530+00:00",
+  "freeze_manifest": "freeze_manifest.json",
+  "model_configuration": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "store": false,
+    "automatic_retries": 0,
+    "external_tracing_default": false
+  },
+  "aggregate_caps": {
+    "max_total_calls": 40,
+    "budget_usd": 0.4
+  },
+  "phase_a_calls_before": 3,
+  "phase_a_reserved_cost_before_usd": 0.0215897,
+  "langsmith_trace": {
+    "requested": true,
+    "automatic_tracing": false,
+    "scope": "two model runs from first synthetic case",
+    "status": "partial_or_failed",
+    "endpoint_host": "eu.api.smith.langchain.com",
+    "runs": [
+      {
+        "stage": "requirement_extraction",
+        "run_id": "9126494f-488c-4cfb-9834-02ca8b8bb6a2",
+        "status": "failed",
+        "error_type": "LangSmithConnectionError"
+      },
+      {
+        "stage": "semantic_assessment",
+        "run_id": "d1e08a54-208e-48a5-b13e-a6d1ab46715f",
+        "status": "failed",
+        "error_type": "LangSmithConnectionError"
+      }
+    ]
+  },
+  "case_runs": [
+    {
+      "case_id": "SYN-EVAL-01",
+      "title": "Bespoke business web application",
+      "started_at": "2026-12-02T11:59:08.121053+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-01",
+        "notice_id": "SYN-EVAL-NOTICE-01",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-01-SCOPE",
+                "quote": "The supplier shall develop a bespoke web application for business users.",
+                "source_unit_id": "UNIT-c521fbf23ae6cd31eeb9ed38"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "statement": "The supplier shall develop a bespoke web application for business users.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-01-SCOPE",
+            "requirement_id": "REQ-CE20AA774E56EA",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-CE20AA774E56EA",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-CUSTOM-SOFTWARE",
+              "ASSERT-MOBILE-APPLICATIONS"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-7D7577065B09CE",
+            "requirement_id": "REQ-CE20AA774E56EA",
+            "requirement": "The supplier shall develop a bespoke web application for business users.",
+            "requirement_kind": "service_scope",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The supplier shall develop a bespoke web application for business users. Validated source excerpt EX-EVAL-01-SCOPE: The supplier shall develop a bespoke web application for business users. Service relevance: direct. Delivery capability: supported. Company assertion ASSERT-CUSTOM-SOFTWARE: Custom software development is in the synthetic service portfolio. Information state: present; stated value True; evidence level: documented; linked evidence: EVID-SERVICE-CATALOGUE. Evidence record EVID-SERVICE-CATALOGUE: Synthetic service catalogue; level documented. Company assertion ASSERT-MOBILE-APPLICATIONS: Web and mobile applications are listed in the synthetic service catalogue. Information state: present; stated value True; evidence level: documented; linked evidence: EVID-SERVICE-CATALOGUE. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; those details are not treated as unstated tender conditions. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "direct",
+            "delivery_capability": "supported",
+            "source_excerpt_ids": [
+              "EX-EVAL-01-SCOPE"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-01-SCOPE",
+                "quote": "The supplier shall develop a bespoke web application for business users.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-CUSTOM-SOFTWARE",
+              "ASSERT-MOBILE-APPLICATIONS"
+            ],
+            "linked_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2229.0,
+            "input_tokens": 1305,
+            "output_tokens": 115,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 34,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3263.91,
+            "input_tokens": 2064,
+            "output_tokens": 260,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 171,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "service_scope",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-01-SCOPE",
+                  "source_unit_ids": [
+                    "UNIT-c521fbf23ae6cd31eeb9ed38"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-CE20AA774E56EA",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "supported",
+              "supporting_assertion_ids": [
+                "ASSERT-CUSTOM-SOFTWARE",
+                "ASSERT-MOBILE-APPLICATIONS"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2229.0,
+          "input_tokens": 1305,
+          "output_tokens": 115,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 34,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 3263.91,
+          "input_tokens": 2064,
+          "output_tokens": 260,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 171,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [
+        {
+          "stage": "requirement_extraction",
+          "run_id": "9126494f-488c-4cfb-9834-02ca8b8bb6a2",
+          "status": "failed",
+          "error_type": "LangSmithConnectionError"
+        },
+        {
+          "stage": "semantic_assessment",
+          "run_id": "d1e08a54-208e-48a5-b13e-a6d1ab46715f",
+          "status": "failed",
+          "error_type": "LangSmithConnectionError"
+        }
+      ],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-DF3615C88736D5",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-CE20AA774E56EA"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:20.448328Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-01-SCOPE"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:20.451400+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-02",
+      "title": "Database-backed application maintenance",
+      "started_at": "2026-12-02T11:59:20.458019+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-02",
+        "notice_id": "SYN-EVAL-NOTICE-02",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-02-SCOPE",
+                "quote": "The supplier must maintain and support a database-backed web application.",
+                "source_unit_id": "UNIT-c77ceaad90a7c9a07df79ff3"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "statement": "The supplier must maintain and support a database-backed web application.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-02-SCOPE",
+            "requirement_id": "REQ-D4EEC07009890E",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-D4EEC07009890E",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-DB-MAINTENANCE"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-EFA9CC8D1D5EA8",
+            "requirement_id": "REQ-D4EEC07009890E",
+            "requirement": "The supplier must maintain and support a database-backed web application.",
+            "requirement_kind": "service_scope",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The supplier must maintain and support a database-backed web application. Validated source excerpt EX-EVAL-02-SCOPE: The supplier must maintain and support a database-backed web application. Service relevance: direct. Delivery capability: supported. Company assertion ASSERT-DB-MAINTENANCE: Database-backed web application maintenance is in the synthetic service portfolio. Information state: present; stated value True; evidence level: documented; linked evidence: EVID-SERVICE-CATALOGUE. Evidence record EVID-SERVICE-CATALOGUE: Synthetic service catalogue; level documented. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; those details are not treated as unstated tender conditions. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "direct",
+            "delivery_capability": "supported",
+            "source_excerpt_ids": [
+              "EX-EVAL-02-SCOPE"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-02-SCOPE",
+                "quote": "The supplier must maintain and support a database-backed web application.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-DB-MAINTENANCE"
+            ],
+            "linked_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1351.27,
+            "input_tokens": 1304,
+            "output_tokens": 122,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 40,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1517.41,
+            "input_tokens": 2063,
+            "output_tokens": 135,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 51,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "service_scope",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-02-SCOPE",
+                  "source_unit_ids": [
+                    "UNIT-c77ceaad90a7c9a07df79ff3"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-D4EEC07009890E",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "supported",
+              "supporting_assertion_ids": [
+                "ASSERT-DB-MAINTENANCE"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1351.27,
+          "input_tokens": 1304,
+          "output_tokens": 122,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 40,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1517.41,
+          "input_tokens": 2063,
+          "output_tokens": 135,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 51,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-0BC78036CC0D20",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-D4EEC07009890E"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:23.354623Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-02-SCOPE"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:23.356689+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-03",
+      "title": "Continuous on-call staffing",
+      "started_at": "2026-12-02T11:59:23.364208+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-03",
+        "notice_id": "SYN-EVAL-NOTICE-03",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-03-CRIT",
+                "quote": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers.",
+                "source_unit_id": "UNIT-5747fa037fd5503c8c2e6ab6"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-03-CRIT",
+                "source_quote": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers.",
+                "operator": "at_least",
+                "value": 8,
+                "unit": "engineers"
+              }
+            ],
+            "statement": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-03-CRIT",
+            "requirement_id": "REQ-C4073649359BD5",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          },
+          {
+            "invariant_id": "EXTRACTION_CONSTRAINT_UNRESOLVED",
+            "field_path": "requirements[0].constraints[0]",
+            "detail": "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+            "cause_invariant_id": "EXTRACTION_CONSTRAINT_UNIT_SOURCE",
+            "source_excerpt_id": "EX-EVAL-03-CRIT",
+            "requirement_id": "REQ-C4073649359BD5",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": "equals",
+            "candidate_value_type": "str",
+            "candidate_unit_present": true,
+            "candidate_value": null
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-C4073649359BD5",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ONCALL-COVERAGE"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          },
+          {
+            "invariant_id": "SEMANTIC_UNRESOLVED_ASSERTIONS_INCLUDED",
+            "requirement_id": "REQ-C4073649359BD5",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ONCALL-TEAM-COUNT"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Validated unresolved assertion IDs were included in the relevant set; their unresolved state was preserved."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-7766328248F109",
+            "requirement_id": "REQ-C4073649359BD5",
+            "requirement": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers.",
+            "requirement_kind": "service_scope",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers. Validated source excerpt EX-EVAL-03-CRIT: The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers. Service relevance: partial. Delivery capability: contradictory. Company assertion ASSERT-ONCALL-COVERAGE: Synthetic company records conflict on whether continuous support coverage is staffed. Information state: contradictory; evidence level: documented; linked evidence: EVID-ONCALL-MANAGEMENT, EVID-ONCALL-STAFFING. Evidence record EVID-ONCALL-MANAGEMENT: Synthetic support plan summary; level documented. Evidence record EVID-ONCALL-STAFFING: Synthetic staffing note; level documented. Company assertion ASSERT-ONCALL-TEAM-COUNT: No reliable on-call team count is supplied in this synthetic profile. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Deterministic check (insufficient_evidence): No unique company assertion with a compatible subject and unit is available. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: Synthetic company records conflict on whether continuous support coverage is staffed. No reliable on-call team count is supplied in this synthetic profile. The semantic comparison identified potentially conflicting company statements; both records are retained for human review. No unique company assertion with a compatible subject and unit is available. The proposed lot association is not established by the validated source quote. A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact. Requirement-to-lot applicability is unresolved in the supplied source. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "partial",
+            "delivery_capability": "contradictory",
+            "source_excerpt_ids": [
+              "EX-EVAL-03-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-03-CRIT",
+                "quote": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-ONCALL-COVERAGE",
+              "ASSERT-ONCALL-TEAM-COUNT"
+            ],
+            "linked_evidence_ids": [
+              "EVID-ONCALL-MANAGEMENT",
+              "EVID-ONCALL-STAFFING"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-ONCALL-MANAGEMENT",
+              "EVID-ONCALL-STAFFING"
+            ],
+            "evidence_ids": [
+              "EVID-ONCALL-MANAGEMENT",
+              "EVID-ONCALL-STAFFING"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [
+              "ASSERT-ONCALL-COVERAGE",
+              "ASSERT-ONCALL-TEAM-COUNT"
+            ],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-4A3D532664DA3E",
+                "outcome": "insufficient_evidence",
+                "rationale": "No unique company assertion with a compatible subject and unit is available.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": null,
+                "required_value": "8"
+              }
+            ],
+            "unresolved_items": [
+              "Synthetic company records conflict on whether continuous support coverage is staffed.",
+              "No reliable on-call team count is supplied in this synthetic profile.",
+              "The semantic comparison identified potentially conflicting company statements; both records are retained for human review.",
+              "No unique company assertion with a compatible subject and unit is available.",
+              "The proposed lot association is not established by the validated source quote.",
+              "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+              "Requirement-to-lot applicability is unresolved in the supplied source."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3206.81,
+            "input_tokens": 1326,
+            "output_tokens": 495,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 311,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3186.6,
+            "input_tokens": 2681,
+            "output_tokens": 453,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 351,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote.",
+          "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "service_scope",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-03-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-5747fa037fd5503c8c2e6ab6"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-03-CRIT",
+                  "source_unit_id": "UNIT-5747fa037fd5503c8c2e6ab6",
+                  "operator": "equals",
+                  "value": "24/7",
+                  "unit": "coverage"
+                },
+                {
+                  "source_excerpt_id": "EX-EVAL-03-CRIT",
+                  "source_unit_id": "UNIT-5747fa037fd5503c8c2e6ab6",
+                  "operator": "at_least",
+                  "value": 8,
+                  "unit": "engineers"
+                }
+              ]
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-C4073649359BD5",
+              "requirement_interpretation": "clear",
+              "service_relevance": "partial",
+              "delivery_capability": "contradictory",
+              "supporting_assertion_ids": [
+                "ASSERT-ONCALL-COVERAGE"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": [
+                "ASSERT-ONCALL-COVERAGE",
+                "ASSERT-ONCALL-TEAM-COUNT"
+              ]
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 3206.81,
+          "input_tokens": 1326,
+          "output_tokens": 495,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 311,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 3186.6,
+          "input_tokens": 2681,
+          "output_tokens": 453,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 351,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-63DA81A34A6D4B",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-C4073649359BD5"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:29.807841Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-03-CRIT"
+            ]
+          },
+          {
+            "question_id": "Q-DF749926CCAE26",
+            "text": "Please provide the missing information about delivery.continuous support coverage.",
+            "requirement_ids": [
+              "REQ-C4073649359BD5"
+            ],
+            "evidence_gap_assertion_ids": [
+              "ASSERT-ONCALL-COVERAGE"
+            ],
+            "recipient": "company_representative",
+            "reason": "The assessment identified a material company-information gap for this requirement.",
+            "requested_information": "Synthetic company records conflict on whether continuous support coverage is staffed.",
+            "requested_evidence": [],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:29.807841Z",
+            "category": "company_question",
+            "company_assertion_ids": [
+              "ASSERT-ONCALL-COVERAGE"
+            ]
+          },
+          {
+            "question_id": "Q-0F0E6A0ECC10A1",
+            "text": "Please provide the missing information about delivery.oncall team count.",
+            "requirement_ids": [
+              "REQ-C4073649359BD5"
+            ],
+            "evidence_gap_assertion_ids": [
+              "ASSERT-ONCALL-TEAM-COUNT"
+            ],
+            "recipient": "company_representative",
+            "reason": "The assessment identified a material company-information gap for this requirement.",
+            "requested_information": "No reliable on-call team count is supplied in this synthetic profile.",
+            "requested_evidence": [],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:29.807841Z",
+            "category": "company_question",
+            "company_assertion_ids": [
+              "ASSERT-ONCALL-TEAM-COUNT"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:29.811478+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-04",
+      "title": "ISO 27001 certificate explicitly absent",
+      "started_at": "2026-12-02T11:59:29.829425+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-04",
+        "notice_id": "SYN-EVAL-NOTICE-04",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "eligibility",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-04-CRIT",
+                "quote": "The bidder must hold a current ISO 27001 certificate at bid submission.",
+                "source_unit_id": "UNIT-f94da5ff81fd82a161b818c5"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "statement": "The bidder must hold a current ISO 27001 certificate at bid submission.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-04-CRIT",
+            "requirement_id": "REQ-A02B9BDBD39D72",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-A02B9BDBD39D72",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ISO-CERTIFICATION",
+              "ASSERT-ISO-CERTIFICATION-COUNT"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-9B44327FA760AA",
+            "requirement_id": "REQ-A02B9BDBD39D72",
+            "requirement": "The bidder must hold a current ISO 27001 certificate at bid submission.",
+            "requirement_kind": "eligibility",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The bidder must hold a current ISO 27001 certificate at bid submission. Validated source excerpt EX-EVAL-04-CRIT: The bidder must hold a current ISO 27001 certificate at bid submission. Service relevance: not_applicable. Delivery capability: documented_mismatch. Company assertion ASSERT-ISO-CERTIFICATION: The synthetic register explicitly states that ISO 27001 certification is not held. Information state: explicit_negative; evidence level: documented; linked evidence: EVID-ISO-REGISTER. Evidence record EVID-ISO-REGISTER: Synthetic certification register; level documented. The documented negative is an affirmative mismatch, not contradictory company evidence. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "documented_mismatch",
+            "source_excerpt_ids": [
+              "EX-EVAL-04-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-04-CRIT",
+                "quote": "The bidder must hold a current ISO 27001 certificate at bid submission.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-ISO-CERTIFICATION"
+            ],
+            "linked_evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1752.89,
+            "input_tokens": 1318,
+            "output_tokens": 166,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 84,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1774.67,
+            "input_tokens": 1546,
+            "output_tokens": 233,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 135,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "eligibility",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-04-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-f94da5ff81fd82a161b818c5"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-A02B9BDBD39D72",
+              "requirement_interpretation": "clear",
+              "service_relevance": "not_applicable",
+              "delivery_capability": "documented_mismatch",
+              "supporting_assertion_ids": [
+                "ASSERT-ISO-CERTIFICATION",
+                "ASSERT-ISO-CERTIFICATION-COUNT"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1752.89,
+          "input_tokens": 1318,
+          "output_tokens": 166,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 84,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1774.67,
+          "input_tokens": 1546,
+          "output_tokens": 233,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 135,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-630B1A749EED59",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-A02B9BDBD39D72"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:33.395233Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-04-CRIT"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:33.399371+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-05",
+      "title": "Professional liability coverage threshold",
+      "started_at": "2026-12-02T11:59:33.425962+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-05",
+        "notice_id": "SYN-EVAL-NOTICE-05",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "selection_criterion",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-05-CRIT",
+                "quote": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period.",
+                "source_unit_id": "UNIT-8310b79bc008d6c30a97205e"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-05-CRIT",
+                "source_quote": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period.",
+                "operator": "at_least",
+                "value": 2000000,
+                "unit": "EUR"
+              }
+            ],
+            "statement": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-05-CRIT",
+            "requirement_id": "REQ-0FD1E419CE96C9",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [],
+        "findings": [
+          {
+            "finding_id": "FIND-11BC3D123705E6",
+            "requirement_id": "REQ-0FD1E419CE96C9",
+            "requirement": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period.",
+            "requirement_kind": "selection_criterion",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period. Validated source excerpt EX-EVAL-05-CRIT: The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period. Service relevance: not_applicable. Delivery capability: insufficient_evidence. Deterministic check (insufficient_evidence): No unique company assertion with a compatible subject and unit is available. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: No linked insurance record establishes policy scope or current validity. No unique company assertion with a compatible subject and unit is available. The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-EVAL-05-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-05-CRIT",
+                "quote": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [],
+            "linked_evidence_ids": [],
+            "supporting_evidence_ids": [],
+            "evidence_ids": [],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-FECE99E48130DA",
+                "outcome": "insufficient_evidence",
+                "rationale": "No unique company assertion with a compatible subject and unit is available.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": null,
+                "required_value": "2000000"
+              }
+            ],
+            "unresolved_items": [
+              "No linked insurance record establishes policy scope or current validity.",
+              "No unique company assertion with a compatible subject and unit is available.",
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2606.67,
+            "input_tokens": 1323,
+            "output_tokens": 287,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 152,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1617.97,
+            "input_tokens": 1332,
+            "output_tokens": 164,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 84,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "selection_criterion",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-05-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-8310b79bc008d6c30a97205e"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-05-CRIT",
+                  "source_unit_id": "UNIT-8310b79bc008d6c30a97205e",
+                  "operator": "at_least",
+                  "value": 2000000,
+                  "unit": "EUR"
+                }
+              ]
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-0FD1E419CE96C9",
+              "requirement_interpretation": "clear",
+              "service_relevance": "partial",
+              "delivery_capability": "insufficient_evidence",
+              "supporting_assertion_ids": [],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2606.67,
+          "input_tokens": 1323,
+          "output_tokens": 287,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 152,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1617.97,
+          "input_tokens": 1332,
+          "output_tokens": 164,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 84,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-4C70969FEC3047",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-0FD1E419CE96C9"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:37.708636Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-05-CRIT"
+            ]
+          },
+          {
+            "question_id": "Q-B95FBD5C84C999",
+            "text": "Please provide a current insurance record confirming policy scope for the tendered activities and the policy's current validity period.",
+            "requirement_ids": [
+              "REQ-0FD1E419CE96C9"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "company_representative",
+            "reason": "The available information does not establish all tender-relevant policy details.",
+            "requested_information": "Please provide a current insurance record confirming policy scope for the tendered activities and the policy's current validity period.",
+            "requested_evidence": [
+              "Current insurance schedule or endorsement confirming policy scope for the tendered activities and the policy's current validity period"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:37.708636Z",
+            "category": "company_question",
+            "company_assertion_ids": []
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:37.709956+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-06",
+      "title": "Minimum public reference count and recency",
+      "started_at": "2026-12-02T11:59:37.724463+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-06",
+        "notice_id": "SYN-EVAL-NOTICE-06",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "selection_criterion",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-06-CRIT",
+                "quote": "Submit at least three comparable public-sector software projects completed within the last five years.",
+                "source_unit_id": "UNIT-9d08d6d80e90434f5d45ab2b"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": null,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-06-CRIT",
+                "source_quote": "Submit at least three comparable public-sector software projects completed within the last five years.",
+                "operator": "at_least",
+                "value": 3,
+                "unit": "projects"
+              },
+              {
+                "source_excerpt_id": "EX-EVAL-06-CRIT",
+                "source_quote": "Submit at least three comparable public-sector software projects completed within the last five years.",
+                "operator": "within_years",
+                "value": 5,
+                "unit": "years"
+              }
+            ],
+            "statement": "Submit at least three comparable public-sector software projects completed within the last five years.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_MANDATORY_STATUS_UNRESOLVED",
+            "field_path": "requirements[0].mandatory",
+            "detail": "The source does not establish mandatory or optional selection_criterion status; the proposal was normalized to unknown, not to optional or mandatory.",
+            "cause_invariant_id": "EXTRACTION_MANDATORY_SOURCE_SUPPORT",
+            "source_excerpt_id": "EX-EVAL-06-CRIT",
+            "requirement_id": "REQ-10C414CB8D39E3",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "bool",
+            "candidate_unit_present": null,
+            "candidate_value": "true"
+          },
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-06-CRIT",
+            "requirement_id": "REQ-10C414CB8D39E3",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [],
+        "findings": [
+          {
+            "finding_id": "FIND-DD0F7AACC0C6F7",
+            "requirement_id": "REQ-10C414CB8D39E3",
+            "requirement": "Submit at least three comparable public-sector software projects completed within the last five years.",
+            "requirement_kind": "selection_criterion",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: Submit at least three comparable public-sector software projects completed within the last five years. Validated source excerpt EX-EVAL-06-CRIT: Submit at least three comparable public-sector software projects completed within the last five years. Service relevance: not_applicable. Delivery capability: insufficient_evidence. Deterministic check (insufficient_evidence): No unique company assertion with a compatible subject and unit is available. Deterministic check (insufficient_evidence): The identified candidates do not establish the required count within the period; incomplete inventory or semantic matching prevents a confirmed gap. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: No unique company assertion with a compatible subject and unit is available. The identified candidates do not establish the required count within the period; incomplete inventory or semantic matching prevents a confirmed gap. The source does not establish mandatory or optional selection_criterion status; the proposal was normalized to unknown, not to optional or mandatory. The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. The supplied source does not establish whether this formal condition is mandatory or optional; it is not treated as optional or supported. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-EVAL-06-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-06-CRIT",
+                "quote": "Submit at least three comparable public-sector software projects completed within the last five years.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [],
+            "linked_evidence_ids": [],
+            "supporting_evidence_ids": [],
+            "evidence_ids": [],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-6A6DE3ABB290C2",
+                "outcome": "insufficient_evidence",
+                "rationale": "No unique company assertion with a compatible subject and unit is available.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": null,
+                "required_value": "3"
+              },
+              {
+                "constraint_id": "CON-DB8925AE1B0719",
+                "outcome": "insufficient_evidence",
+                "rationale": "The identified candidates do not establish the required count within the period; incomplete inventory or semantic matching prevents a confirmed gap.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": "0",
+                "required_value": "within 5 years"
+              }
+            ],
+            "unresolved_items": [
+              "No unique company assertion with a compatible subject and unit is available.",
+              "The identified candidates do not establish the required count within the period; incomplete inventory or semantic matching prevents a confirmed gap.",
+              "The source does not establish mandatory or optional selection_criterion status; the proposal was normalized to unknown, not to optional or mandatory.",
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "The supplied source does not establish whether this formal condition is mandatory or optional; it is not treated as optional or supported."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3820.1,
+            "input_tokens": 1323,
+            "output_tokens": 493,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 303,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2161.7,
+            "input_tokens": 1395,
+            "output_tokens": 266,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 186,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The source does not establish mandatory or optional selection_criterion status; the proposal was normalized to unknown, not to optional or mandatory.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "selection_criterion",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-06-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-9d08d6d80e90434f5d45ab2b"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-06-CRIT",
+                  "source_unit_id": "UNIT-9d08d6d80e90434f5d45ab2b",
+                  "operator": "at_least",
+                  "value": 3,
+                  "unit": "projects"
+                },
+                {
+                  "source_excerpt_id": "EX-EVAL-06-CRIT",
+                  "source_unit_id": "UNIT-9d08d6d80e90434f5d45ab2b",
+                  "operator": "within_years",
+                  "value": 5,
+                  "unit": "years"
+                }
+              ]
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-10C414CB8D39E3",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "insufficient_evidence",
+              "supporting_assertion_ids": [],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 3820.1,
+          "input_tokens": 1323,
+          "output_tokens": 493,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 303,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2161.7,
+          "input_tokens": 1395,
+          "output_tokens": 266,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 186,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-E6BA26E34C1DB7",
+            "text": "Please clarify whether the source-listed condition is mandatory or optional for this offer. Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-10C414CB8D39E3"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The supplied source does not establish mandatory applicability. The retained tender text does not establish lot applicability.",
+            "requested_information": "Authoritative confirmation of whether the condition is mandatory or optional. An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:43.758105Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-06-CRIT"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:43.759270+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-07",
+      "title": "Reference submission limit and required type",
+      "started_at": "2026-12-02T11:59:43.769311+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-07",
+        "notice_id": "SYN-EVAL-NOTICE-07",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "submission_condition",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "quote": "A maximum of two private-sector project references may be included in the bid response.",
+                "source_unit_id": "UNIT-00e99a3707561354091e4b9d"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": null,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "source_quote": "A maximum of two private-sector project references may be included in the bid response.",
+                "operator": "at_most",
+                "value": 2,
+                "unit": "references"
+              }
+            ],
+            "statement": "A maximum of two private-sector project references may be included in the bid response.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          },
+          {
+            "kind": "selection_criterion",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "quote": "At least one submitted reference must concern database-backed web application maintenance.",
+                "source_unit_id": "UNIT-5a2caf7f2737f83b5384028e"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "source_quote": "At least one submitted reference must concern database-backed web application maintenance.",
+                "operator": "at_least",
+                "value": 1,
+                "unit": "submitted reference"
+              }
+            ],
+            "statement": "At least one submitted reference must concern database-backed web application maintenance.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-07-CRIT",
+            "requirement_id": "REQ-08699B557F5BD8",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          },
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[1].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-07-CRIT",
+            "requirement_id": "REQ-1D3DADA49B52B7",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_REFERENCE_SUPPORT_DERIVED",
+            "requirement_id": "REQ-1D3DADA49B52B7",
+            "field_path": "assessments[1].supporting_reference_project_ids",
+            "added_relevant_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [
+              "REF-SYNTH-001",
+              "REF-SYNTH-002"
+            ],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Evidence links were derived from the semantically selected reference records after scoped ID validation."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-C6F5A88A3FDA69",
+            "requirement_id": "REQ-08699B557F5BD8",
+            "requirement": "A maximum of two private-sector project references may be included in the bid response.",
+            "requirement_kind": "submission_condition",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: A maximum of two private-sector project references may be included in the bid response. Validated source excerpt EX-EVAL-07-CRIT: A maximum of two private-sector project references may be included in the bid response. Service relevance: none. Delivery capability: insufficient_evidence. The supplied partial internal inventory is not a record of references submitted for this tender. Model-selected records are candidates for human comparability review, not a certification of comparability. Deterministic check (insufficient_evidence): No unique company assertion with a compatible subject and unit is available. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: No unique company assertion with a compatible subject and unit is available. The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. The supplied source does not establish whether this formal condition is mandatory or optional; it is not treated as optional or supported. A document submission obligation does not establish that the underlying substantive qualification is met. The supplied reference inventory is not a record of which projects will be submitted for this tender. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "none",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-EVAL-07-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "quote": "A maximum of two private-sector project references may be included in the bid response.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [],
+            "linked_evidence_ids": [],
+            "supporting_evidence_ids": [],
+            "evidence_ids": [],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-0644248414320C",
+                "outcome": "insufficient_evidence",
+                "rationale": "No unique company assertion with a compatible subject and unit is available.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": null,
+                "required_value": "2"
+              }
+            ],
+            "unresolved_items": [
+              "No unique company assertion with a compatible subject and unit is available.",
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "The supplied source does not establish whether this formal condition is mandatory or optional; it is not treated as optional or supported.",
+              "A document submission obligation does not establish that the underlying substantive qualification is met.",
+              "The supplied reference inventory is not a record of which projects will be submitted for this tender."
+            ],
+            "human_review_required": true
+          },
+          {
+            "finding_id": "FIND-E8E20494B34A0B",
+            "requirement_id": "REQ-1D3DADA49B52B7",
+            "requirement": "At least one submitted reference must concern database-backed web application maintenance.",
+            "requirement_kind": "selection_criterion",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: At least one submitted reference must concern database-backed web application maintenance. Validated source excerpt EX-EVAL-07-CRIT: At least one submitted reference must concern database-backed web application maintenance. Service relevance: direct. Delivery capability: supported. Reference inventory record REF-SYNTH-001: Development and maintenance of a database-backed ordering portal. Dates 2024-02-01 to 2025-08-31 (complete); contract value 280000 EUR; recipient type private_sector; evidence level documented. Reference inventory record REF-SYNTH-002: A web portal backed by relational databases with maintenance support. Dates 2023-01-01 to 2025-03-31 (complete); contract value 610000 EUR; recipient type public_sector; evidence level verified. The supplied partial internal inventory is not a record of references submitted for this tender. Model-selected records are candidates for human comparability review, not a certification of comparability. Deterministic check (insufficient_evidence): No unique company assertion with a compatible subject and unit is available. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: No unique company assertion with a compatible subject and unit is available. The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. The supplied reference inventory is not a record of which projects will be submitted for this tender. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "direct",
+            "delivery_capability": "supported",
+            "source_excerpt_ids": [
+              "EX-EVAL-07-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-07-CRIT",
+                "quote": "At least one submitted reference must concern database-backed web application maintenance.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [],
+            "linked_evidence_ids": [
+              "EVID-REF-001",
+              "EVID-REF-002"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-REF-001",
+              "EVID-REF-002"
+            ],
+            "evidence_ids": [
+              "EVID-REF-001",
+              "EVID-REF-002"
+            ],
+            "reference_project_ids": [
+              "REF-SYNTH-001",
+              "REF-SYNTH-002"
+            ],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-9163B3CC740FB8",
+                "outcome": "insufficient_evidence",
+                "rationale": "No unique company assertion with a compatible subject and unit is available.",
+                "company_assertion_ids": [],
+                "evidence_ids": [],
+                "reference_project_ids": [],
+                "observed_value": null,
+                "required_value": "1"
+              }
+            ],
+            "unresolved_items": [
+              "No unique company assertion with a compatible subject and unit is available.",
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "The supplied reference inventory is not a record of which projects will be submitted for this tender."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3819.4,
+            "input_tokens": 1379,
+            "output_tokens": 485,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 234,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 4660.19,
+            "input_tokens": 5871,
+            "output_tokens": 672,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 467,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "submission_condition",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-07-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-00e99a3707561354091e4b9d"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": null,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-07-CRIT",
+                  "source_unit_id": "UNIT-00e99a3707561354091e4b9d",
+                  "operator": "at_most",
+                  "value": 2,
+                  "unit": "references"
+                }
+              ]
+            },
+            {
+              "kind": "selection_criterion",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-07-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-5a2caf7f2737f83b5384028e"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-07-CRIT",
+                  "source_unit_id": "UNIT-5a2caf7f2737f83b5384028e",
+                  "operator": "at_least",
+                  "value": 1,
+                  "unit": "submitted reference"
+                }
+              ]
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-08699B557F5BD8",
+              "requirement_interpretation": "clear",
+              "service_relevance": "none",
+              "delivery_capability": "not_applicable",
+              "supporting_assertion_ids": [],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            },
+            {
+              "requirement_id": "REQ-1D3DADA49B52B7",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "supported",
+              "supporting_assertion_ids": [],
+              "comparable_reference_project_ids": [
+                "REF-SYNTH-001",
+                "REF-SYNTH-002"
+              ],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 3819.4,
+          "input_tokens": 1379,
+          "output_tokens": 485,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 234,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 4660.19,
+          "input_tokens": 5871,
+          "output_tokens": 672,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 467,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-2D1BB94DB3E149",
+            "text": "Please clarify whether the source-listed condition is mandatory or optional for this offer. Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-08699B557F5BD8"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The supplied source does not establish mandatory applicability. The retained tender text does not establish lot applicability.",
+            "requested_information": "Authoritative confirmation of whether the condition is mandatory or optional. An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:52.277080Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-07-CRIT"
+            ]
+          },
+          {
+            "question_id": "Q-2D46D80C2A479A",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-1D3DADA49B52B7"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:52.277080Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-07-CRIT"
+            ]
+          },
+          {
+            "question_id": "Q-01C006F6A4B510",
+            "text": "Which candidate reference projects, if any, are intended for submission and human comparability review against their existing supporting records?",
+            "requirement_ids": [
+              "REQ-1D3DADA49B52B7",
+              "REQ-08699B557F5BD8"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "company_representative",
+            "reason": "Reference count and date checks, semantic comparability, required metadata, and submission intent are distinct. The inventory does not record submission intent; comparability requires human review. Available required metadata is not requested again.",
+            "requested_information": "Which candidate reference projects, if any, are intended for submission and human comparability review against their existing supporting records?",
+            "requested_evidence": [],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:52.277080Z",
+            "category": "company_question",
+            "company_assertion_ids": []
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:52.278943+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-08",
+      "title": "German insurance threshold formulation",
+      "started_at": "2026-12-02T11:59:52.291899+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-08",
+        "notice_id": "SYN-EVAL-NOTICE-08",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "eligibility",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-08-CRIT",
+                "quote": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen.",
+                "source_unit_id": "UNIT-e7e0196e57fbf55a0e90c7a9"
+              }
+            ],
+            "lot_status": "unknown",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-EVAL-08-CRIT",
+                "source_quote": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen.",
+                "operator": "at_least",
+                "value": 2000000,
+                "unit": "EUR"
+              }
+            ],
+            "statement": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen.",
+            "lot_note": "The source does not establish the requirement's lot applicability."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-08-CRIT",
+            "requirement_id": "REQ-58BA10B5BA350C",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-58BA10B5BA350C",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-INSURANCE-COVERAGE"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-ECB7B81FF051A9",
+            "requirement_id": "REQ-58BA10B5BA350C",
+            "requirement": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen.",
+            "requirement_kind": "eligibility",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen. Validated source excerpt EX-EVAL-08-CRIT: Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen. Service relevance: not_applicable. Delivery capability: documented_mismatch. Company assertion ASSERT-INSURANCE-COVERAGE: The synthetic insurance schedule lists EUR 1,500,000 coverage. Information state: present; stated value 1500000; evidence level: documented; linked evidence: EVID-INSURANCE-SCHEDULE. Evidence record EVID-INSURANCE-SCHEDULE: Synthetic insurance schedule; level documented. Deterministic check (confirmed_gap): Documented company information affirmatively does not meet this explicitly quoted constraint. Human review is still required. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: The proposed lot association is not established by the validated source quote. Requirement-to-lot applicability is unresolved in the supplied source. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "documented_mismatch",
+            "source_excerpt_ids": [
+              "EX-EVAL-08-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-08-CRIT",
+                "quote": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-INSURANCE-COVERAGE"
+            ],
+            "linked_evidence_ids": [
+              "EVID-INSURANCE-SCHEDULE"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-INSURANCE-SCHEDULE"
+            ],
+            "evidence_ids": [
+              "EVID-INSURANCE-SCHEDULE"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-CE7C4F4BA5A088",
+                "outcome": "confirmed_gap",
+                "rationale": "Documented company information affirmatively does not meet this explicitly quoted constraint. Human review is still required.",
+                "company_assertion_ids": [
+                  "ASSERT-INSURANCE-COVERAGE"
+                ],
+                "evidence_ids": [
+                  "EVID-INSURANCE-SCHEDULE"
+                ],
+                "reference_project_ids": [],
+                "observed_value": "1500000",
+                "required_value": "at_least 2000000 EUR"
+              }
+            ],
+            "unresolved_items": [
+              "The proposed lot association is not established by the validated source quote.",
+              "Requirement-to-lot applicability is unresolved in the supplied source."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1736.72,
+            "input_tokens": 1331,
+            "output_tokens": 192,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 52,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1814.67,
+            "input_tokens": 1573,
+            "output_tokens": 219,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 132,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "The proposed lot association is not established by the validated source quote."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "eligibility",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-08-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-e7e0196e57fbf55a0e90c7a9"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": [
+                {
+                  "source_excerpt_id": "EX-EVAL-08-CRIT",
+                  "source_unit_id": "UNIT-e7e0196e57fbf55a0e90c7a9",
+                  "operator": "at_least",
+                  "value": 2000000,
+                  "unit": "EUR"
+                }
+              ]
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-58BA10B5BA350C",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "documented_mismatch",
+              "supporting_assertion_ids": [
+                "ASSERT-INSURANCE-COVERAGE"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1736.72,
+          "input_tokens": 1331,
+          "output_tokens": 192,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 52,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1814.67,
+          "input_tokens": 1573,
+          "output_tokens": 219,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 132,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-6282E4248C9F0B",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-58BA10B5BA350C"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:55.889629Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-08-CRIT"
+            ]
+          },
+          {
+            "question_id": "Q-5B5C756E3B2CCD",
+            "text": "Please provide a current insurance record confirming the policy's current validity period.",
+            "requirement_ids": [
+              "REQ-58BA10B5BA350C"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "company_representative",
+            "reason": "The available information does not establish all tender-relevant policy details.",
+            "requested_information": "Please provide a current insurance record confirming the policy's current validity period.",
+            "requested_evidence": [
+              "Current insurance schedule or endorsement confirming the policy's current validity period"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T11:59:55.889629Z",
+            "category": "company_question",
+            "company_assertion_ids": [
+              "ASSERT-INSURANCE-COVERAGE"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T11:59:55.891928+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-09",
+      "title": "Unclear ISO applicability to a named lot",
+      "started_at": "2026-12-02T11:59:55.911995+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-09",
+        "notice_id": "SYN-EVAL-NOTICE-09",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "eligibility",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-09-CRIT",
+                "quote": "The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot.",
+                "source_unit_id": "UNIT-f346425a5d0ad9354811aabd"
+              }
+            ],
+            "lot_status": "confirmed",
+            "lot_id": "LOT-A",
+            "mandatory": true,
+            "constraints": [],
+            "statement": "The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot.",
+            "lot_note": "The source quote explicitly associates this requirement with LOT-A."
+          }
+        ],
+        "extraction_diagnostics": [],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-F852B47D17801D",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ISO-CERTIFICATION",
+              "ASSERT-ISO-CERTIFICATION-COUNT"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-1B3024440A39AA",
+            "requirement_id": "REQ-F852B47D17801D",
+            "requirement": "The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot.",
+            "requirement_kind": "eligibility",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot. Validated source excerpt EX-EVAL-09-CRIT: The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot. Service relevance: not_applicable. Delivery capability: documented_mismatch. Company assertion ASSERT-ISO-CERTIFICATION: The synthetic register explicitly states that ISO 27001 certification is not held. Information state: explicit_negative; evidence level: documented; linked evidence: EVID-ISO-REGISTER. Evidence record EVID-ISO-REGISTER: Synthetic certification register; level documented. The documented negative is an affirmative mismatch, not contradictory company evidence. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: Requirement-to-lot applicability is unresolved in the supplied source. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "documented_mismatch",
+            "source_excerpt_ids": [
+              "EX-EVAL-09-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-09-CRIT",
+                "quote": "The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-ISO-CERTIFICATION"
+            ],
+            "linked_evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "evidence_ids": [
+              "EVID-ISO-REGISTER"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "Requirement-to-lot applicability is unresolved in the supplied source."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1610.84,
+            "input_tokens": 1337,
+            "output_tokens": 153,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 74,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2114.93,
+            "input_tokens": 1594,
+            "output_tokens": 244,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 149,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "eligibility",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-09-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-f346425a5d0ad9354811aabd"
+                  ]
+                }
+              ],
+              "lot_status": "unknown",
+              "lot_id": "LotA",
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-F852B47D17801D",
+              "requirement_interpretation": "unclear",
+              "service_relevance": "direct",
+              "delivery_capability": "documented_mismatch",
+              "supporting_assertion_ids": [
+                "ASSERT-ISO-CERTIFICATION",
+                "ASSERT-ISO-CERTIFICATION-COUNT"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1610.84,
+          "input_tokens": 1337,
+          "output_tokens": 153,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 74,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2114.93,
+          "input_tokens": 1594,
+          "output_tokens": 244,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 149,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "direct_human_review",
+        "questions": []
+      },
+      "ended_at": "2026-12-02T11:59:59.686970+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-10",
+      "title": "Unknown lot mapping with a date-only deadline",
+      "started_at": "2026-12-02T11:59:59.699324+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-10",
+        "notice_id": "SYN-EVAL-NOTICE-10",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "upcoming_date_only",
+        "extracted_requirements": [
+          {
+            "kind": "submission_condition",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-10-CRIT",
+                "quote": "The bidder must submit a current corporate registration extract for the applicable lot.",
+                "source_unit_id": "UNIT-e3e0a21c84adf6ec935aea2d"
+              }
+            ],
+            "lot_status": "unmapped",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "statement": "The bidder must submit a current corporate registration extract for the applicable lot.",
+            "lot_note": "The available source coverage does not map this requirement to a lot."
+          }
+        ],
+        "extraction_diagnostics": [],
+        "semantic_normalizations": [],
+        "findings": [
+          {
+            "finding_id": "FIND-4D643BEC3EC537",
+            "requirement_id": "REQ-5B457C4AEEE5CA",
+            "requirement": "The bidder must submit a current corporate registration extract for the applicable lot.",
+            "requirement_kind": "submission_condition",
+            "status": "unclear_requirement",
+            "rationale": "Source requirement: The bidder must submit a current corporate registration extract for the applicable lot. Validated source excerpt EX-EVAL-10-CRIT: The bidder must submit a current corporate registration extract for the applicable lot. Service relevance: not_applicable. Delivery capability: insufficient_evidence. The source does not establish this requirement's applicability to the selected lot; no lot-specific conclusion is made. Open evidence or scope questions: Requirement-to-lot applicability is unresolved in the supplied source. A document submission obligation does not establish that the underlying substantive qualification is met. Status: unclear_requirement. The source meaning or applicability is unresolved, so no definitive conclusion is made. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-EVAL-10-CRIT"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-10-CRIT",
+                "quote": "The bidder must submit a current corporate registration extract for the applicable lot.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [],
+            "linked_evidence_ids": [],
+            "supporting_evidence_ids": [],
+            "evidence_ids": [],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "Requirement-to-lot applicability is unresolved in the supplied source.",
+              "A document submission obligation does not establish that the underlying substantive qualification is met."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1335.07,
+            "input_tokens": 1330,
+            "output_tokens": 142,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 60,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2411.59,
+            "input_tokens": 1490,
+            "output_tokens": 329,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 247,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "submission_condition",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-10-CRIT",
+                  "source_unit_ids": [
+                    "UNIT-e3e0a21c84adf6ec935aea2d"
+                  ]
+                }
+              ],
+              "lot_status": "unmapped",
+              "lot_id": null,
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-5B457C4AEEE5CA",
+              "requirement_interpretation": "clear",
+              "service_relevance": "not_applicable",
+              "delivery_capability": "insufficient_evidence",
+              "supporting_assertion_ids": [],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1335.07,
+          "input_tokens": 1330,
+          "output_tokens": 142,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 60,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2411.59,
+          "input_tokens": 1490,
+          "output_tokens": 329,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 247,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "clarification_required",
+        "questions": [
+          {
+            "question_id": "Q-BE9C6212E909ED",
+            "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+            "requirement_ids": [
+              "REQ-5B457C4AEEE5CA"
+            ],
+            "evidence_gap_assertion_ids": [],
+            "recipient": "contracting_authority",
+            "reason": "The retained tender text does not establish lot applicability.",
+            "requested_information": "An authoritative clarification of the condition's lot scope.",
+            "requested_evidence": [
+              "Published clarification or other authoritative tender record"
+            ],
+            "answer_status": "open",
+            "created_at": "2026-12-02T12:00:03.479399Z",
+            "category": "tender_clarification_question",
+            "source_excerpt_ids": [
+              "EX-EVAL-10-CRIT"
+            ]
+          }
+        ]
+      },
+      "ended_at": "2026-12-02T12:00:03.480404+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-11",
+      "title": "Service scope with no stated reference or certification condition",
+      "started_at": "2026-12-02T12:00:03.491049+00:00",
+      "execution_status": "completed",
+      "result": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-11",
+        "notice_id": "SYN-EVAL-NOTICE-11",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-11-SCOPE",
+                "quote": "The supplier maintains a database-backed business web application and delivers routine software updates.",
+                "source_unit_id": "UNIT-7d5d8e448bf7884a2bbe5a67"
+              }
+            ],
+            "lot_status": "notice_level",
+            "lot_id": null,
+            "mandatory": null,
+            "constraints": [],
+            "statement": "The supplier maintains a database-backed business web application and delivers routine software updates.",
+            "lot_note": "The source quote explicitly labels this information at notice level."
+          }
+        ],
+        "extraction_diagnostics": [],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-8AB7E292FCD1CF",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-DB-MAINTENANCE"
+            ],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "findings": [
+          {
+            "finding_id": "FIND-DC227E5132B8F0",
+            "requirement_id": "REQ-8AB7E292FCD1CF",
+            "requirement": "The supplier maintains a database-backed business web application and delivers routine software updates.",
+            "requirement_kind": "service_scope",
+            "status": "insufficient_evidence",
+            "rationale": "Source requirement: The supplier maintains a database-backed business web application and delivers routine software updates. Validated source excerpt EX-EVAL-11-SCOPE: The supplier maintains a database-backed business web application and delivers routine software updates. Service relevance: direct. Delivery capability: insufficient_evidence. Company assertion ASSERT-DB-MAINTENANCE: Database-backed web application maintenance is in the synthetic service portfolio. Information state: present; stated value True; evidence level: documented; linked evidence: EVID-SERVICE-CATALOGUE. Evidence record EVID-SERVICE-CATALOGUE: Synthetic service catalogue; level documented. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; those details are not treated as unstated tender conditions. Open evidence or scope questions: The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+            "service_relevance": "direct",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-EVAL-11-SCOPE"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-EVAL-11-SCOPE",
+                "quote": "The supplier maintains a database-backed business web application and delivers routine software updates.",
+                "source_unit_id": null
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-DB-MAINTENANCE"
+            ],
+            "linked_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "evidence_ids": [
+              "EVID-SERVICE-CATALOGUE"
+            ],
+            "reference_project_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "The source does not state staffing, concurrency, service-level, on-call, or support-hours conditions; none are treated as tender requirements."
+            ],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2106.24,
+            "input_tokens": 1317,
+            "output_tokens": 215,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 69,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2607.88,
+            "input_tokens": 2088,
+            "output_tokens": 290,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 201,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced."
+        ],
+        "human_review_required": true,
+        "error": null
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "service_scope",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-11-SCOPE",
+                  "source_unit_ids": [
+                    "UNIT-7d5d8e448bf7884a2bbe5a67"
+                  ]
+                }
+              ],
+              "lot_status": "notice_level",
+              "lot_id": null,
+              "mandatory": null,
+              "constraints": []
+            },
+            {
+              "kind": "service_scope",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-11-SCOPE",
+                  "source_unit_ids": [
+                    "UNIT-7d5d8e448bf7884a2bbe5a67"
+                  ]
+                }
+              ],
+              "lot_status": "notice_level",
+              "lot_id": null,
+              "mandatory": null,
+              "constraints": []
+            }
+          ]
+        },
+        "semantic_assessment": {
+          "assessments": [
+            {
+              "requirement_id": "REQ-8AB7E292FCD1CF",
+              "requirement_interpretation": "clear",
+              "service_relevance": "direct",
+              "delivery_capability": "insufficient_evidence",
+              "supporting_assertion_ids": [
+                "ASSERT-DB-MAINTENANCE"
+              ],
+              "comparable_reference_project_ids": [],
+              "unresolved_company_assertion_ids": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2106.24,
+          "input_tokens": 1317,
+          "output_tokens": 215,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 69,
+          "request_attempted": true,
+          "success": true
+        },
+        {
+          "stage": "semantic_assessment",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 2607.88,
+          "input_tokens": 2088,
+          "output_tokens": 290,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 201,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "session": {
+        "review_path": "direct_human_review",
+        "questions": []
+      },
+      "ended_at": "2026-12-02T12:00:08.266092+00:00"
+    },
+    {
+      "case_id": "SYN-EVAL-12",
+      "title": "Self-reported integration and an expressly non-required certificate",
+      "started_at": "2026-12-02T12:00:08.285574+00:00",
+      "execution_status": "error",
+      "result": {
+        "execution_status": "error",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-EVAL-12",
+        "notice_id": "SYN-EVAL-NOTICE-12",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-02",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_LOT_APPLICABILITY_UNRESOLVED",
+            "field_path": "requirements[0].lot_applicability",
+            "detail": "The proposed lot association is not established by the validated source quote.",
+            "cause_invariant_id": "EXTRACTION_LOT_SOURCE_MAPPING_UNSUPPORTED",
+            "source_excerpt_id": "EX-EVAL-12-CRIT-A",
+            "requirement_id": "REQ-3391FBB41F2C49",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": null,
+            "candidate_value_type": "lot_status",
+            "candidate_unit_present": null,
+            "candidate_value": "confirmed"
+          }
+        ],
+        "semantic_normalizations": [],
+        "findings": [],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 1912.29,
+            "input_tokens": 1508,
+            "output_tokens": 170,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 83,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "No qualification result was accepted from this run."
+        ],
+        "human_review_required": true,
+        "error": {
+          "code": "extraction_coverage_incomplete",
+          "error_type": "ExtractionCoverageError",
+          "stage": "extraction_coverage_validation",
+          "detail": "The extracted requirements do not cover every material selection-criterion clause; semantic assessment was not started.",
+          "validation_issues": [
+            {
+              "invariant_id": "EXTRACTION_COVERAGE_SELECTION_SOURCE_UNLINKED",
+              "field_path": "tender.source_excerpts[1]",
+              "error_type": "ExtractionCoverageError",
+              "detail": "A supplied selection-criterion excerpt has no linked extracted requirement quote.",
+              "source_excerpt_id": "EX-EVAL-12-CRIT-B",
+              "requirement_id": null
+            }
+          ]
+        }
+      },
+      "structured_model_outputs": {
+        "requirement_extraction": {
+          "requirements": [
+            {
+              "kind": "selection_criterion",
+              "source_units": [
+                {
+                  "source_excerpt_id": "EX-EVAL-12-CRIT-A",
+                  "source_unit_ids": [
+                    "UNIT-0c6c343eda7d8074bdb43e3f"
+                  ]
+                }
+              ],
+              "lot_status": "confirmed",
+              "lot_id": "LOT-SYN-A",
+              "mandatory": true,
+              "constraints": []
+            }
+          ]
+        }
+      },
+      "provider_errors": [],
+      "call_metrics": [
+        {
+          "stage": "requirement_extraction",
+          "requested_model": "gpt-6-luna",
+          "returned_model": "gpt-6-luna",
+          "elapsed_ms": 1912.29,
+          "input_tokens": 1508,
+          "output_tokens": 170,
+          "cached_input_tokens": 0,
+          "reasoning_tokens": 83,
+          "request_attempted": true,
+          "success": true
+        }
+      ],
+      "langsmith_traces": [],
+      "ended_at": "2026-12-02T12:00:10.230019+00:00"
+    }
+  ],
+  "status": "completed_run_scoring_pending",
+  "model_call_count_total": 26,
+  "model_call_count_new_this_phase": 23,
+  "reserved_cost_upper_bound_usd_total": 0.12395867,
+  "completed_at": "2026-12-02T12:00:10.248670+00:00",
+  "measured_usage_cost_estimate_usd_eu_buffered": 0.00784278,
+  "usage_complete_calls": 23,
+  "calls_with_missing_usage": 0
+}

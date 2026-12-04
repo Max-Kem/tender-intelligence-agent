@@ -1,3 +1,6 @@
 openai>=1.66.0,<4.0
-langsmith>=0.3.16,<1.0
+langgraph>=1.2.24,<2.0
+langsmith>=0.16.3,<1.0
 python-dotenv>=1.0.1,<2.0
+pydantic>=2.13,<3.0
+streamlit>=1.67.0,<2.0

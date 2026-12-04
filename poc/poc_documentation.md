@@ -6,4 +6,4 @@ The existing UC-02 proof of concept is a four-node n8n workflow: Manual Trigger,
 - [Workflow documentation](../n8n/workflow_documentation.md)
 - [Recorded execution screenshot](../n8n/execution_screenshot.png)
 
-The Round 2 MVP will evolve from this baseline into one end-to-end workflow, implemented in n8n or LangGraph, with an optional Streamlit or similar UI; it will add tender selection, structured company evidence, simplified reference matching, targeted questions, reassessment, and human review.
+The MVP builds on this baseline as an end-to-end workflow in LangGraph, with a Streamlit interface. It adds tender selection, structured company evidence, simplified reference matching, targeted questions, reassessment, and human review.

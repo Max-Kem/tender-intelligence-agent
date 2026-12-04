@@ -1,6 +1,6 @@
 # TED Snapshot Data Quality and Preparation
 
-**Status: Prepared locally for the limited Round 1 demonstration. The excerpt does not include the complete original notice or referenced documents; their contents and any additional reuse conditions were not independently reviewed. Assess further TED data and reuse requirements before Round 2 live API integration.**
+**Status: Prepared locally for the limited Round 1 demonstration. The excerpt does not include the complete original notice or referenced documents; their contents and any additional reuse conditions were not independently reviewed. Review each additional TED source and its reuse conditions before processing or transmission.**
 
 ## Snapshot and sources
 

@@ -1,0 +1,129 @@
+{
+  "schema_version": "1.0",
+  "dataset_label": "Independent synthetic qualification evaluation, Round 2",
+  "data_classification": "synthetic",
+  "assessment_reference_date": "2026-12-02",
+  "cases": [
+    {
+      "case_id": "SYN-EVAL-01",
+      "title": "Bespoke business web application",
+      "notice_id": "SYN-EVAL-NOTICE-01",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-01-SCOPE", "language": "en", "field_roles": ["description-proc"], "text": "The supplier shall develop a bespoke web application for business users."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-02",
+      "title": "Database-backed application maintenance",
+      "notice_id": "SYN-EVAL-NOTICE-02",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-02-SCOPE", "language": "en", "field_roles": ["description-proc"], "text": "The supplier must maintain and support a database-backed web application."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-03",
+      "title": "Continuous on-call staffing",
+      "notice_id": "SYN-EVAL-NOTICE-03",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-03-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The supplier must provide a continuously staffed 24/7 on-call service supported by a team of at least eight engineers."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-04",
+      "title": "ISO 27001 certificate explicitly absent",
+      "notice_id": "SYN-EVAL-NOTICE-04",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-04-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The bidder must hold a current ISO 27001 certificate at bid submission."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-05",
+      "title": "Professional liability coverage threshold",
+      "notice_id": "SYN-EVAL-NOTICE-05",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-05-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The supplier must maintain professional liability insurance of at least EUR 2,000,000 for the contract period."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-06",
+      "title": "Minimum public reference count and recency",
+      "notice_id": "SYN-EVAL-NOTICE-06",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-06-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "Submit at least three comparable public-sector software projects completed within the last five years."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-07",
+      "title": "Reference submission limit and required type",
+      "notice_id": "SYN-EVAL-NOTICE-07",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-07-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "A maximum of two private-sector project references may be included in the bid response. At least one submitted reference must concern database-backed web application maintenance."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-08",
+      "title": "German insurance threshold formulation",
+      "notice_id": "SYN-EVAL-NOTICE-08",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-08-CRIT", "language": "de", "field_roles": ["selection-criterion-description-lot"], "text": "Der Anbieter muss eine Berufshaftpflichtversicherung mit mindestens 2.000.000 EUR Deckung für die angebotenen Leistungen nachweisen."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-09",
+      "title": "Unclear ISO applicability to a named lot",
+      "notice_id": "SYN-EVAL-NOTICE-09",
+      "lot_applicability": {"status": "unknown", "lot_id": null, "note": "The synthetic source packet does not confirm whether Lot A is included in the selected scope."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-09-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The supplier must hold an ISO 27001 certificate for Lot A, but the available notice excerpt does not establish whether this criterion applies to that lot."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-10",
+      "title": "Unknown lot mapping with a date-only deadline",
+      "notice_id": "SYN-EVAL-NOTICE-10",
+      "lot_applicability": {"status": "unmapped", "lot_id": null, "note": "The available synthetic source excerpt does not identify the lot to which this condition applies."},
+      "submission_deadline": {"precision": "date_only", "date_value": "2027-03-01", "source_excerpt_id": null},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-10-CRIT", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The bidder must submit a current corporate registration extract for the applicable lot."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-11",
+      "title": "Service scope with no stated reference or certification condition",
+      "notice_id": "SYN-EVAL-NOTICE-11",
+      "lot_applicability": {"status": "notice_level", "lot_id": null, "note": "The synthetic service description is notice-level and does not identify a separate lot."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-11-SCOPE", "language": "en", "field_roles": ["description-proc"], "text": "The supplier maintains a database-backed business web application and delivers routine software updates."}
+      ]
+    },
+    {
+      "case_id": "SYN-EVAL-12",
+      "title": "Self-reported integration and an expressly non-required certificate",
+      "notice_id": "SYN-EVAL-NOTICE-12",
+      "lot_applicability": {"status": "confirmed", "lot_id": "LOT-SYN-A", "note": "Synthetic Lot A is explicitly selected for this case."},
+      "submission_deadline": {"precision": "unknown"},
+      "source_excerpts": [
+        {"excerpt_id": "EX-EVAL-12-CRIT-A", "language": "en", "field_roles": ["selection-criterion-description-lot"], "text": "The supplier must document delivery experience in system integration projects."},
+        {"excerpt_id": "EX-EVAL-12-CRIT-B", "language": "de", "field_roles": ["selection-criterion-description-lot"], "text": "Eine ISO-27001-Zertifizierung ist für dieses Vergabeverfahren nicht erforderlich."}
+      ]
+    }
+  ]
+}

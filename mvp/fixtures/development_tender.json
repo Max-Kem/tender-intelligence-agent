@@ -1,0 +1,99 @@
+{
+  "dataset_label": "Synthetic MVP qualification development tender",
+  "data_classification": "synthetic",
+  "retrieved_at": "2026-12-01",
+  "assessment_reference_date": "2026-12-01",
+  "tender": {
+    "tender_id": "TENDER-DEV-001",
+    "notice_id": "SYNTH-NOTICE-DEV-001",
+    "title": "Synthetic application maintenance and qualification scenario",
+    "source_excerpts": [
+      {
+        "excerpt_id": "EXCERPT-DEV-SCOPE",
+        "text": "Notice-level scope: The service includes maintenance and support for three database-backed web applications.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-NOTICE-DEV-001",
+          "locator": "synthetic notice description"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": ["service_scope"],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "This fictional excerpt contains the full service statement used in the test scenario."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-DEV-REFERENCES",
+        "text": "The bidder must provide at least two comparable reference projects begun or completed within the previous three years. Each reference must state its delivery period, contract value, and whether the recipient was public or private.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-NOTICE-DEV-001",
+          "locator": "synthetic reference criterion"
+        },
+        "coverage": {
+          "status": "partial",
+          "available_fields": ["reference_count", "reference_period", "reference_value", "recipient_type"],
+          "missing_fields": ["lot_applicability"],
+          "not_reviewed_sections": [],
+          "note": "The fictional excerpt does not identify which lot the reference criterion applies to."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-DEV-INSURANCE",
+        "text": "For Lot A, bidders must hold professional liability insurance of at least EUR 1,000,000.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-NOTICE-DEV-001",
+          "locator": "synthetic insurance requirement"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": ["lot_id", "insurance_type", "minimum_coverage"],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "The fictional excerpt states the insurance threshold and Lot A explicitly."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-DEV-CERTIFICATION",
+        "text": "For Lot A, the bidder must hold ISO 27001 certification.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-NOTICE-DEV-001",
+          "locator": "synthetic certification requirement"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": ["lot_id", "certification_name"],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "The fictional excerpt states the certification and Lot A explicitly."
+        }
+      }
+    ],
+    "source_coverage": {
+      "status": "partial",
+      "available_fields": ["service_scope", "reference_criterion", "insurance", "certification"],
+      "missing_fields": ["complete_tender_dossier", "selected_lot_for_reference_criterion"],
+      "not_reviewed_sections": ["linked_tender_documents"],
+      "note": "Synthetic excerpts only; no full procedure or linked documents exist."
+    },
+    "lot_applicability": {
+      "status": "unmapped",
+      "lot_id": null,
+      "note": "A selected lot is not supplied for notice-level assessment; Lot A is named only where quoted."
+    },
+    "submission_deadline": {
+      "precision": "date_only",
+      "date_value": "2027-02-15",
+      "datetime_value": null,
+      "source_excerpt_id": null
+    }
+  }
+}

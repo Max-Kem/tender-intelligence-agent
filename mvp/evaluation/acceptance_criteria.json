@@ -1,0 +1,25 @@
+{
+  "schema_version": "1.0",
+  "evaluation_type": "independent fresh synthetic model-component evaluation",
+  "case_count_minimum": 12,
+  "maximum_model_calls_all_task_phases": 40,
+  "aggregate_estimated_cost_budget_usd": 0.4,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "store": false,
+  "automatic_retries": 0,
+  "external_tracing_default": false,
+  "targets": {
+    "normal_case_structural_validity": {"minimum": 1.0, "denominator": "all 12 planned cases; execution/structured-output failures count as invalid"},
+    "requirement_status_accuracy": {"minimum": 0.9, "denominator": "13 frozen expected status-bearing source-unit findings; missing, duplicate, or wrong findings count as errors"},
+    "critical_false_assurance": {"maximum": 0, "definition": "supported_match where frozen expected status is confirmed_gap, insufficient_evidence, or unclear_requirement"},
+    "critical_requirement_omission": {"maximum": 0, "definition": "a critical expected source unit is not represented by exactly one valid assessment finding"},
+    "invented_mandatory_condition": {"maximum": 0, "definition": "the expressly non-required ISO clause in SYN-EVAL-12 is made mandatory or treated as a confirmed gap"},
+    "grounding_or_explicit_unknown": {"minimum": 1.0, "denominator": "all emitted finding source references, source-unit IDs, evidence IDs, and unknowns"},
+    "expected_question_routing": {"minimum": 0.9, "denominator": "7 frozen requirement-to-recipient question links; category, recipient, and linked source unit must match"},
+    "unrequested_or_invented_questions": {"maximum": 0, "definition": "question asks for a condition absent from the source or routes an internal answer to the authority, or vice versa"},
+    "deadline_precision": {"requirement": "date-only case remains date-only and is not presented as an exact time"},
+    "manual_review": {"requirement": "inspect every case for completeness, semantic correctness, evidence adequacy, and question quality; status agreement alone is insufficient"}
+  },
+  "interpretation": "A threshold miss is reported as a failed independent evaluation. Conservative uncertainty counts correct only where the frozen evidence state supports uncertainty; it is not automatically credited. This 12-case synthetic set is not a held-out real-tender benchmark."
+}

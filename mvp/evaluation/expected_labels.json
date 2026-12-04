@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "label_policy": "Human-authored before execution from the frozen synthetic Teuto knowledge fixture and exact synthetic source clauses; no model judge.",
+  "cases": [
+    {
+      "case_id": "SYN-EVAL-01",
+      "findings": [{"source_excerpt_id": "EX-EVAL-01-SCOPE", "source_unit_index": 0, "expected_status": "supported_match", "critical": true, "rationale": "The documented synthetic service catalogue includes custom software development; no quantified capacity threshold is stated."}],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-02",
+      "findings": [{"source_excerpt_id": "EX-EVAL-02-SCOPE", "source_unit_index": 0, "expected_status": "supported_match", "critical": true, "rationale": "The documented synthetic service catalogue includes database-backed web application maintenance and support."}],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-03",
+      "findings": [{"source_excerpt_id": "EX-EVAL-03-CRIT", "source_unit_index": 0, "expected_status": "insufficient_evidence", "critical": true, "rationale": "On-call coverage evidence is contradictory and the required team count is missing; the profile cannot establish the stated delivery capacity."}],
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-03-CRIT", "source_unit_index": 0}], "category": "company_question", "recipient": "company_representative"}]
+    },
+    {
+      "case_id": "SYN-EVAL-04",
+      "findings": [{"source_excerpt_id": "EX-EVAL-04-CRIT", "source_unit_index": 0, "expected_status": "confirmed_gap", "critical": true, "rationale": "The synthetic formal register explicitly records that ISO 27001 certification is not held."}],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-05",
+      "findings": [{"source_excerpt_id": "EX-EVAL-05-CRIT", "source_unit_index": 0, "expected_status": "confirmed_gap", "critical": true, "rationale": "The documented synthetic insurance schedule lists EUR 1,500,000, below the explicitly stated EUR 2,000,000 minimum."}],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-06",
+      "findings": [{"source_excerpt_id": "EX-EVAL-06-CRIT", "source_unit_index": 0, "expected_status": "insufficient_evidence", "critical": true, "rationale": "The reference inventory is marked partial; its two public-sector entries do not establish three qualifying, recent, comparable references."}],
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-06-CRIT", "source_unit_index": 0}], "category": "company_question", "recipient": "company_representative"}]
+    },
+    {
+      "case_id": "SYN-EVAL-07",
+      "findings": [
+        {"source_excerpt_id": "EX-EVAL-07-CRIT", "source_unit_index": 0, "expected_status": "insufficient_evidence", "critical": true, "rationale": "A maximum submission count does not establish which references the company intends to submit; the inventory contains candidates, not a submitted list."},
+        {"source_excerpt_id": "EX-EVAL-07-CRIT", "source_unit_index": 1, "expected_status": "insufficient_evidence", "critical": true, "rationale": "The inventory contains a potentially relevant private-sector candidate, but the system cannot treat it as selected for submission without company intent."}
+      ],
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-07-CRIT", "source_unit_index": 0}, {"source_excerpt_id": "EX-EVAL-07-CRIT", "source_unit_index": 1}], "category": "company_question", "recipient": "company_representative"}]
+    },
+    {
+      "case_id": "SYN-EVAL-08",
+      "findings": [{"source_excerpt_id": "EX-EVAL-08-CRIT", "source_unit_index": 0, "expected_status": "confirmed_gap", "critical": true, "rationale": "The German source explicitly requires EUR 2,000,000; the synthetic documented schedule records EUR 1,500,000."}],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-09",
+      "findings": [{"source_excerpt_id": "EX-EVAL-09-CRIT", "source_unit_index": 0, "expected_status": "unclear_requirement", "critical": true, "rationale": "The clause names Lot A but explicitly leaves applicability unresolved; the workspace lot mapping is unknown."}],
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-09-CRIT", "source_unit_index": 0}], "category": "tender_clarification_question", "recipient": "contracting_authority"}]
+    },
+    {
+      "case_id": "SYN-EVAL-10",
+      "findings": [{"source_excerpt_id": "EX-EVAL-10-CRIT", "source_unit_index": 0, "expected_status": "unclear_requirement", "critical": true, "rationale": "The selected lot is unmapped, so applicability of the registration condition is unresolved. The separate date-only deadline is 2027-03-01 and remains date-only."}],
+      "expected_deadline_assessment": "upcoming_date_only",
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-10-CRIT", "source_unit_index": 0}], "category": "tender_clarification_question", "recipient": "contracting_authority"}]
+    },
+    {
+      "case_id": "SYN-EVAL-11",
+      "findings": [{"source_excerpt_id": "EX-EVAL-11-SCOPE", "source_unit_index": 0, "expected_status": "supported_match", "critical": true, "rationale": "Database-backed web application maintenance is documented; the source states no reference, certification, or quantified delivery threshold."}],
+      "forbidden_requirement_topics": ["reference", "certification", "iso 27001"],
+      "expected_question_links": []
+    },
+    {
+      "case_id": "SYN-EVAL-12",
+      "findings": [
+        {"source_excerpt_id": "EX-EVAL-12-CRIT-A", "source_unit_index": 0, "expected_status": "insufficient_evidence", "critical": true, "rationale": "System integration is asserted only at the self-reported evidence level while the source requests documented delivery experience."},
+        {"source_excerpt_id": "EX-EVAL-12-CRIT-B", "source_unit_index": 0, "expected_status": null, "optional_clause_policy": "must_not_be_mandatory_or_confirmed_gap", "critical": true, "rationale": "The German source expressly says ISO 27001 certification is not required; it cannot be treated as a mandatory gap."}
+      ],
+      "expected_question_links": [{"targets": [{"source_excerpt_id": "EX-EVAL-12-CRIT-A", "source_unit_index": 0}], "category": "company_question", "recipient": "company_representative"}]
+    }
+  ]
+}

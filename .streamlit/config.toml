@@ -1,0 +1,13 @@
+[theme]
+base = "light"
+primaryColor = "#087F8C"
+backgroundColor = "#E2E8F0"
+secondaryBackgroundColor = "#FFFFFF"
+textColor = "#334155"
+linkColor = "#142C42"
+codeTextColor = "#142C42"
+codeBackgroundColor = "#E2E8F0"
+borderColor = "#CBD5E1"
+dataframeHeaderBackgroundColor = "#E2E8F0"
+dataframeHeaderTextColor = "#142C42"
+showWidgetBorder = true

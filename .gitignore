@@ -6,6 +6,7 @@
 *.key
 secrets/
 /governance/
+/mvp/private_replay/
 
 # Raw or restricted data
 data/raw/

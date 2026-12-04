@@ -1,0 +1,2027 @@
+{
+  "schema_version": "1.0",
+  "dataset_label": "Teuto synthetic company knowledge V2 — authored enrichment",
+  "data_classification": "synthetic",
+  "tender": {
+    "tender_id": "TENDER-SYNTH-001",
+    "notice_id": "SYNTH-NOTICE-001",
+    "title": "Synthetic database-backed service and support procurement",
+    "source_excerpts": [
+      {
+        "excerpt_id": "EXCERPT-SCOPE-001",
+        "text": "Provide maintenance and support for three database-backed web applications.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic procedure description"
+        },
+        "coverage": {
+          "status": "partial",
+          "available_fields": [
+            "service_scope"
+          ],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "Complete for this synthetic excerpt only."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-REFS-001",
+        "text": "Submit at least two comparable project references from the previous three years; the available excerpt does not identify the applicable lot.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic selection criteria"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": [
+            "reference_count",
+            "reference_period"
+          ],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "The text is complete within this synthetic excerpt; lot applicability remains unknown."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-INSURANCE-001",
+        "text": "Maintain professional liability insurance with coverage of at least EUR 1,000,000.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic formal requirements"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": [
+            "insurance_type",
+            "minimum_coverage"
+          ],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "Complete for this synthetic excerpt only."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-CERT-001",
+        "text": "The supplier must hold ISO 27001 certification for Lot A.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic formal requirements"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": [
+            "certification_name",
+            "lot_id"
+          ],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "Complete for this synthetic excerpt only."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-ONCALL-001",
+        "text": "The selected service team must provide continuous 24-hour support coverage.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic service conditions"
+        },
+        "coverage": {
+          "status": "complete",
+          "available_fields": [
+            "support_hours"
+          ],
+          "missing_fields": [],
+          "not_reviewed_sections": [],
+          "note": "Complete for this synthetic excerpt only."
+        }
+      },
+      {
+        "excerpt_id": "EXCERPT-DEADLINE-001",
+        "text": "Submission deadline: 15 March 2027.",
+        "language": "en",
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-TENDER-PACKAGE",
+          "locator": "synthetic notice deadline"
+        },
+        "coverage": {
+          "status": "partial",
+          "available_fields": [
+            "submission_deadline_date"
+          ],
+          "missing_fields": [
+            "submission_deadline_time"
+          ],
+          "not_reviewed_sections": [],
+          "note": "The synthetic source states a date only; no time or timezone is inferred."
+        }
+      }
+    ],
+    "source_coverage": {
+      "status": "partial",
+      "available_fields": [
+        "title",
+        "service_scope",
+        "selected_criteria",
+        "date_only_deadline"
+      ],
+      "missing_fields": [
+        "full_technical_specification",
+        "complete_lot_schedule"
+      ],
+      "not_reviewed_sections": [
+        "linked tender documents"
+      ],
+      "note": "Synthetic notice excerpt only; it is not a complete procurement dossier."
+    },
+    "lot_applicability": {
+      "status": "unmapped",
+      "lot_id": null,
+      "note": "Some synthetic criteria are not associated with a lot; do not infer mapping."
+    },
+    "submission_deadline": {
+      "precision": "date_only",
+      "date_value": "2027-03-15",
+      "datetime_value": null,
+      "source_excerpt_id": "EXCERPT-DEADLINE-001"
+    }
+  },
+  "requirements": [
+    {
+      "requirement_id": "REQ-SERVICE-001",
+      "statement": "Provide maintenance and support for three database-backed web applications.",
+      "kind": "service_scope",
+      "source_excerpt_ids": [
+        "EXCERPT-SCOPE-001"
+      ],
+      "lot_applicability": {
+        "status": "notice_level",
+        "lot_id": null,
+        "note": "Scope appears at notice level in this synthetic excerpt."
+      },
+      "mandatory": true
+    },
+    {
+      "requirement_id": "REQ-REFERENCES-001",
+      "statement": "Provide at least two comparable references from the previous three years.",
+      "kind": "selection_criterion",
+      "source_excerpt_ids": [
+        "EXCERPT-REFS-001"
+      ],
+      "lot_applicability": {
+        "status": "unmapped",
+        "lot_id": null,
+        "note": "The synthetic extract does not identify the applicable lot."
+      },
+      "mandatory": true
+    },
+    {
+      "requirement_id": "REQ-INSURANCE-001",
+      "statement": "Maintain professional liability coverage of at least EUR 1,000,000.",
+      "kind": "eligibility",
+      "source_excerpt_ids": [
+        "EXCERPT-INSURANCE-001"
+      ],
+      "lot_applicability": {
+        "status": "confirmed",
+        "lot_id": "LOT-A",
+        "note": "Explicitly assigned to synthetic Lot A."
+      },
+      "mandatory": true
+    },
+    {
+      "requirement_id": "REQ-CERT-001",
+      "statement": "Hold ISO 27001 certification for Lot A.",
+      "kind": "eligibility",
+      "source_excerpt_ids": [
+        "EXCERPT-CERT-001"
+      ],
+      "lot_applicability": {
+        "status": "confirmed",
+        "lot_id": "LOT-A",
+        "note": "Explicitly assigned to synthetic Lot A."
+      },
+      "mandatory": true
+    },
+    {
+      "requirement_id": "REQ-ONCALL-001",
+      "statement": "Provide continuous 24-hour support coverage.",
+      "kind": "delivery_condition",
+      "source_excerpt_ids": [
+        "EXCERPT-ONCALL-001"
+      ],
+      "lot_applicability": {
+        "status": "unknown",
+        "lot_id": null,
+        "note": "The synthetic excerpt does not identify the service team's lot."
+      },
+      "mandatory": true
+    }
+  ],
+  "constraints": [
+    {
+      "constraint_id": "CON-REFCOUNT-001",
+      "requirement_id": "REQ-REFERENCES-001",
+      "source_excerpt_id": "EXCERPT-REFS-001",
+      "operator": "at_least",
+      "value": 2,
+      "unit": "reference projects"
+    },
+    {
+      "constraint_id": "CON-REFAGE-001",
+      "requirement_id": "REQ-REFERENCES-001",
+      "source_excerpt_id": "EXCERPT-REFS-001",
+      "operator": "within_years",
+      "value": 3,
+      "unit": "years"
+    },
+    {
+      "constraint_id": "CON-INSURANCE-001",
+      "requirement_id": "REQ-INSURANCE-001",
+      "source_excerpt_id": "EXCERPT-INSURANCE-001",
+      "operator": "at_least",
+      "value": 1000000,
+      "unit": "EUR"
+    },
+    {
+      "constraint_id": "CON-CERT-001",
+      "requirement_id": "REQ-CERT-001",
+      "source_excerpt_id": "EXCERPT-CERT-001",
+      "operator": "equals",
+      "value": true,
+      "unit": "ISO 27001 certification"
+    },
+    {
+      "constraint_id": "CON-ONCALL-001",
+      "requirement_id": "REQ-ONCALL-001",
+      "source_excerpt_id": "EXCERPT-ONCALL-001",
+      "operator": "equals",
+      "value": "24-hour continuous coverage",
+      "unit": "support schedule"
+    }
+  ],
+  "company": {
+    "company_id": "COMP-TEUTO-SYNTH",
+    "name": "Teuto Business Systems GmbH",
+    "industry": "German B2B software and IT services",
+    "country": "Germany",
+    "founded_year": 2008,
+    "synthetic": true,
+    "provenance": {
+      "source_kind": "synthetic_fixture",
+      "source_id": "SYNTH-TEUTO-PROFILE",
+      "locator": "fictional company profile"
+    },
+    "services": [
+      {
+        "service_id": "SERVICE-CUSTOM-SOFTWARE",
+        "name": "Custom software development",
+        "description": "Custom business applications: requirements analysis, backend and frontend development, relational data models, business workflows, testing and deployment.",
+        "assertion_ids": [
+          "ASSERT-CUSTOM-SOFTWARE",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-JAVA",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-SPRING_BOOT",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-CSHARP_DOTNET",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-SQL",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-REST_APIS",
+          "ASSERT-SKILL-CUSTOM-SOFTWARE-GIT_TESTING"
+        ]
+      },
+      {
+        "service_id": "SERVICE-WEB-MAINTENANCE",
+        "name": "Database-backed web application maintenance",
+        "description": "Corrective, adaptive and preventive maintenance of database-backed applications, incident analysis, bug fixing, dependency updates, database changes, regression testing and technical support.",
+        "assertion_ids": [
+          "ASSERT-DB-MAINTENANCE",
+          "ASSERT-SKILL-WEB-MAINTENANCE-POSTGRESQL",
+          "ASSERT-SKILL-WEB-MAINTENANCE-MICROSOFT_SQL_SERVER",
+          "ASSERT-SKILL-WEB-MAINTENANCE-INCIDENT_MANAGEMENT",
+          "ASSERT-SKILL-WEB-MAINTENANCE-RELEASE_MANAGEMENT",
+          "ASSERT-SKILL-WEB-MAINTENANCE-APPLICATION_TESTING"
+        ]
+      },
+      {
+        "service_id": "SERVICE-SYSTEM-INTEGRATION",
+        "name": "System integration",
+        "description": "Enterprise interfaces, ERP integration, API connectivity, data mapping, transformation, migration and integration testing.",
+        "assertion_ids": [
+          "ASSERT-SYSTEM-INTEGRATION",
+          "ASSERT-SKILL-SYSTEM-INTEGRATION-REST_SOAP",
+          "ASSERT-SKILL-SYSTEM-INTEGRATION-JSON_XML",
+          "ASSERT-SKILL-SYSTEM-INTEGRATION-DATA_MIGRATION_VALIDATION",
+          "ASSERT-SKILL-SYSTEM-INTEGRATION-ETL_SCRIPTS"
+        ]
+      },
+      {
+        "service_id": "SERVICE-MOBILE-APPLICATIONS",
+        "name": "Web and mobile applications",
+        "description": "Business web portals and mobile applications, responsive interfaces, backend connectivity, authentication and synchronization with central business databases.",
+        "assertion_ids": [
+          "ASSERT-MOBILE-APPLICATIONS",
+          "ASSERT-SKILL-MOBILE-APPLICATIONS-ANDROID_KOTLIN",
+          "ASSERT-SKILL-MOBILE-APPLICATIONS-ANGULAR_TYPESCRIPT_HTML_CSS",
+          "ASSERT-SKILL-MOBILE-APPLICATIONS-MOBILE_REST"
+        ]
+      }
+    ],
+    "assertion_ids": [
+      "ASSERT-HEADCOUNT",
+      "ASSERT-ANNUAL-REVENUE",
+      "ASSERT-CUSTOM-SOFTWARE",
+      "ASSERT-DB-MAINTENANCE",
+      "ASSERT-SERVICE-CAPACITY",
+      "ASSERT-SYSTEM-INTEGRATION",
+      "ASSERT-MOBILE-APPLICATIONS",
+      "ASSERT-ONCALL-COVERAGE",
+      "ASSERT-ONCALL-TEAM-COUNT",
+      "ASSERT-ISO-CERTIFICATION",
+      "ASSERT-ISO-CERTIFICATION-COUNT",
+      "ASSERT-INSURANCE-COVERAGE",
+      "ASSERT-REGISTRATION-STATUS",
+      "ASSERT-WORKFORCE-SOFTWARE_ENGINEERING",
+      "ASSERT-WORKFORCE-APPLICATION_MAINTENANCE_SUPPORT",
+      "ASSERT-WORKFORCE-QUALITY_ASSURANCE_TESTING",
+      "ASSERT-WORKFORCE-PROJECT_MANAGEMENT_BUSINESS_ANALYSIS",
+      "ASSERT-WORKFORCE-IT_INFRASTRUCTURE_SECURITY",
+      "ASSERT-WORKFORCE-MANAGEMENT_FINANCE_ADMINISTRATION",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-JAVA",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-SPRING_BOOT",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-CSHARP_DOTNET",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-SQL",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-REST_APIS",
+      "ASSERT-SKILL-CUSTOM-SOFTWARE-GIT_TESTING",
+      "ASSERT-SKILL-WEB-MAINTENANCE-POSTGRESQL",
+      "ASSERT-SKILL-WEB-MAINTENANCE-MICROSOFT_SQL_SERVER",
+      "ASSERT-SKILL-WEB-MAINTENANCE-INCIDENT_MANAGEMENT",
+      "ASSERT-SKILL-WEB-MAINTENANCE-RELEASE_MANAGEMENT",
+      "ASSERT-SKILL-WEB-MAINTENANCE-APPLICATION_TESTING",
+      "ASSERT-SKILL-SYSTEM-INTEGRATION-REST_SOAP",
+      "ASSERT-SKILL-SYSTEM-INTEGRATION-JSON_XML",
+      "ASSERT-SKILL-SYSTEM-INTEGRATION-DATA_MIGRATION_VALIDATION",
+      "ASSERT-SKILL-SYSTEM-INTEGRATION-ETL_SCRIPTS",
+      "ASSERT-SKILL-MOBILE-APPLICATIONS-ANDROID_KOTLIN",
+      "ASSERT-SKILL-MOBILE-APPLICATIONS-ANGULAR_TYPESCRIPT_HTML_CSS",
+      "ASSERT-SKILL-MOBILE-APPLICATIONS-MOBILE_REST",
+      "ASSERT-MAINTENANCE-SUPPORT-HEADCOUNT",
+      "ASSERT-STANDARD-SUPPORT-HOURS",
+      "ASSERT-MAINTENANCE-AVAILABLE-FTE",
+      "ASSERT-QUANTIFIED-DELIVERY-CAPACITY",
+      "ASSERT-AVAILABLE-ONCALL-TEAMS",
+      "ASSERT-NEW-CONTRACT-RESPONSE-COMMITMENT",
+      "ASSERT-TENDER-RESOURCE-ALLOCATION",
+      "ASSERT-ANNUAL-REVENUE-REFERENCE-YEAR",
+      "ASSERT-MULTIYEAR-REVENUE-EVIDENCE",
+      "ASSERT-HISTORICAL-WORKFORCE-BY-OCCUPATION",
+      "ASSERT-PROPOSED-SUBCONTRACTING-PLAN",
+      "ASSERT-LEGAL-FORM",
+      "ASSERT-PROFESSIONAL-LIABILITY-HELD",
+      "ASSERT-PROFESSIONAL-LIABILITY-BASIS",
+      "ASSERT-PROFESSIONAL-LIABILITY-VALID-FROM",
+      "ASSERT-PROFESSIONAL-LIABILITY-VALID-TO",
+      "ASSERT-PROFESSIONAL-LIABILITY-ACTIVITIES",
+      "ASSERT-ANNUAL-AGGREGATE-COVERAGE",
+      "ASSERT-INSURANCE-RENEWAL",
+      "ASSERT-TAX-CLEARANCE",
+      "ASSERT-TENDER-DECLARATIONS"
+    ]
+  },
+  "evidence_records": [
+    {
+      "evidence_id": "EVID-COMPANY-PROFILE",
+      "label": "Synthetic company profile",
+      "kind": "profile_statement",
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-PROFILE",
+        "locator": "fictional company profile"
+      },
+      "summary": "Synthetic profile assumptions, not real company records.",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "EVID-SERVICE-CATALOGUE",
+      "label": "Synthetic service catalogue",
+      "kind": "service_catalogue",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-SERVICE-CATALOGUE",
+        "locator": "fictional internal service catalogue"
+      },
+      "summary": "A fictional structured service catalogue created for this test dataset.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/service-catalogue"
+    },
+    {
+      "evidence_id": "EVID-FINANCIAL-SUMMARY",
+      "label": "Synthetic financial summary",
+      "kind": "financial_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-FINANCIAL-SUMMARY",
+        "locator": "fictional annual profile summary"
+      },
+      "summary": "Synthetic planning record for company-level annual revenue.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/financial-summary"
+    },
+    {
+      "evidence_id": "EVID-INSURANCE-SCHEDULE",
+      "label": "Synthetic insurance schedule",
+      "kind": "insurance_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-INSURANCE-SCHEDULE",
+        "locator": "fictional policy summary"
+      },
+      "summary": "Synthetic professional liability policy summary with coverage amount.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/insurance-schedule"
+    },
+    {
+      "evidence_id": "EVID-ISO-REGISTER",
+      "label": "Synthetic certification register",
+      "kind": "formal_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-CERTIFICATION-REGISTER",
+        "locator": "fictional certification register"
+      },
+      "summary": "Synthetic register states no ISO 27001 certificate is held.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/certification-register"
+    },
+    {
+      "evidence_id": "EVID-REGISTRATION-CHECK",
+      "label": "Synthetic registration verification record",
+      "kind": "formal_record",
+      "evidence_level": "verified",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-REGISTRATION",
+        "locator": "fictional registration record"
+      },
+      "summary": "Synthetic consistency check for an invented registration-status assertion; not a real registry lookup.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/registration-record",
+      "verification": {
+        "reviewer_role": "synthetic_fixture_reviewer",
+        "method": "cross_field_consistency_check",
+        "verified_at": "2026-12-01T12:00:00Z",
+        "scope": "internal consistency of the invented registration assertion only",
+        "synthetic_validation": true
+      }
+    },
+    {
+      "evidence_id": "EVID-ONCALL-MANAGEMENT",
+      "label": "Synthetic support plan summary",
+      "kind": "company_document",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-SUPPORT-PLAN",
+        "locator": "fictional support plan"
+      },
+      "summary": "Synthetic support plan claims continuous coverage.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/support-plan"
+    },
+    {
+      "evidence_id": "EVID-ONCALL-STAFFING",
+      "label": "Synthetic staffing note",
+      "kind": "company_document",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-STAFFING-NOTE",
+        "locator": "fictional staffing note"
+      },
+      "summary": "A separate synthetic staffing note describes business-hours-only coverage.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/staffing-note"
+    },
+    {
+      "evidence_id": "EVID-REF-001",
+      "label": "Synthetic ordering platform reference record",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-001",
+        "locator": "fictional project reference"
+      },
+      "summary": "Synthetic reference record with scope and project period.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/references/001"
+    },
+    {
+      "evidence_id": "EVID-REF-002",
+      "label": "Synthetic municipal portal reference record",
+      "kind": "reference_record",
+      "evidence_level": "verified",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-002",
+        "locator": "fictional project reference"
+      },
+      "summary": "Synthetic reference record checked for internal fixture consistency only.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/references/002",
+      "verification": {
+        "reviewer_role": "synthetic_fixture_reviewer",
+        "method": "cross_field_consistency_check",
+        "verified_at": "2026-12-01T12:00:00Z",
+        "scope": "internal consistency of this invented reference record only",
+        "synthetic_validation": true
+      }
+    },
+    {
+      "evidence_id": "EVID-REF-003",
+      "label": "Synthetic mobile application reference statement",
+      "kind": "reference_record",
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-003",
+        "locator": "fictional project statement"
+      },
+      "summary": "Synthetic self-reported project summary; contract value is not provided.",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "EVID-REF-004",
+      "label": "Synthetic ERP integration reference record",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-004",
+        "locator": "fictional project reference"
+      },
+      "summary": "Synthetic reference record for integration delivery.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/references/004"
+    },
+    {
+      "evidence_id": "EVID-REF-005",
+      "label": "Synthetic data migration reference record",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-005",
+        "locator": "fictional project reference"
+      },
+      "summary": "Synthetic record with partial date and no recorded contract value.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/references/005"
+    },
+    {
+      "evidence_id": "EVID-REF-006",
+      "label": "Synthetic database support project statement",
+      "kind": "reference_record",
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-006",
+        "locator": "fictional project statement"
+      },
+      "summary": "Synthetic self-reported support project with unknown date and value.",
+      "synthetic": true
+    },
+    {
+      "evidence_id": "EVID-REF-007",
+      "label": "Synthetic cloud migration reference record",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-REF-007",
+        "locator": "fictional project reference"
+      },
+      "summary": "Synthetic record with a known project value but incomplete dates.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/references/007"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-001-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-001",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-001-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-001; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-001-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-002-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-002",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-002-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-002; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-002-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-003-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-003",
+      "kind": "reference_record",
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-003-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-003; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-003-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-004-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-004",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-004-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-004; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-004-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-005-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-005",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-005-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-005; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-005-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-006-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-006",
+      "kind": "reference_record",
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-006-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-006; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-006-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-SYNTH-007-V2-DETAIL",
+      "label": "Synthetic V2 scoped project detail REF-SYNTH-007",
+      "kind": "reference_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-SYNTH-007-V2-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic scope and technology enrichment for REF-SYNTH-007; not an independently collected client record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-synth-007-v2-detail"
+    },
+    {
+      "evidence_id": "EVID-V2-SUPPORT-DETAIL",
+      "label": "Synthetic V2 support and operating-hours detail",
+      "kind": "company_document",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-V2-SUPPORT-DETAIL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic operating-hours assumption; does not establish on-call staffing or future response commitments.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-v2-support-detail"
+    },
+    {
+      "evidence_id": "EVID-V2-FINANCIAL-PERIOD",
+      "label": "Synthetic V2 financial reporting period",
+      "kind": "financial_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-V2-FINANCIAL-PERIOD",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic statement that the EUR 9.2m annual revenue assumption refers to 2025; no multi-year series is provided.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-v2-financial-period"
+    },
+    {
+      "evidence_id": "EVID-V2-LEGAL-FORM",
+      "label": "Synthetic V2 legal form record",
+      "kind": "formal_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-V2-LEGAL-FORM",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic legal-form assumption; not an external register record.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-v2-legal-form"
+    },
+    {
+      "evidence_id": "EVID-V2-INSURANCE-SCOPE-PERIOD",
+      "label": "Synthetic V2 insurance scope and period",
+      "kind": "insurance_record",
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-V2-V2-INSURANCE-SCOPE-PERIOD",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "summary": "Authored synthetic policy details scoped to professional liability; renewal and annual aggregate remain unknown.",
+      "synthetic": true,
+      "artifact_ref": "fixture://teuto/v2/evid-v2-insurance-scope-period"
+    }
+  ],
+  "assertions": [
+    {
+      "assertion_id": "ASSERT-HEADCOUNT",
+      "subject_key": "company.employee_count",
+      "statement": "The synthetic company profile assumes 85 employees.",
+      "fact": {
+        "state": "present",
+        "value": 85
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-ANNUAL-REVENUE",
+      "subject_key": "company.annual_revenue_eur",
+      "statement": "The synthetic annual revenue assumption is EUR 9.2 million.",
+      "fact": {
+        "state": "present",
+        "value": 9200000
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-FINANCIAL-SUMMARY"
+      },
+      "evidence_ids": [
+        "EVID-FINANCIAL-SUMMARY"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-CUSTOM-SOFTWARE",
+      "subject_key": "service.custom_software",
+      "statement": "Custom software development is in the synthetic service portfolio.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-SERVICE-CATALOGUE"
+      },
+      "evidence_ids": [
+        "EVID-SERVICE-CATALOGUE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-DB-MAINTENANCE",
+      "subject_key": "service.database_application_maintenance",
+      "statement": "Database-backed web application maintenance is in the synthetic service portfolio.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-SERVICE-CATALOGUE"
+      },
+      "evidence_ids": [
+        "EVID-SERVICE-CATALOGUE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SERVICE-CAPACITY",
+      "subject_key": "service.quantified_scope_capacity",
+      "statement": "No documented company record currently quantifies delivery capacity for multi-application service scopes.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-SYSTEM-INTEGRATION",
+      "subject_key": "service.system_integration",
+      "statement": "System integration is a synthetic company capability assertion.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-MOBILE-APPLICATIONS",
+      "subject_key": "service.mobile_applications",
+      "statement": "Web and mobile applications are listed in the synthetic service catalogue.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-SERVICE-CATALOGUE"
+      },
+      "evidence_ids": [
+        "EVID-SERVICE-CATALOGUE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-ONCALL-COVERAGE",
+      "subject_key": "delivery.continuous_support_coverage",
+      "statement": "Synthetic company records conflict on whether continuous support coverage is staffed.",
+      "fact": {
+        "state": "contradictory",
+        "observations": [
+          {
+            "observation_id": "OBS-ONCALL-PLAN",
+            "value": "24-hour rota available",
+            "evidence_id": "EVID-ONCALL-MANAGEMENT",
+            "provenance": {
+              "source_kind": "company_document",
+              "source_id": "SYNTH-TEUTO-SUPPORT-PLAN"
+            }
+          },
+          {
+            "observation_id": "OBS-ONCALL-STAFFING",
+            "value": "business-hours coverage only",
+            "evidence_id": "EVID-ONCALL-STAFFING",
+            "provenance": {
+              "source_kind": "company_document",
+              "source_id": "SYNTH-TEUTO-STAFFING-NOTE"
+            }
+          }
+        ]
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "inventory_review",
+        "source_id": "SYNTH-TEUTO-SUPPORT-REVIEW"
+      },
+      "evidence_ids": [
+        "EVID-ONCALL-MANAGEMENT",
+        "EVID-ONCALL-STAFFING"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-ONCALL-TEAM-COUNT",
+      "subject_key": "delivery.oncall_team_count",
+      "statement": "No reliable on-call team count is supplied in this synthetic profile.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-ISO-CERTIFICATION",
+      "subject_key": "formal.iso_27001_held",
+      "statement": "The synthetic register explicitly states that ISO 27001 certification is not held.",
+      "fact": {
+        "state": "explicit_negative",
+        "value": false
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-CERTIFICATION-REGISTER"
+      },
+      "evidence_ids": [
+        "EVID-ISO-REGISTER"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-ISO-CERTIFICATION-COUNT",
+      "subject_key": "formal.iso_27001_certificate_count",
+      "statement": "The synthetic register records zero ISO 27001 certificates.",
+      "fact": {
+        "state": "present",
+        "value": 0
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-CERTIFICATION-REGISTER"
+      },
+      "evidence_ids": [
+        "EVID-ISO-REGISTER"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-INSURANCE-COVERAGE",
+      "subject_key": "formal.professional_liability_coverage_eur",
+      "statement": "The synthetic insurance schedule lists EUR 1,500,000 coverage.",
+      "fact": {
+        "state": "present",
+        "value": 1500000
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-TEUTO-INSURANCE-SCHEDULE"
+      },
+      "evidence_ids": [
+        "EVID-INSURANCE-SCHEDULE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-REGISTRATION-STATUS",
+      "subject_key": "formal.registration_status",
+      "statement": "The synthetic registration assertion is internally consistent within this fixture.",
+      "fact": {
+        "state": "present",
+        "value": "active"
+      },
+      "evidence_level": "verified",
+      "provenance": {
+        "source_kind": "synthetic_fixture",
+        "source_id": "SYNTH-TEUTO-REGISTRATION"
+      },
+      "evidence_ids": [
+        "EVID-REGISTRATION-CHECK"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-SOFTWARE_ENGINEERING",
+      "subject_key": "company.workforce.function.software_engineering_employees",
+      "statement": "Synthetic self-reported workforce assumption: 48 employees in Software Engineering.",
+      "fact": {
+        "state": "present",
+        "value": 48
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-SOFTWARE_ENGINEERING",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-APPLICATION_MAINTENANCE_SUPPORT",
+      "subject_key": "company.workforce.function.application_maintenance_support_employees",
+      "statement": "Synthetic self-reported workforce assumption: 12 employees in Application Maintenance & Support.",
+      "fact": {
+        "state": "present",
+        "value": 12
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-APPLICATION_MAINTENANCE_SUPPORT",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-QUALITY_ASSURANCE_TESTING",
+      "subject_key": "company.workforce.function.quality_assurance_testing_employees",
+      "statement": "Synthetic self-reported workforce assumption: 8 employees in Quality Assurance & Testing.",
+      "fact": {
+        "state": "present",
+        "value": 8
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-QUALITY_ASSURANCE_TESTING",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-PROJECT_MANAGEMENT_BUSINESS_ANALYSIS",
+      "subject_key": "company.workforce.function.project_management_business_analysis_employees",
+      "statement": "Synthetic self-reported workforce assumption: 7 employees in Project Management & Business Analysis.",
+      "fact": {
+        "state": "present",
+        "value": 7
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-PROJECT_MANAGEMENT_BUSINESS_ANALYSIS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-IT_INFRASTRUCTURE_SECURITY",
+      "subject_key": "company.workforce.function.it_infrastructure_security_employees",
+      "statement": "Synthetic self-reported workforce assumption: 4 employees in IT Infrastructure & Security.",
+      "fact": {
+        "state": "present",
+        "value": 4
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-IT_INFRASTRUCTURE_SECURITY",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-WORKFORCE-MANAGEMENT_FINANCE_ADMINISTRATION",
+      "subject_key": "company.workforce.function.management_finance_administration_employees",
+      "statement": "Synthetic self-reported workforce assumption: 6 employees in Management, Finance & Administration.",
+      "fact": {
+        "state": "present",
+        "value": 6
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-WORKFORCE-MANAGEMENT_FINANCE_ADMINISTRATION",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-JAVA",
+      "subject_key": "service.custom_software.technology.java",
+      "statement": "Synthetic documented capability assertion: Java.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-JAVA",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL",
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-SPRING_BOOT",
+      "subject_key": "service.custom_software.technology.spring_boot",
+      "statement": "Synthetic documented capability assertion: Spring Boot.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-SPRING_BOOT",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-CSHARP_DOTNET",
+      "subject_key": "service.custom_software.technology.csharp_dotnet",
+      "statement": "Synthetic documented capability assertion: C# and .NET.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-CSHARP_DOTNET",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-SQL",
+      "subject_key": "service.custom_software.technology.sql",
+      "statement": "Synthetic documented capability assertion: SQL.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-SQL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL",
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-REST_APIS",
+      "subject_key": "service.custom_software.technology.rest_apis",
+      "statement": "Synthetic documented capability assertion: REST APIs.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-REST_APIS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL",
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-CUSTOM-SOFTWARE-GIT_TESTING",
+      "subject_key": "service.custom_software.technology.git_testing",
+      "statement": "Synthetic self reported capability assertion: Git and software testing.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-SKILL-CUSTOM-SOFTWARE-GIT_TESTING",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-WEB-MAINTENANCE-POSTGRESQL",
+      "subject_key": "service.web_maintenance.technology.postgresql",
+      "statement": "Synthetic documented capability assertion: PostgreSQL.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-WEB-MAINTENANCE-POSTGRESQL",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-WEB-MAINTENANCE-MICROSOFT_SQL_SERVER",
+      "subject_key": "service.web_maintenance.technology.microsoft_sql_server",
+      "statement": "Synthetic documented capability assertion: Microsoft SQL Server.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-WEB-MAINTENANCE-MICROSOFT_SQL_SERVER",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-WEB-MAINTENANCE-INCIDENT_MANAGEMENT",
+      "subject_key": "service.web_maintenance.technology.incident_management",
+      "statement": "Synthetic documented capability assertion: Incident analysis and management.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-WEB-MAINTENANCE-INCIDENT_MANAGEMENT",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-WEB-MAINTENANCE-RELEASE_MANAGEMENT",
+      "subject_key": "service.web_maintenance.technology.release_management",
+      "statement": "Synthetic documented capability assertion: Release support and management.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-WEB-MAINTENANCE-RELEASE_MANAGEMENT",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-WEB-MAINTENANCE-APPLICATION_TESTING",
+      "subject_key": "service.web_maintenance.technology.application_testing",
+      "statement": "Synthetic documented capability assertion: Application and regression testing.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-WEB-MAINTENANCE-APPLICATION_TESTING",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-001-V2-DETAIL",
+        "EVID-SYNTH-002-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-SYSTEM-INTEGRATION-REST_SOAP",
+      "subject_key": "service.system_integration.technology.rest_soap",
+      "statement": "Synthetic documented capability assertion: REST and SOAP integration.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-SYSTEM-INTEGRATION-REST_SOAP",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-004-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-SYSTEM-INTEGRATION-JSON_XML",
+      "subject_key": "service.system_integration.technology.json_xml",
+      "statement": "Synthetic documented capability assertion: JSON and XML transformation.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-SYSTEM-INTEGRATION-JSON_XML",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-004-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-SYSTEM-INTEGRATION-DATA_MIGRATION_VALIDATION",
+      "subject_key": "service.system_integration.technology.data_migration_validation",
+      "statement": "Synthetic documented capability assertion: Data migration and validation.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-SYSTEM-INTEGRATION-DATA_MIGRATION_VALIDATION",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-004-V2-DETAIL",
+        "EVID-SYNTH-005-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-SYSTEM-INTEGRATION-ETL_SCRIPTS",
+      "subject_key": "service.system_integration.technology.etl_scripts",
+      "statement": "Synthetic documented capability assertion: ETL scripts.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-SKILL-SYSTEM-INTEGRATION-ETL_SCRIPTS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-005-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-MOBILE-APPLICATIONS-ANDROID_KOTLIN",
+      "subject_key": "service.mobile_applications.technology.android_kotlin",
+      "statement": "Synthetic self reported capability assertion: Android and Kotlin.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-SKILL-MOBILE-APPLICATIONS-ANDROID_KOTLIN",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-003-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-MOBILE-APPLICATIONS-ANGULAR_TYPESCRIPT_HTML_CSS",
+      "subject_key": "service.mobile_applications.technology.angular_typescript_html_css",
+      "statement": "Synthetic self reported capability assertion: Angular, TypeScript and HTML/CSS.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-SKILL-MOBILE-APPLICATIONS-ANGULAR_TYPESCRIPT_HTML_CSS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-SKILL-MOBILE-APPLICATIONS-MOBILE_REST",
+      "subject_key": "service.mobile_applications.technology.mobile_rest",
+      "statement": "Synthetic self reported capability assertion: Mobile REST connectivity.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-SKILL-MOBILE-APPLICATIONS-MOBILE_REST",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-SYNTH-003-V2-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-MAINTENANCE-SUPPORT-HEADCOUNT",
+      "subject_key": "delivery.maintenance_support_headcount",
+      "statement": "Synthetic self-reported assumption: 12 employees are assigned to application maintenance and support functions.",
+      "fact": {
+        "state": "present",
+        "value": 12
+      },
+      "evidence_level": "self_reported",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-V2-MAINTENANCE-SUPPORT-HEADCOUNT",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-COMPANY-PROFILE"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-STANDARD-SUPPORT-HOURS",
+      "subject_key": "delivery.standard_support_hours",
+      "statement": "Synthetic documented operating-hours assumption: Monday to Friday, 09:00–17:00 Europe/Berlin.",
+      "fact": {
+        "state": "present",
+        "value": "Monday–Friday 09:00–17:00 Europe/Berlin"
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-STANDARD-SUPPORT-HOURS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-SUPPORT-DETAIL"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-MAINTENANCE-AVAILABLE-FTE",
+      "subject_key": "service.maintenance.available_fte",
+      "statement": "Available maintenance FTE is unknown.",
+      "fact": {
+        "state": "unknown"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-QUANTIFIED-DELIVERY-CAPACITY",
+      "subject_key": "service.tender_specific.delivery_capacity",
+      "statement": "Tender-specific quantified delivery capacity is missing.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-AVAILABLE-ONCALL-TEAMS",
+      "subject_key": "delivery.available_oncall_teams",
+      "statement": "The number of available on-call teams is unknown.",
+      "fact": {
+        "state": "unknown"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-NEW-CONTRACT-RESPONSE-COMMITMENT",
+      "subject_key": "delivery.new_contract_response_time_commitment",
+      "statement": "Binding response-time commitments for new contracts are unknown.",
+      "fact": {
+        "state": "unknown"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-TENDER-RESOURCE-ALLOCATION",
+      "subject_key": "delivery.tender_specific_resource_allocation",
+      "statement": "Tender-specific resource allocation is missing.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-ANNUAL-REVENUE-REFERENCE-YEAR",
+      "subject_key": "company.annual_revenue_reference_year",
+      "statement": "The synthetic EUR 9.2m annual revenue assumption refers to reporting year 2025.",
+      "fact": {
+        "state": "present",
+        "value": 2025
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-ANNUAL-REVENUE-REFERENCE-YEAR",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-FINANCIAL-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-MULTIYEAR-REVENUE-EVIDENCE",
+      "subject_key": "company.multiyear_revenue_evidence",
+      "statement": "Multi-year revenue evidence is incomplete.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-HISTORICAL-WORKFORCE-BY-OCCUPATION",
+      "subject_key": "company.historical_workforce_by_occupation",
+      "statement": "Historical average workforce figures by occupational group for the requested calendar years are missing.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-PROPOSED-SUBCONTRACTING-PLAN",
+      "subject_key": "company.proposed_subcontracting_plan",
+      "statement": "The proposed offer composition and any subcontracting plan are not provided.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-LEGAL-FORM",
+      "subject_key": "formal.legal_form",
+      "statement": "The synthetic company legal form is GmbH.",
+      "fact": {
+        "state": "present",
+        "value": "GmbH"
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-LEGAL-FORM",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-LEGAL-FORM"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-PROFESSIONAL-LIABILITY-HELD",
+      "subject_key": "formal.professional_liability_held",
+      "statement": "The synthetic company profile states that professional liability insurance is held.",
+      "fact": {
+        "state": "present",
+        "value": true
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-PROFESSIONAL-LIABILITY-HELD",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-INSURANCE-SCOPE-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-PROFESSIONAL-LIABILITY-BASIS",
+      "subject_key": "formal.professional_liability_coverage_basis",
+      "statement": "The synthetic policy amount is EUR 1.5m per insured event.",
+      "fact": {
+        "state": "present",
+        "value": "per_insured_event"
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-PROFESSIONAL-LIABILITY-BASIS",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-INSURANCE-SCOPE-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-PROFESSIONAL-LIABILITY-VALID-FROM",
+      "subject_key": "formal.professional_liability_valid_from",
+      "statement": "The synthetic policy period starts on 2026-07-01.",
+      "fact": {
+        "state": "present",
+        "value": "2026-07-01"
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-PROFESSIONAL-LIABILITY-VALID-FROM",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-INSURANCE-SCOPE-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-PROFESSIONAL-LIABILITY-VALID-TO",
+      "subject_key": "formal.professional_liability_valid_to",
+      "statement": "The synthetic policy period ends on 2027-06-30.",
+      "fact": {
+        "state": "present",
+        "value": "2027-06-30"
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-PROFESSIONAL-LIABILITY-VALID-TO",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-INSURANCE-SCOPE-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-PROFESSIONAL-LIABILITY-ACTIVITIES",
+      "subject_key": "formal.professional_liability_covered_activities",
+      "statement": "The synthetic policy lists custom software development, application maintenance and system integration as covered activities.",
+      "fact": {
+        "state": "present",
+        "value": [
+          "custom software development",
+          "application maintenance",
+          "system integration"
+        ]
+      },
+      "evidence_level": "documented",
+      "provenance": {
+        "source_kind": "company_document",
+        "source_id": "SYNTH-V2-PROFESSIONAL-LIABILITY-ACTIVITIES",
+        "locator": "authored synthetic V2 enrichment"
+      },
+      "evidence_ids": [
+        "EVID-V2-INSURANCE-SCOPE-PERIOD"
+      ]
+    },
+    {
+      "assertion_id": "ASSERT-ANNUAL-AGGREGATE-COVERAGE",
+      "subject_key": "formal.professional_liability_annual_aggregate_eur",
+      "statement": "Annual aggregate policy coverage is unknown.",
+      "fact": {
+        "state": "unknown"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-INSURANCE-RENEWAL",
+      "subject_key": "formal.professional_liability_renewal_confirmed",
+      "statement": "Policy renewal is unconfirmed.",
+      "fact": {
+        "state": "unknown"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-TAX-CLEARANCE",
+      "subject_key": "formal.tax_clearance_documentation",
+      "statement": "Tax clearance documentation is missing.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    },
+    {
+      "assertion_id": "ASSERT-TENDER-DECLARATIONS",
+      "subject_key": "formal.tender_specific_declarations",
+      "statement": "Tender-specific declarations have not been prepared or reviewed.",
+      "fact": {
+        "state": "missing"
+      },
+      "evidence_level": "not_provided",
+      "provenance": {
+        "source_kind": "company_profile",
+        "source_id": "SYNTH-TEUTO-PROFILE"
+      },
+      "evidence_ids": []
+    }
+  ],
+  "reference_inventory": {
+    "inventory_id": "INVENTORY-TEUTO-SYNTH",
+    "status": "partial",
+    "coverage_scope": "Seven fictional example records for schema and qualification-path testing; not a complete company inventory.",
+    "as_of_date": "2026-12-01",
+    "known_gaps": [
+      "The synthetic list is intentionally incomplete and is not a real company reference register.",
+      "Several project periods, contract values, recipients, or supporting artifacts are unknown or incomplete."
+    ],
+    "projects": [
+      {
+        "project_id": "REF-SYNTH-001",
+        "label": "Synthetic B2B ordering platform",
+        "client_label": "Synthetic private-sector client A",
+        "recipient_type": "private_sector",
+        "sector": "retail",
+        "description": "B2B ordering portal with product catalogue, customer accounts, ordering workflows, relational database and API integration; maintenance, bug fixing, database changes, dependency updates and regression testing. Technologies: Java, Spring Boot, PostgreSQL, Angular and REST.",
+        "service_tags": [
+          "web_applications",
+          "database_maintenance"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "prime delivery team"
+        },
+        "date_completeness": "complete",
+        "start_date": "2024-02-01",
+        "end_date": "2025-08-31",
+        "contract_value_eur": {
+          "state": "present",
+          "value": 280000
+        },
+        "evidence_level": "documented",
+        "evidence_ids": [
+          "EVID-REF-001",
+          "EVID-SYNTH-001-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-001"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-002",
+        "label": "Synthetic municipal service portal",
+        "client_label": "Synthetic public-sector client A",
+        "recipient_type": "public_sector",
+        "sector": "public services",
+        "description": "Municipal service portal with digital forms, role-based access, relational database and integration with specialist applications; maintenance, incident analysis, updates and release support. Technologies: C#, ASP.NET Core, Microsoft SQL Server, Angular and REST. This V2 detail is documented synthetic enrichment, not covered by the preserved V1 verification record.",
+        "service_tags": [
+          "web_applications",
+          "database_maintenance",
+          "public_sector"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "delivery partner"
+        },
+        "date_completeness": "complete",
+        "start_date": "2023-01-01",
+        "end_date": "2025-03-31",
+        "contract_value_eur": {
+          "state": "present",
+          "value": 610000
+        },
+        "evidence_level": "documented",
+        "evidence_ids": [
+          "EVID-REF-002",
+          "EVID-SYNTH-002-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-002"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-003",
+        "label": "Synthetic mobile field application",
+        "client_label": "Synthetic private-sector client B",
+        "recipient_type": "private_sector",
+        "sector": "industrial services",
+        "description": "Mobile inspection application with digital checklists, local buffering, synchronization to a central business database, backend integration and functional testing. Technologies: Android/Kotlin and REST. Details remain self-reported; project value remains unknown.",
+        "service_tags": [
+          "mobile_applications",
+          "database_integration"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "development team"
+        },
+        "date_completeness": "complete",
+        "start_date": "2024-05-01",
+        "end_date": "2025-01-31",
+        "contract_value_eur": {
+          "state": "unknown"
+        },
+        "evidence_level": "self_reported",
+        "evidence_ids": [
+          "EVID-REF-003",
+          "EVID-SYNTH-003-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-003"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-004",
+        "label": "Synthetic ERP integration",
+        "client_label": "Synthetic private-sector client C",
+        "recipient_type": "private_sector",
+        "sector": "manufacturing",
+        "description": "ERP, warehouse and reporting interfaces; data mapping, XML/JSON transformation, interface validation, error handling and integration testing. Technologies: REST, SOAP, XML, JSON and SQL.",
+        "service_tags": [
+          "system_integration",
+          "interfaces",
+          "database_applications"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "integration lead"
+        },
+        "date_completeness": "complete",
+        "start_date": "2021-09-01",
+        "end_date": "2023-04-30",
+        "contract_value_eur": {
+          "state": "present",
+          "value": 430000
+        },
+        "evidence_level": "documented",
+        "evidence_ids": [
+          "EVID-REF-004",
+          "EVID-SYNTH-004-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-004"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-005",
+        "label": "Synthetic data migration",
+        "client_label": "Synthetic private-sector client D",
+        "recipient_type": "private_sector",
+        "sector": "professional services",
+        "description": "Relational application data migration, mapping, transformation, data-quality validation and target-system consistency checks. Technologies: SQL and ETL scripts. Project completion and value remain unknown or missing as in V1.",
+        "service_tags": [
+          "database_migration",
+          "data_quality"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "technical delivery team"
+        },
+        "date_completeness": "partial",
+        "start_date": "2024-01-01",
+        "end_date": null,
+        "contract_value_eur": {
+          "state": "missing"
+        },
+        "evidence_level": "documented",
+        "evidence_ids": [
+          "EVID-REF-005",
+          "EVID-SYNTH-005-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-005"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-006",
+        "label": "Synthetic database support engagement",
+        "client_label": "Synthetic public-sector client B",
+        "recipient_type": "public_sector",
+        "sector": "education",
+        "description": "Support and maintenance of a database-backed case-management application, incident analysis, application fixes and assistance with database changes. Technologies, dates and value remain unknown; details remain self-reported.",
+        "service_tags": [
+          "database_maintenance",
+          "application_support"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "support team"
+        },
+        "date_completeness": "unknown",
+        "start_date": null,
+        "end_date": null,
+        "contract_value_eur": {
+          "state": "unknown"
+        },
+        "evidence_level": "self_reported",
+        "evidence_ids": [
+          "EVID-REF-006",
+          "EVID-SYNTH-006-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-006"
+        },
+        "synthetic": true
+      },
+      {
+        "project_id": "REF-SYNTH-007",
+        "label": "Synthetic cloud migration",
+        "client_label": "Synthetic private-sector client E",
+        "recipient_type": "private_sector",
+        "sector": "logistics",
+        "description": "Migration of a web service and database to a managed cloud environment, deployment preparation, data transfer, functional testing and go-live assistance. Start date remains missing and provider unknown.",
+        "service_tags": [
+          "cloud_migration",
+          "web_applications",
+          "database_applications"
+        ],
+        "project_role": {
+          "state": "present",
+          "value": "technical delivery team"
+        },
+        "date_completeness": "partial",
+        "start_date": null,
+        "end_date": "2022-10-31",
+        "contract_value_eur": {
+          "state": "present",
+          "value": 150000
+        },
+        "evidence_level": "documented",
+        "evidence_ids": [
+          "EVID-REF-007",
+          "EVID-SYNTH-007-V2-DETAIL"
+        ],
+        "provenance": {
+          "source_kind": "synthetic_fixture",
+          "source_id": "SYNTH-REF-007"
+        },
+        "synthetic": true
+      }
+    ]
+  },
+  "sessions": []
+}

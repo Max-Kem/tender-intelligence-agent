@@ -1,0 +1,79 @@
+{
+  "evidence_type": "r2_12_2_frozen_held_out_synthetic_evaluation",
+  "frozen_at": "2026-12-04T00:25:21.342773+00:00",
+  "branch": "round2-dev",
+  "head": "5468171ff2f28377f53175ee49618346f3012c96",
+  "model_configuration": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "store": false,
+    "automatic_retries": 0,
+    "external_tracing_default": false
+  },
+  "limits": {
+    "maximum_model_calls": 25,
+    "maximum_reserved_cost_usd": 0.2,
+    "case_count": 12
+  },
+  "preflight": {
+    "case_count": 12,
+    "unique_case_ids": true,
+    "all_workspaces_validate": true,
+    "all_source_units_parse": true,
+    "expected_status_count": 13,
+    "expected_question_link_count": 7,
+    "expected_labels_separate_from_model_payload": true,
+    "classification": "synthetic",
+    "source_languages": [
+      "de",
+      "en"
+    ],
+    "lot_applicability_states": [
+      "confirmed",
+      "not_applicable",
+      "notice_level",
+      "unknown"
+    ],
+    "scoped_reassessment_case": "SYN-F12-12",
+    "labels_separate_from_model_payload": true,
+    "caps": {
+      "maximum_model_calls": 25,
+      "maximum_reserved_cost_usd": 0.2
+    }
+  },
+  "hashes": {
+    "test_cases.json": "248cf1459f0e159ba65466b4b79cac319388d6943ec22608404cdf824e57a336",
+    "expected_labels.json": "1021cd710b7feea4ca1881c124de3d853ed75d2b88677eb53afe931101cde113",
+    "acceptance_criteria.json": "eb40238e779e567765ff647f4531fa49a3273b0cc600a100535bbd6146ab7cc4",
+    "reassessment_plan.json": "9c07b6aba5607b84fe01ae99071b4bd8ba7baf6a3f8720838c0939e903be8184",
+    "use_case_definition.md": "a6f7e7380392c0f7a1481d8623b83192105b947d34d9e4540a56bf36dfb0616d",
+    "implementation": {
+      "mvp/engine/__init__.py": "3863c41c7576dacd07de9c9ea14f42e7398b2ad4019fbf498e9b22fba3c89046",
+      "mvp/engine/diagnostics.py": "c4018bfa4409085ee59e8ac805181f8d64de1c4e8cb77b448b2bf6a04720f128",
+      "mvp/engine/graph.py": "0ae6227ecb988ff699a333f84e521d19f091f924003849c09e52282c067c41b7",
+      "mvp/engine/prompts.py": "462c959ecab89d29a851c040080a2240698ba4117465103507b3b39e158f8788",
+      "mvp/engine/provider.py": "def9b00ea2dbc961571117e2270d1688e210f3a4ddbc9681c2ab21b02d5062de",
+      "mvp/engine/replay.py": "edb6a7940440861b5b2e628b48f8752f1b7b0946d4ecc0f88510fea6f56d565b",
+      "mvp/engine/rules.py": "c8531ec8dcf1399299ad10ae12281159015ff46bc0a47da40efbcce281867abb",
+      "mvp/engine/schemas.py": "e73a9070663053da098800fa31f3fea4bb56d6457aa6f5f5db60ddbfbf360eaa",
+      "mvp/engine/semantic_context.py": "9222f0c64b5bad6a46cf5af87dea22dbd881ecb6972206b5fa793d15bfec4e75",
+      "mvp/engine/semantic_contract.py": "88809fba420b7d2da14fa47a4e43df069e54d84aa2d942b6f4e65db48360ae8a",
+      "mvp/engine/source_coverage.py": "5a5f386d321184b12816741b48a8708518bb3c12e27ecc2c6dc7e3a5b94f78ac",
+      "mvp/engine/source_units.py": "5d01bd39d8dda1acac6a97a3e772494aac39822b54a4538b7d4f6627826cbc34",
+      "mvp/evaluation/final/run_final_evaluation.py": "b34bb5d4cb351bb9f644beadce69ba992cbaae8be3b8fffc50461a398940e194",
+      "mvp/evaluation/final/test_final_runner.py": "be049a47a35983cdb0611909ff328aa3e0235455834690b8c7797064819436c9",
+      "mvp/fixtures/synthetic_company_knowledge.json": "431d7b7465eb4f042f01b1fc474e197b6526b61f0afdc580f28af6ea84b7635c",
+      "mvp/loader.py": "7d5b41ba5ae76acc0fa54e162644365ecd1fe803e9a27f6c894e1e2ed92e3ee6",
+      "mvp/models/__init__.py": "8d4bc465a60fa884bc8b1351ce3e51b3a196ad66cc56b980509f5a3df7ee397b",
+      "mvp/models/assessment.py": "90dedc7c7be7d7e3f2b4b72127f9091380a0fdbe259a1471856de73ba2bb042b",
+      "mvp/models/base.py": "28acbe4fd8dbffccd19559b798268c0a20a0205b4ada9b003472447e2faaa8f4",
+      "mvp/models/company.py": "1300f0d0ec4cd45ab07c1fd4e4e86343341a4b323019759981b27eccd1cfd096",
+      "mvp/models/tender.py": "80c56b34fcdd7dc168ce3ff452676c2f38ffc878f55c9071d79ae365de068072",
+      "mvp/models/workspace.py": "0d0f358da5e364ba94d39498dcafd9dcdd25c83faa3d087ccc24f05cc2b79261",
+      "mvp/session_service.py": "ae03e709f49fe7c2bfbc9354beed4fb5330ab30dbd78ea032e4191cc6b7cc641",
+      "scripts/run_mvp_evaluation.py": "a86c105df5916a4f9829c425cbd1a8761b69eff510813340fd3ba54eac59f9e5",
+      "scripts/score_mvp_evaluation.py": "625d9dc8c10838d5952f87050062b669ceffa83690d8d9403259e008d0dd19d1"
+    }
+  },
+  "freeze_policy": "Write-once before inference; expected labels are hash-checked but never read by run_evaluation()."
+}

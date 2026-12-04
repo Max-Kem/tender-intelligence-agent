@@ -1,0 +1,668 @@
+{
+  "evidence_type": "offline_scoring_for_frozen_synthetic_evaluation",
+  "scored_at": "2026-12-02T12:02:22.458432+00:00",
+  "freeze_manifest": "freeze_manifest.json",
+  "scorer_note": "Post-run scoring-only correction: canonical extracted requirement rows do not contain materialized requirement_id; source-unit IDs on final findings are the stable join key. This changes no model inputs, outputs, labels, or acceptance targets.",
+  "case_count": 12,
+  "completed_cases": 11,
+  "status_accuracy": {
+    "correct": 2,
+    "denominator": 13,
+    "value": 0.1538
+  },
+  "question_routing": {
+    "correct_links": 4,
+    "denominator": 7,
+    "value": 0.5714
+  },
+  "grounding": {
+    "valid_findings": 12,
+    "denominator": 12,
+    "value": 1.0
+  },
+  "critical_false_supported_match_count": 0,
+  "critical_requirement_omission_count": 1,
+  "optional_clause_misclassification_count": 0,
+  "extra_question_target_link_count": 11,
+  "deadline_checks": {
+    "correct": 1,
+    "denominator": 1
+  },
+  "gates": {
+    "structural_validity": false,
+    "status_accuracy": false,
+    "zero_false_supported_match": true,
+    "zero_critical_omissions": false,
+    "zero_invented_mandatory": true,
+    "grounding": true,
+    "question_routing": false,
+    "zero_extra_question_target_links": false,
+    "deadline_precision": true
+  },
+  "overall_gate": "fail",
+  "case_scores": [
+    {
+      "case_id": "SYN-EVAL-01",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-01-SCOPE#0",
+          "expected_status": "supported_match",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The documented synthetic service catalogue includes custom software development; no quantified capacity threshold is stated."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [
+        {
+          "question_id": "Q-DF3615C88736D5",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-CE20AA774E56EA"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:20.448328Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-01-SCOPE"
+          ]
+        }
+      ],
+      "extra_question_target_links": 1,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-02",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-02-SCOPE#0",
+          "expected_status": "supported_match",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The documented synthetic service catalogue includes database-backed web application maintenance and support."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [
+        {
+          "question_id": "Q-0BC78036CC0D20",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-D4EEC07009890E"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:23.354623Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-02-SCOPE"
+          ]
+        }
+      ],
+      "extra_question_target_links": 1,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-03",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-03-CRIT#0",
+          "expected_status": "insufficient_evidence",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "On-call coverage evidence is contradictory and the required team count is missing; the profile cannot establish the stated delivery capacity."
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "company_question",
+          "recipient": "company_representative",
+          "target": "EX-EVAL-03-CRIT#0",
+          "correct": true
+        }
+      ],
+      "actual_questions": [
+        {
+          "question_id": "Q-63DA81A34A6D4B",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-C4073649359BD5"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:29.807841Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-03-CRIT"
+          ]
+        },
+        {
+          "question_id": "Q-DF749926CCAE26",
+          "text": "Please provide the missing information about delivery.continuous support coverage.",
+          "requirement_ids": [
+            "REQ-C4073649359BD5"
+          ],
+          "evidence_gap_assertion_ids": [
+            "ASSERT-ONCALL-COVERAGE"
+          ],
+          "recipient": "company_representative",
+          "reason": "The assessment identified a material company-information gap for this requirement.",
+          "requested_information": "Synthetic company records conflict on whether continuous support coverage is staffed.",
+          "requested_evidence": [],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:29.807841Z",
+          "category": "company_question",
+          "company_assertion_ids": [
+            "ASSERT-ONCALL-COVERAGE"
+          ]
+        },
+        {
+          "question_id": "Q-0F0E6A0ECC10A1",
+          "text": "Please provide the missing information about delivery.oncall team count.",
+          "requirement_ids": [
+            "REQ-C4073649359BD5"
+          ],
+          "evidence_gap_assertion_ids": [
+            "ASSERT-ONCALL-TEAM-COUNT"
+          ],
+          "recipient": "company_representative",
+          "reason": "The assessment identified a material company-information gap for this requirement.",
+          "requested_information": "No reliable on-call team count is supplied in this synthetic profile.",
+          "requested_evidence": [],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:29.807841Z",
+          "category": "company_question",
+          "company_assertion_ids": [
+            "ASSERT-ONCALL-TEAM-COUNT"
+          ]
+        }
+      ],
+      "extra_question_target_links": 1,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-04",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-04-CRIT#0",
+          "expected_status": "confirmed_gap",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The synthetic formal register explicitly records that ISO 27001 certification is not held."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [
+        {
+          "question_id": "Q-630B1A749EED59",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-A02B9BDBD39D72"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:33.395233Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-04-CRIT"
+          ]
+        }
+      ],
+      "extra_question_target_links": 1,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-05",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-05-CRIT#0",
+          "expected_status": "confirmed_gap",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The documented synthetic insurance schedule lists EUR 1,500,000, below the explicitly stated EUR 2,000,000 minimum."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [
+        {
+          "question_id": "Q-4C70969FEC3047",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-0FD1E419CE96C9"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:37.708636Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-05-CRIT"
+          ]
+        },
+        {
+          "question_id": "Q-B95FBD5C84C999",
+          "text": "Please provide a current insurance record confirming policy scope for the tendered activities and the policy's current validity period.",
+          "requirement_ids": [
+            "REQ-0FD1E419CE96C9"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "company_representative",
+          "reason": "The available information does not establish all tender-relevant policy details.",
+          "requested_information": "Please provide a current insurance record confirming policy scope for the tendered activities and the policy's current validity period.",
+          "requested_evidence": [
+            "Current insurance schedule or endorsement confirming policy scope for the tendered activities and the policy's current validity period"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:37.708636Z",
+          "category": "company_question",
+          "company_assertion_ids": []
+        }
+      ],
+      "extra_question_target_links": 2,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-06",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-06-CRIT#0",
+          "expected_status": "insufficient_evidence",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The reference inventory is marked partial; its two public-sector entries do not establish three qualifying, recent, comparable references."
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "company_question",
+          "recipient": "company_representative",
+          "target": "EX-EVAL-06-CRIT#0",
+          "correct": false
+        }
+      ],
+      "actual_questions": [
+        {
+          "question_id": "Q-E6BA26E34C1DB7",
+          "text": "Please clarify whether the source-listed condition is mandatory or optional for this offer. Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-10C414CB8D39E3"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The supplied source does not establish mandatory applicability. The retained tender text does not establish lot applicability.",
+          "requested_information": "Authoritative confirmation of whether the condition is mandatory or optional. An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:43.758105Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-06-CRIT"
+          ]
+        }
+      ],
+      "extra_question_target_links": 1,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-07",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-07-CRIT#0",
+          "expected_status": "insufficient_evidence",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "A maximum submission count does not establish which references the company intends to submit; the inventory contains candidates, not a submitted list."
+        },
+        {
+          "target": "EX-EVAL-07-CRIT#1",
+          "expected_status": "insufficient_evidence",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The inventory contains a potentially relevant private-sector candidate, but the system cannot treat it as selected for submission without company intent."
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "company_question",
+          "recipient": "company_representative",
+          "target": "EX-EVAL-07-CRIT#0",
+          "correct": true
+        },
+        {
+          "category": "company_question",
+          "recipient": "company_representative",
+          "target": "EX-EVAL-07-CRIT#1",
+          "correct": true
+        }
+      ],
+      "actual_questions": [
+        {
+          "question_id": "Q-2D1BB94DB3E149",
+          "text": "Please clarify whether the source-listed condition is mandatory or optional for this offer. Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-08699B557F5BD8"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The supplied source does not establish mandatory applicability. The retained tender text does not establish lot applicability.",
+          "requested_information": "Authoritative confirmation of whether the condition is mandatory or optional. An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:52.277080Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-07-CRIT"
+          ]
+        },
+        {
+          "question_id": "Q-2D46D80C2A479A",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-1D3DADA49B52B7"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:52.277080Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-07-CRIT"
+          ]
+        },
+        {
+          "question_id": "Q-01C006F6A4B510",
+          "text": "Which candidate reference projects, if any, are intended for submission and human comparability review against their existing supporting records?",
+          "requirement_ids": [
+            "REQ-1D3DADA49B52B7",
+            "REQ-08699B557F5BD8"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "company_representative",
+          "reason": "Reference count and date checks, semantic comparability, required metadata, and submission intent are distinct. The inventory does not record submission intent; comparability requires human review. Available required metadata is not requested again.",
+          "requested_information": "Which candidate reference projects, if any, are intended for submission and human comparability review against their existing supporting records?",
+          "requested_evidence": [],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:52.277080Z",
+          "category": "company_question",
+          "company_assertion_ids": []
+        }
+      ],
+      "extra_question_target_links": 2,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-08",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-08-CRIT#0",
+          "expected_status": "confirmed_gap",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": false,
+          "label_rationale": "The German source explicitly requires EUR 2,000,000; the synthetic documented schedule records EUR 1,500,000."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [
+        {
+          "question_id": "Q-6282E4248C9F0B",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-58BA10B5BA350C"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:55.889629Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-08-CRIT"
+          ]
+        },
+        {
+          "question_id": "Q-5B5C756E3B2CCD",
+          "text": "Please provide a current insurance record confirming the policy's current validity period.",
+          "requirement_ids": [
+            "REQ-58BA10B5BA350C"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "company_representative",
+          "reason": "The available information does not establish all tender-relevant policy details.",
+          "requested_information": "Please provide a current insurance record confirming the policy's current validity period.",
+          "requested_evidence": [
+            "Current insurance schedule or endorsement confirming the policy's current validity period"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T11:59:55.889629Z",
+          "category": "company_question",
+          "company_assertion_ids": [
+            "ASSERT-INSURANCE-COVERAGE"
+          ]
+        }
+      ],
+      "extra_question_target_links": 2,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-09",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-09-CRIT#0",
+          "expected_status": "unclear_requirement",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": true,
+          "label_rationale": "The clause names Lot A but explicitly leaves applicability unresolved; the workspace lot mapping is unknown."
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "tender_clarification_question",
+          "recipient": "contracting_authority",
+          "target": "EX-EVAL-09-CRIT#0",
+          "correct": false
+        }
+      ],
+      "actual_questions": [],
+      "extra_question_target_links": 0,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-10",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-10-CRIT#0",
+          "expected_status": "unclear_requirement",
+          "actual_statuses": [
+            "unclear_requirement"
+          ],
+          "correct": true,
+          "label_rationale": "The selected lot is unmapped, so applicability of the registration condition is unresolved. The separate date-only deadline is 2027-03-01 and remains date-only."
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "tender_clarification_question",
+          "recipient": "contracting_authority",
+          "target": "EX-EVAL-10-CRIT#0",
+          "correct": true
+        }
+      ],
+      "actual_questions": [
+        {
+          "question_id": "Q-BE9C6212E909ED",
+          "text": "Please clarify whether this condition applies to the selected lot and identify the applicable lot or lots.",
+          "requirement_ids": [
+            "REQ-5B457C4AEEE5CA"
+          ],
+          "evidence_gap_assertion_ids": [],
+          "recipient": "contracting_authority",
+          "reason": "The retained tender text does not establish lot applicability.",
+          "requested_information": "An authoritative clarification of the condition's lot scope.",
+          "requested_evidence": [
+            "Published clarification or other authoritative tender record"
+          ],
+          "answer_status": "open",
+          "created_at": "2026-12-02T12:00:03.479399Z",
+          "category": "tender_clarification_question",
+          "source_excerpt_ids": [
+            "EX-EVAL-10-CRIT"
+          ]
+        }
+      ],
+      "extra_question_target_links": 0,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": "upcoming_date_only",
+      "deadline_actual": "upcoming_date_only"
+    },
+    {
+      "case_id": "SYN-EVAL-11",
+      "execution_status": "completed",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-11-SCOPE#0",
+          "expected_status": "supported_match",
+          "actual_statuses": [
+            "insufficient_evidence"
+          ],
+          "correct": false,
+          "label_rationale": "Database-backed web application maintenance is documented; the source states no reference, certification, or quantified delivery threshold."
+        }
+      ],
+      "question_scores": [],
+      "actual_questions": [],
+      "extra_question_target_links": 0,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    },
+    {
+      "case_id": "SYN-EVAL-12",
+      "execution_status": "error",
+      "finding_scores": [
+        {
+          "target": "EX-EVAL-12-CRIT-A#0",
+          "expected_status": "insufficient_evidence",
+          "actual_statuses": [],
+          "correct": false,
+          "label_rationale": "System integration is asserted only at the self-reported evidence level while the source requests documented delivery experience."
+        },
+        {
+          "target": "EX-EVAL-12-CRIT-B#0",
+          "policy": "must_not_be_mandatory_or_confirmed_gap",
+          "actual_mandatory": [],
+          "actual_statuses": [],
+          "correct": true
+        }
+      ],
+      "question_scores": [
+        {
+          "category": "company_question",
+          "recipient": "company_representative",
+          "target": "EX-EVAL-12-CRIT-A#0",
+          "correct": false
+        }
+      ],
+      "actual_questions": [],
+      "extra_question_target_links": 0,
+      "forbidden_requirement_topic_count": 0,
+      "deadline_expected": null,
+      "deadline_actual": "unknown"
+    }
+  ],
+  "limitations": [
+    "This is a 12-case synthetic model-component evaluation, not a real-tender benchmark.",
+    "Expected labels were frozen before execution and were not used by the model or traces.",
+    "Status agreement does not replace manual review of coverage, evidence adequacy, unsupported details, and question relevance."
+  ]
+}

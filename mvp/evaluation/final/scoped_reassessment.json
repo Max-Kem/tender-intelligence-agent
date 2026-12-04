@@ -1,0 +1,1045 @@
+{
+  "status": "completed",
+  "case_id": "SYN-F12-12",
+  "question_id": "Q-244BFC24459038",
+  "question_category": "company_question",
+  "response": {
+    "response_id": "RESP-9891C75966DF13",
+    "question_id": "Q-244BFC24459038",
+    "response_text": "Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.",
+    "responder_role": "synthetic company representative",
+    "recorded_at": "2026-12-04T00:32:16.964193Z",
+    "provenance": {
+      "source_kind": "user_response",
+      "source_id": "RESP-9891C75966DF13",
+      "locator": null,
+      "recorded_at": "2026-12-04T00:32:16.964193Z"
+    },
+    "evidence_record_id": "EVID-RESP-A281ECAD71FF89",
+    "synthetic": true,
+    "evidence_level": "self_reported"
+  },
+  "response_evidence_level": "self_reported",
+  "result": {
+    "execution_status": "completed",
+    "workflow_version": "round2-mvp-qualification-0.1",
+    "tender_id": "TENDER-SYN-F12-12",
+    "notice_id": "SYN-F12-NOTICE-12",
+    "company_knowledge_identity": {
+      "version": "v1",
+      "source_filename": "synthetic_company_knowledge.json",
+      "fingerprint_sha256": "e5fa56226eff105c5cd0540239a7869ce956e8bc3ae7733a106ed7dbe99f5748"
+    },
+    "assessment_identity": "3551df130a21ddd5f7cebce5ec3d2e698ca92f09e16ca4fe604d589b42f349eb",
+    "requested_model": "gpt-6-luna",
+    "assessment_reference_date": "2026-12-04",
+    "deadline_assessment": "unknown",
+    "extracted_requirements": [
+      {
+        "kind": "service_scope",
+        "source_quotes": [
+          {
+            "source_excerpt_id": "EX-F12-12-A",
+            "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+          }
+        ],
+        "lot_status": "notice_level",
+        "lot_id": null,
+        "mandatory": true,
+        "constraints": [],
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "statement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+        "lot_note": "Synthetic procedure-level service delivery scope."
+      },
+      {
+        "kind": "eligibility",
+        "source_quotes": [
+          {
+            "source_excerpt_id": "EX-F12-12-B",
+            "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+          }
+        ],
+        "lot_status": "notice_level",
+        "lot_id": null,
+        "mandatory": true,
+        "constraints": [
+          {
+            "source_excerpt_id": "EX-F12-12-B",
+            "source_quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "operator": "at_least",
+            "value": 8000000,
+            "unit": "EUR annual revenue"
+          }
+        ],
+        "requirement_id": "REQ-4CF8B5C250B9F3",
+        "statement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+        "lot_note": "Synthetic procedure-level financial criterion."
+      }
+    ],
+    "extraction_diagnostics": [
+      {
+        "invariant_id": "EXTRACTION_CONSTRAINT_UNRESOLVED",
+        "field_path": "requirements[0].constraints[0]",
+        "detail": "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+        "cause_invariant_id": "EXTRACTION_CONSTRAINT_OPERATOR_SOURCE",
+        "source_excerpt_id": "EX-F12-12-A",
+        "source_unit_id": null,
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "blocks_supported_conclusion": true,
+        "candidate_operator": "equals",
+        "candidate_value_type": "int",
+        "candidate_unit_present": true,
+        "candidate_value": "3"
+      }
+    ],
+    "semantic_normalizations": [
+      {
+        "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+        "requirement_id": "REQ-4CF8B5C250B9F3",
+        "field_path": "assessments[1].relevant_assertion_ids",
+        "added_relevant_assertion_ids": [
+          "ASSERT-ANNUAL-REVENUE"
+        ],
+        "added_unresolved_company_assertion_ids": [],
+        "removed_company_assertion_ids": [],
+        "removed_reference_project_ids": [],
+        "removed_evidence_ids": [],
+        "added_comparable_reference_project_ids": [],
+        "added_supporting_reference_project_ids": [],
+        "added_service_reference_candidate_ids": [],
+        "previous_value": null,
+        "normalized_value": null,
+        "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+      },
+      {
+        "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "field_path": "assessments[0].relevant_assertion_ids",
+        "added_relevant_assertion_ids": [
+          "ASSERTRESP-A281ECAD71FF89"
+        ],
+        "added_unresolved_company_assertion_ids": [],
+        "removed_company_assertion_ids": [],
+        "removed_reference_project_ids": [],
+        "removed_evidence_ids": [],
+        "added_comparable_reference_project_ids": [],
+        "added_supporting_reference_project_ids": [],
+        "added_service_reference_candidate_ids": [],
+        "previous_value": null,
+        "normalized_value": null,
+        "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+      },
+      {
+        "invariant_id": "SEMANTIC_UNRESOLVED_ASSERTIONS_INCLUDED",
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "field_path": "assessments[0].relevant_assertion_ids",
+        "added_relevant_assertion_ids": [
+          "ASSERT-SERVICE-CAPACITY"
+        ],
+        "added_unresolved_company_assertion_ids": [],
+        "removed_company_assertion_ids": [],
+        "removed_reference_project_ids": [],
+        "removed_evidence_ids": [],
+        "added_comparable_reference_project_ids": [],
+        "added_supporting_reference_project_ids": [],
+        "added_service_reference_candidate_ids": [],
+        "previous_value": null,
+        "normalized_value": null,
+        "detail": "Validated unresolved assertion IDs were included in the relevant set; their unresolved state was preserved."
+      }
+    ],
+    "semantic_recovery_attempted": false,
+    "semantic_recovery_succeeded": null,
+    "semantic_recovery_diagnostics": [],
+    "findings": [
+      {
+        "finding_id": "FIND-5CF0C1C9525018",
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "requirement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+        "requirement_kind": "service_scope",
+        "lot_applicability": {
+          "status": "notice_level",
+          "lot_id": null,
+          "note": "Synthetic procedure-level service delivery scope."
+        },
+        "status": "insufficient_evidence",
+        "conditional_company_status": null,
+        "rationale": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: direct. Delivery capability: insufficient_evidence. Company assertion ASSERTRESP-A281ECAD71FF89: Self-reported response concerning service.quantified_scope_capacity: Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet. Information state: present; stated value Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.; evidence level: self_reported; linked evidence: EVID-RESP-A281ECAD71FF89. Evidence record EVID-RESP-A281ECAD71FF89: Response to Q-244BFC24459038; level self_reported. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+        "service_relevance": "direct",
+        "delivery_capability": "insufficient_evidence",
+        "source_excerpt_ids": [
+          "EX-F12-12-A"
+        ],
+        "source_quotes": [
+          {
+            "source_excerpt_id": "EX-F12-12-A",
+            "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+          }
+        ],
+        "company_assertion_ids": [
+          "ASSERTRESP-A281ECAD71FF89",
+          "ASSERT-SERVICE-CAPACITY"
+        ],
+        "linked_evidence_ids": [
+          "EVID-RESP-A281ECAD71FF89"
+        ],
+        "supporting_evidence_ids": [
+          "EVID-RESP-A281ECAD71FF89"
+        ],
+        "evidence_ids": [
+          "EVID-RESP-A281ECAD71FF89"
+        ],
+        "reference_project_ids": [],
+        "service_reference_candidate_ids": [],
+        "concurrent_gap_assertion_ids": [
+          "ASSERT-SERVICE-CAPACITY"
+        ],
+        "deterministic_checks": [],
+        "unresolved_items": [
+          "No documented company record currently quantifies delivery capacity for multi-application service scopes."
+        ],
+        "human_review_required": true
+      },
+      {
+        "finding_id": "FIND-A32DF6C9CD7077",
+        "requirement_id": "REQ-4CF8B5C250B9F3",
+        "requirement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+        "requirement_kind": "eligibility",
+        "lot_applicability": {
+          "status": "notice_level",
+          "lot_id": null,
+          "note": "Synthetic procedure-level financial criterion."
+        },
+        "status": "supported_match",
+        "conditional_company_status": null,
+        "rationale": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+        "service_relevance": "not_applicable",
+        "delivery_capability": "supported",
+        "source_excerpt_ids": [
+          "EX-F12-12-B"
+        ],
+        "source_quotes": [
+          {
+            "source_excerpt_id": "EX-F12-12-B",
+            "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+          }
+        ],
+        "company_assertion_ids": [
+          "ASSERT-ANNUAL-REVENUE"
+        ],
+        "linked_evidence_ids": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "supporting_evidence_ids": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "evidence_ids": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "reference_project_ids": [],
+        "service_reference_candidate_ids": [],
+        "concurrent_gap_assertion_ids": [],
+        "deterministic_checks": [
+          {
+            "constraint_id": "CON-3837D8C5297637",
+            "outcome": "supported",
+            "rationale": "The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification.",
+            "company_assertion_ids": [
+              "ASSERT-ANNUAL-REVENUE"
+            ],
+            "evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "reference_project_ids": [],
+            "observed_value": "9200000",
+            "required_value": "at_least 8000000 EUR annual revenue"
+          }
+        ],
+        "unresolved_items": [],
+        "human_review_required": true
+      }
+    ],
+    "model_calls": [
+      {
+        "stage": "semantic_assessment",
+        "requested_model": "gpt-6-luna",
+        "returned_model": "gpt-6-luna",
+        "elapsed_ms": 2469.89,
+        "input_tokens": 2706,
+        "output_tokens": 349,
+        "cached_input_tokens": 0,
+        "reasoning_tokens": 236,
+        "estimated_cost_usd": 0.0004451,
+        "request_attempted": true,
+        "success": true
+      }
+    ],
+    "limitations": [
+      "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+      "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+      "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+      "An incomplete reference inventory cannot establish absence of qualifying projects.",
+      "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+      "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact."
+    ],
+    "human_review_required": true,
+    "error": null
+  },
+  "comparison": {
+    "status": "completed",
+    "response_id": "RESP-9891C75966DF13",
+    "changed_assertion_ids": [
+      "ASSERTRESP-A281ECAD71FF89"
+    ],
+    "findings": [
+      {
+        "requirement_id": "REQ-4CF8B5C250B9F3",
+        "affected_by_response": false,
+        "dependency_basis": "No dependency found; prior finding preserved.",
+        "status_before": "supported_match",
+        "status_after": "supported_match",
+        "rationale_before": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+        "linked_evidence_ids_before": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "linked_evidence_ids_after": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "supporting_evidence_ids_before": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "supporting_evidence_ids_after": [
+          "EVID-FINANCIAL-SUMMARY"
+        ],
+        "source_excerpt_ids_before": [
+          "EX-F12-12-B"
+        ],
+        "source_excerpt_ids_after": [
+          "EX-F12-12-B"
+        ],
+        "linked_evidence_levels_before": [
+          "documented"
+        ],
+        "linked_evidence_levels_after": [
+          "documented"
+        ],
+        "rationale_after": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required."
+      },
+      {
+        "requirement_id": "REQ-16B3E5EB566DF2",
+        "affected_by_response": true,
+        "dependency_basis": "Directly linked to the answered question.",
+        "status_before": "insufficient_evidence",
+        "status_after": "insufficient_evidence",
+        "rationale_before": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: partial. Delivery capability: insufficient_evidence. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact. No linked company evidence was identified for this requirement. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+        "linked_evidence_ids_before": [],
+        "linked_evidence_ids_after": [
+          "EVID-RESP-A281ECAD71FF89"
+        ],
+        "supporting_evidence_ids_before": [],
+        "supporting_evidence_ids_after": [
+          "EVID-RESP-A281ECAD71FF89"
+        ],
+        "source_excerpt_ids_before": [
+          "EX-F12-12-A"
+        ],
+        "source_excerpt_ids_after": [
+          "EX-F12-12-A"
+        ],
+        "linked_evidence_levels_before": [],
+        "linked_evidence_levels_after": [
+          "self_reported"
+        ],
+        "rationale_after": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: direct. Delivery capability: insufficient_evidence. Company assertion ASSERTRESP-A281ECAD71FF89: Self-reported response concerning service.quantified_scope_capacity: Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet. Information state: present; stated value Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.; evidence level: self_reported; linked evidence: EVID-RESP-A281ECAD71FF89. Evidence record EVID-RESP-A281ECAD71FF89: Response to Q-244BFC24459038; level self_reported. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required."
+      }
+    ],
+    "open_question_ids": [
+      "Q-244BFC24459038"
+    ],
+    "review_path": "clarification_required"
+  },
+  "revision_history": [
+    {
+      "revision_id": "REV-702BE420C42D47",
+      "revision_number": 1,
+      "created_at": "2026-12-04T00:32:16.961829Z",
+      "reason": "Initial qualification assessment.",
+      "response_ids": [],
+      "findings": [
+        {
+          "finding_id": "SFIND-68F7BB00ECA1CD",
+          "requirement_id": "REQ-16B3E5EB566DF2",
+          "status": "insufficient_evidence",
+          "lot_applicability": {
+            "status": "notice_level",
+            "lot_id": null,
+            "note": "Synthetic procedure-level service delivery scope."
+          },
+          "conditional_company_status": null,
+          "rationale": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: partial. Delivery capability: insufficient_evidence. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact. No linked company evidence was identified for this requirement. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+          "company_assertion_ids": [
+            "ASSERT-SERVICE-CAPACITY"
+          ],
+          "linked_evidence_ids": [],
+          "supporting_evidence_ids": [],
+          "evidence_ids": [],
+          "source_excerpt_ids": [
+            "EX-F12-12-A"
+          ],
+          "unresolved_items": [
+            "No documented company record currently quantifies delivery capacity for multi-application service scopes.",
+            "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+            "No linked company evidence was identified for this requirement."
+          ]
+        },
+        {
+          "finding_id": "SFIND-4A724147C003CF",
+          "requirement_id": "REQ-4CF8B5C250B9F3",
+          "status": "supported_match",
+          "lot_applicability": {
+            "status": "notice_level",
+            "lot_id": null,
+            "note": "Synthetic procedure-level financial criterion."
+          },
+          "conditional_company_status": null,
+          "rationale": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+          "company_assertion_ids": [
+            "ASSERT-ANNUAL-REVENUE"
+          ],
+          "linked_evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "supporting_evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "source_excerpt_ids": [
+            "EX-F12-12-B"
+          ],
+          "unresolved_items": []
+        }
+      ],
+      "result_snapshot": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-F12-12",
+        "notice_id": "SYN-F12-NOTICE-12",
+        "company_knowledge_identity": {
+          "version": "v1",
+          "source_filename": "synthetic_company_knowledge.json",
+          "fingerprint_sha256": "e5fa56226eff105c5cd0540239a7869ce956e8bc3ae7733a106ed7dbe99f5748"
+        },
+        "assessment_identity": "3551df130a21ddd5f7cebce5ec3d2e698ca92f09e16ca4fe604d589b42f349eb",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-04",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-A",
+                "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+                "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+              }
+            ],
+            "lot_status": "notice_level",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "statement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "lot_note": "Synthetic procedure-level service delivery scope."
+          },
+          {
+            "kind": "eligibility",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+              }
+            ],
+            "lot_status": "notice_level",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "source_quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "operator": "at_least",
+                "value": 8000000,
+                "unit": "EUR annual revenue"
+              }
+            ],
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "statement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "lot_note": "Synthetic procedure-level financial criterion."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_CONSTRAINT_UNRESOLVED",
+            "field_path": "requirements[0].constraints[0]",
+            "detail": "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+            "cause_invariant_id": "EXTRACTION_CONSTRAINT_OPERATOR_SOURCE",
+            "source_excerpt_id": "EX-F12-12-A",
+            "source_unit_id": null,
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": "equals",
+            "candidate_value_type": "int",
+            "candidate_unit_present": true,
+            "candidate_value": "3"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_UNRESOLVED_ASSERTIONS_INCLUDED",
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "added_unresolved_company_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "added_service_reference_candidate_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Validated unresolved assertion IDs were included in the relevant set; their unresolved state was preserved."
+          },
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "field_path": "assessments[1].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ANNUAL-REVENUE"
+            ],
+            "added_unresolved_company_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "added_service_reference_candidate_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          }
+        ],
+        "semantic_recovery_attempted": false,
+        "semantic_recovery_succeeded": null,
+        "semantic_recovery_diagnostics": [],
+        "findings": [
+          {
+            "finding_id": "FIND-5CF0C1C9525018",
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "requirement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "requirement_kind": "service_scope",
+            "lot_applicability": {
+              "status": "notice_level",
+              "lot_id": null,
+              "note": "Synthetic procedure-level service delivery scope."
+            },
+            "status": "insufficient_evidence",
+            "conditional_company_status": null,
+            "rationale": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: partial. Delivery capability: insufficient_evidence. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact. No linked company evidence was identified for this requirement. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+            "service_relevance": "partial",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-F12-12-A"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-A",
+                "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+                "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "linked_evidence_ids": [],
+            "supporting_evidence_ids": [],
+            "evidence_ids": [],
+            "reference_project_ids": [],
+            "service_reference_candidate_ids": [],
+            "concurrent_gap_assertion_ids": [
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "No documented company record currently quantifies delivery capacity for multi-application service scopes.",
+              "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+              "No linked company evidence was identified for this requirement."
+            ],
+            "human_review_required": true
+          },
+          {
+            "finding_id": "FIND-A32DF6C9CD7077",
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "requirement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "requirement_kind": "eligibility",
+            "lot_applicability": {
+              "status": "notice_level",
+              "lot_id": null,
+              "note": "Synthetic procedure-level financial criterion."
+            },
+            "status": "supported_match",
+            "conditional_company_status": null,
+            "rationale": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "supported",
+            "source_excerpt_ids": [
+              "EX-F12-12-B"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-ANNUAL-REVENUE"
+            ],
+            "linked_evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "reference_project_ids": [],
+            "service_reference_candidate_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-3837D8C5297637",
+                "outcome": "supported",
+                "rationale": "The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification.",
+                "company_assertion_ids": [
+                  "ASSERT-ANNUAL-REVENUE"
+                ],
+                "evidence_ids": [
+                  "EVID-FINANCIAL-SUMMARY"
+                ],
+                "reference_project_ids": [],
+                "observed_value": "9200000",
+                "required_value": "at_least 8000000 EUR annual revenue"
+              }
+            ],
+            "unresolved_items": [],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "requirement_extraction",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 3528.02,
+            "input_tokens": 1643,
+            "output_tokens": 430,
+            "cached_input_tokens": 1094,
+            "reasoning_tokens": 185,
+            "estimated_cost_usd": 0.0003793,
+            "request_attempted": true,
+            "success": true
+          },
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2786.62,
+            "input_tokens": 3417,
+            "output_tokens": 342,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 171,
+            "estimated_cost_usd": 0.0005127,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact."
+        ],
+        "human_review_required": true,
+        "error": null
+      }
+    },
+    {
+      "revision_id": "REV-254B7262B42CB4",
+      "revision_number": 2,
+      "created_at": "2026-12-04T00:32:16.964193Z",
+      "reason": "Reassessed 1 of 2 requirements after response RESP-9891C75966DF13; stored normalized requirements were reused.",
+      "response_ids": [
+        "RESP-9891C75966DF13"
+      ],
+      "findings": [
+        {
+          "finding_id": "SFIND-021E376F30E50C",
+          "requirement_id": "REQ-16B3E5EB566DF2",
+          "status": "insufficient_evidence",
+          "lot_applicability": {
+            "status": "notice_level",
+            "lot_id": null,
+            "note": "Synthetic procedure-level service delivery scope."
+          },
+          "conditional_company_status": null,
+          "rationale": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: direct. Delivery capability: insufficient_evidence. Company assertion ASSERTRESP-A281ECAD71FF89: Self-reported response concerning service.quantified_scope_capacity: Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet. Information state: present; stated value Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.; evidence level: self_reported; linked evidence: EVID-RESP-A281ECAD71FF89. Evidence record EVID-RESP-A281ECAD71FF89: Response to Q-244BFC24459038; level self_reported. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+          "company_assertion_ids": [
+            "ASSERTRESP-A281ECAD71FF89",
+            "ASSERT-SERVICE-CAPACITY"
+          ],
+          "linked_evidence_ids": [
+            "EVID-RESP-A281ECAD71FF89"
+          ],
+          "supporting_evidence_ids": [
+            "EVID-RESP-A281ECAD71FF89"
+          ],
+          "evidence_ids": [
+            "EVID-RESP-A281ECAD71FF89"
+          ],
+          "source_excerpt_ids": [
+            "EX-F12-12-A"
+          ],
+          "unresolved_items": [
+            "No documented company record currently quantifies delivery capacity for multi-application service scopes."
+          ]
+        },
+        {
+          "finding_id": "SFIND-3C05975C2E3A33",
+          "requirement_id": "REQ-4CF8B5C250B9F3",
+          "status": "supported_match",
+          "lot_applicability": {
+            "status": "notice_level",
+            "lot_id": null,
+            "note": "Synthetic procedure-level financial criterion."
+          },
+          "conditional_company_status": null,
+          "rationale": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+          "company_assertion_ids": [
+            "ASSERT-ANNUAL-REVENUE"
+          ],
+          "linked_evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "supporting_evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "evidence_ids": [
+            "EVID-FINANCIAL-SUMMARY"
+          ],
+          "source_excerpt_ids": [
+            "EX-F12-12-B"
+          ],
+          "unresolved_items": []
+        }
+      ],
+      "result_snapshot": {
+        "execution_status": "completed",
+        "workflow_version": "round2-mvp-qualification-0.1",
+        "tender_id": "TENDER-SYN-F12-12",
+        "notice_id": "SYN-F12-NOTICE-12",
+        "company_knowledge_identity": {
+          "version": "v1",
+          "source_filename": "synthetic_company_knowledge.json",
+          "fingerprint_sha256": "e5fa56226eff105c5cd0540239a7869ce956e8bc3ae7733a106ed7dbe99f5748"
+        },
+        "assessment_identity": "3551df130a21ddd5f7cebce5ec3d2e698ca92f09e16ca4fe604d589b42f349eb",
+        "requested_model": "gpt-6-luna",
+        "assessment_reference_date": "2026-12-04",
+        "deadline_assessment": "unknown",
+        "extracted_requirements": [
+          {
+            "kind": "service_scope",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-A",
+                "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+                "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+              }
+            ],
+            "lot_status": "notice_level",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [],
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "statement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "lot_note": "Synthetic procedure-level service delivery scope."
+          },
+          {
+            "kind": "eligibility",
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+              }
+            ],
+            "lot_status": "notice_level",
+            "lot_id": null,
+            "mandatory": true,
+            "constraints": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "source_quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "operator": "at_least",
+                "value": 8000000,
+                "unit": "EUR annual revenue"
+              }
+            ],
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "statement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "lot_note": "Synthetic procedure-level financial criterion."
+          }
+        ],
+        "extraction_diagnostics": [
+          {
+            "invariant_id": "EXTRACTION_CONSTRAINT_UNRESOLVED",
+            "field_path": "requirements[0].constraints[0]",
+            "detail": "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact.",
+            "cause_invariant_id": "EXTRACTION_CONSTRAINT_OPERATOR_SOURCE",
+            "source_excerpt_id": "EX-F12-12-A",
+            "source_unit_id": null,
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "blocks_supported_conclusion": true,
+            "candidate_operator": "equals",
+            "candidate_value_type": "int",
+            "candidate_unit_present": true,
+            "candidate_value": "3"
+          }
+        ],
+        "semantic_normalizations": [
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "field_path": "assessments[1].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-ANNUAL-REVENUE"
+            ],
+            "added_unresolved_company_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "added_service_reference_candidate_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          },
+          {
+            "invariant_id": "SEMANTIC_RELEVANT_ASSERTIONS_DERIVED",
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERTRESP-A281ECAD71FF89"
+            ],
+            "added_unresolved_company_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "added_service_reference_candidate_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Relevant assertion IDs were derived from the model's validated supporting assertion selections."
+          },
+          {
+            "invariant_id": "SEMANTIC_UNRESOLVED_ASSERTIONS_INCLUDED",
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "field_path": "assessments[0].relevant_assertion_ids",
+            "added_relevant_assertion_ids": [
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "added_unresolved_company_assertion_ids": [],
+            "removed_company_assertion_ids": [],
+            "removed_reference_project_ids": [],
+            "removed_evidence_ids": [],
+            "added_comparable_reference_project_ids": [],
+            "added_supporting_reference_project_ids": [],
+            "added_service_reference_candidate_ids": [],
+            "previous_value": null,
+            "normalized_value": null,
+            "detail": "Validated unresolved assertion IDs were included in the relevant set; their unresolved state was preserved."
+          }
+        ],
+        "semantic_recovery_attempted": false,
+        "semantic_recovery_succeeded": null,
+        "semantic_recovery_diagnostics": [],
+        "findings": [
+          {
+            "finding_id": "FIND-5CF0C1C9525018",
+            "requirement_id": "REQ-16B3E5EB566DF2",
+            "requirement": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+            "requirement_kind": "service_scope",
+            "lot_applicability": {
+              "status": "notice_level",
+              "lot_id": null,
+              "note": "Synthetic procedure-level service delivery scope."
+            },
+            "status": "insufficient_evidence",
+            "conditional_company_status": null,
+            "rationale": "Source requirement: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Validated source excerpt EX-F12-12-A: The supplier must allocate staff across all three application workstreams under a documented staffing schedule. Service relevance: direct. Delivery capability: insufficient_evidence. Company assertion ASSERTRESP-A281ECAD71FF89: Self-reported response concerning service.quantified_scope_capacity: Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet. Information state: present; stated value Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.; evidence level: self_reported; linked evidence: EVID-RESP-A281ECAD71FF89. Evidence record EVID-RESP-A281ECAD71FF89: Response to Q-244BFC24459038; level self_reported. Company assertion ASSERT-SERVICE-CAPACITY: No documented company record currently quantifies delivery capacity for multi-application service scopes. Information state: missing; evidence level: not_provided; linked evidence: none. Service relevance and proven delivery capability are separate assessments; relevance alone does not establish capacity. Open evidence or scope questions: No documented company record currently quantifies delivery capacity for multi-application service scopes. Status: insufficient_evidence. The evidence is incomplete; missing information is not treated as evidence of absence. Human review is required.",
+            "service_relevance": "direct",
+            "delivery_capability": "insufficient_evidence",
+            "source_excerpt_ids": [
+              "EX-F12-12-A"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-A",
+                "quote": "The supplier must allocate staff across all three application workstreams under a documented staffing schedule.",
+                "source_unit_id": "UNIT-2637f4b7a0d9cc3b90e372ae"
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERTRESP-A281ECAD71FF89",
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "linked_evidence_ids": [
+              "EVID-RESP-A281ECAD71FF89"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-RESP-A281ECAD71FF89"
+            ],
+            "evidence_ids": [
+              "EVID-RESP-A281ECAD71FF89"
+            ],
+            "reference_project_ids": [],
+            "service_reference_candidate_ids": [],
+            "concurrent_gap_assertion_ids": [
+              "ASSERT-SERVICE-CAPACITY"
+            ],
+            "deterministic_checks": [],
+            "unresolved_items": [
+              "No documented company record currently quantifies delivery capacity for multi-application service scopes."
+            ],
+            "human_review_required": true
+          },
+          {
+            "finding_id": "FIND-A32DF6C9CD7077",
+            "requirement_id": "REQ-4CF8B5C250B9F3",
+            "requirement": "The bidder must have annual revenue of at least EUR 8,000,000.",
+            "requirement_kind": "eligibility",
+            "lot_applicability": {
+              "status": "notice_level",
+              "lot_id": null,
+              "note": "Synthetic procedure-level financial criterion."
+            },
+            "status": "supported_match",
+            "conditional_company_status": null,
+            "rationale": "Source requirement: The bidder must have annual revenue of at least EUR 8,000,000. Validated source excerpt EX-F12-12-B: The bidder must have annual revenue of at least EUR 8,000,000. Service relevance: not_applicable. Delivery capability: supported. Company assertion ASSERT-ANNUAL-REVENUE: The synthetic annual revenue assumption is EUR 9.2 million. Information state: present; stated value 9200000; evidence level: documented; linked evidence: EVID-FINANCIAL-SUMMARY. Evidence record EVID-FINANCIAL-SUMMARY: Synthetic financial summary; level documented. Deterministic check (supported): The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification. Status: supported_match. The cited information supports the assessed requirement aspect, subject to human verification. Human review is required.",
+            "service_relevance": "not_applicable",
+            "delivery_capability": "supported",
+            "source_excerpt_ids": [
+              "EX-F12-12-B"
+            ],
+            "source_quotes": [
+              {
+                "source_excerpt_id": "EX-F12-12-B",
+                "quote": "The bidder must have annual revenue of at least EUR 8,000,000.",
+                "source_unit_id": "UNIT-cfe03e3ea344c96678e5f5ef"
+              }
+            ],
+            "company_assertion_ids": [
+              "ASSERT-ANNUAL-REVENUE"
+            ],
+            "linked_evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "supporting_evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "evidence_ids": [
+              "EVID-FINANCIAL-SUMMARY"
+            ],
+            "reference_project_ids": [],
+            "service_reference_candidate_ids": [],
+            "concurrent_gap_assertion_ids": [],
+            "deterministic_checks": [
+              {
+                "constraint_id": "CON-3837D8C5297637",
+                "outcome": "supported",
+                "rationale": "The documented company value meets this explicitly quoted constraint. This is not a legal or eligibility certification.",
+                "company_assertion_ids": [
+                  "ASSERT-ANNUAL-REVENUE"
+                ],
+                "evidence_ids": [
+                  "EVID-FINANCIAL-SUMMARY"
+                ],
+                "reference_project_ids": [],
+                "observed_value": "9200000",
+                "required_value": "at_least 8000000 EUR annual revenue"
+              }
+            ],
+            "unresolved_items": [],
+            "human_review_required": true
+          }
+        ],
+        "model_calls": [
+          {
+            "stage": "semantic_assessment",
+            "requested_model": "gpt-6-luna",
+            "returned_model": "gpt-6-luna",
+            "elapsed_ms": 2469.89,
+            "input_tokens": 2706,
+            "output_tokens": 349,
+            "cached_input_tokens": 0,
+            "reasoning_tokens": 236,
+            "estimated_cost_usd": 0.0004451,
+            "request_attempted": true,
+            "success": true
+          }
+        ],
+        "limitations": [
+          "The synthetic fixture does not contain a complete tender dossier or linked tender documents.",
+          "LLM extraction and semantic relevance are not proof of source completeness or factual truth.",
+          "Reference comparability, document authenticity, legal meaning, and formal eligibility require human review.",
+          "An incomplete reference inventory cannot establish absence of qualifying projects.",
+          "No aggregate eligibility score or autonomous bid/no-bid decision is produced.",
+          "A source-linked constraint candidate could not be interpreted safely and was not used as a deterministic fact."
+        ],
+        "human_review_required": true,
+        "error": null
+      }
+    }
+  ],
+  "model_call_metrics": [
+    {
+      "stage": "semantic_assessment",
+      "requested_model": "gpt-6-luna",
+      "returned_model": "gpt-6-luna",
+      "elapsed_ms": 2469.89,
+      "input_tokens": 2706,
+      "output_tokens": 349,
+      "cached_input_tokens": 0,
+      "reasoning_tokens": 236,
+      "estimated_cost_usd": 0.0004451,
+      "request_attempted": true,
+      "success": true
+    }
+  ],
+  "normalized_requirements_reused": true,
+  "reextraction_performed": false
+}

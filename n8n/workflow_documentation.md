@@ -50,17 +50,17 @@ Three types of information must be kept separate:
 - **Precomputed deterministic information:** the fixture and preparation process supply source provenance, the date-only deadline and its relation to the 2026-11-27 snapshot, and unresolved reference-threshold checks. These are not model judgments.
 - **Semantic model assessment:** the model compares the supplied text and profile. Its judgments remain unverified suggestions for a human.
 
-The provided `n8n/execution_output.json` records a successful execution with status `assessment_ready_for_human_review` and findings for R1–R5. In that run, R1 was `supported_match`; R2–R5 were `insufficient_evidence`. The output requires human review. Its model metadata is empty and it contains no captured token usage or cost, so execution cost cannot be reported. See the [execution screenshot](execution_screenshot.png).
+The retained execution output records status `assessment_ready_for_human_review` and findings for R1-R5. In that run, R1 was `supported_match`; R2-R5 were `insufficient_evidence`. The output requires human review. Model metadata is empty and no token usage or cost was captured, so execution cost cannot be reported. See the [execution output](execution_output.json) and [execution screenshot](execution_screenshot.png). The screenshot shows a generic Personal workspace label; no credentials are visible.
 
 During development, the original fixture omitted selection criteria because lot mapping was uncertain. The revised fixture retains three deduplicated criteria with provenance while explicitly leaving lot mapping unverified. In the single development case, GPT-4o-mini matched 3 of 5 expected status classifications and GPT-5-mini matched 5 of 5; GPT-5-mini was selected for this Round 1 POC. These results describe one case, not an independent benchmark, do not establish general model accuracy, and are distinct from the actual output classifications recorded above.
 
-## Known Implementation Limitations & Round 2 Improvements
+## Known Limitations and Future Improvements
 
-- The initial specification did not define who should receive follow-up questions. This was a specification gap, not a demonstrated model instruction-following failure. Round 2 should distinguish `company_questions` from `tender_clarification_questions`.
+- The initial specification did not define who should receive follow-up questions. This was a specification gap, not a demonstrated model instruction-following failure. A complete product should distinguish `company_questions` from `tender_clarification_questions`.
 - Link each question to the relevant requirement and identified information gap. Allow company answers to be added as evidence and support a subsequent reassessment.
 - Lot mapping remains unverified. The excerpt also does not establish whether the three applications require concurrent delivery; the workflow must not assume that they do.
 - Missing evidence must never automatically imply non-fulfilment. Keep unknowns and evidence gaps explicit for human review.
-- Structural JSON validation does not establish semantic correctness. Add semantic consistency checks in Round 2, such as checking that conclusions and questions are supported by cited requirements and identified gaps.
+- Structural JSON validation does not establish semantic correctness. A fuller implementation should add semantic consistency checks, such as checking that conclusions and questions are supported by cited requirements and identified gaps.
 - Improve model metadata and token-usage capture so the model identifier, available usage data and execution cost can be reviewed. The supplied execution output contains no usage or cost values; none are estimated here.
 
 ## Privacy and source limitations

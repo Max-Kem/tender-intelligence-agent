@@ -1,0 +1,66 @@
+{
+  "evidence_type": "frozen_synthetic_evaluation_manifest",
+  "frozen_at": "2026-12-02T11:58:56.374935+00:00",
+  "branch": "round2-dev",
+  "head": "99a5061839d7544a4b12d579333cc8a4e103325a",
+  "model_configuration": {
+    "model": "gpt-6-luna",
+    "reasoning_effort": "medium",
+    "store": false,
+    "automatic_retries": 0,
+    "external_tracing_default": false
+  },
+  "limits": {
+    "max_total_calls": 40,
+    "aggregate_budget_usd": 0.4,
+    "evaluation_cases": 12
+  },
+  "hashes": {
+    "test_cases.json": "4167236b3ddaa11ec838b7378882e1a345f404fca9b70af64a73887ffef1b393",
+    "expected_labels.json": "f51c814f65b82537077138fc74c927f12dec92ed113b7141fe92c0b08872bbb8",
+    "acceptance_criteria.json": "14b5afe16aa06f358960c3e1f2d2b71a975ea13425938d80b6ceff3a9d921347",
+    "implementation": {
+      "mvp/engine/__init__.py": "3863c41c7576dacd07de9c9ea14f42e7398b2ad4019fbf498e9b22fba3c89046",
+      "mvp/engine/diagnostics.py": "c4018bfa4409085ee59e8ac805181f8d64de1c4e8cb77b448b2bf6a04720f128",
+      "mvp/engine/graph.py": "bf75791b39414527685d2c6392fae8de0646a07bf3a4db360314a35e49c01460",
+      "mvp/engine/prompts.py": "b16c9936344bb7039fec8c74b4d484ae1b27e4de594c7ee91ffee56da2ab8d15",
+      "mvp/engine/provider.py": "7784bb8a56828bd217669328a27f374f900fca3fd95119b6dd7d7558e4864ad9",
+      "mvp/engine/replay.py": "edb6a7940440861b5b2e628b48f8752f1b7b0946d4ecc0f88510fea6f56d565b",
+      "mvp/engine/rules.py": "32840c04fc3f6932c6fd0756e89f5dfc69224afe000437f6826ce721d751f7c5",
+      "mvp/engine/schemas.py": "c33a394b5afd80ef1a2510061d25a3d560da438158332ad4c2d25168b98748a0",
+      "mvp/engine/semantic_context.py": "133951bd2b8bb1a4cd6a985ce48eec4c60a457e04ff93d8957302adbada3d702",
+      "mvp/engine/source_coverage.py": "c96a13081018bb4858acde2f79c0ec0ed89d865e7436dfdf0be1f272514a2f99",
+      "mvp/engine/source_units.py": "0f466f62d59f49efb2502a30c4165b2b17c923a4835be02ce0d9b70870572280",
+      "mvp/fixtures/synthetic_company_knowledge.json": "431d7b7465eb4f042f01b1fc474e197b6526b61f0afdc580f28af6ea84b7635c",
+      "mvp/loader.py": "345caf0402ee30019aad01f154ea7ee9b01a8efaf2426006b19d8e06a5ae61c5",
+      "mvp/models/__init__.py": "32297107e15f101db029593d8e3466dec12a336498bbf4dc94c34445084160aa",
+      "mvp/models/assessment.py": "b1013cecf1e394157828df2065f08e96108a4a62249fda254aa97cd4eea040f4",
+      "mvp/models/base.py": "097428f1d88b81d29801ee0bb88f51b392276bd357c71d9a1a0aea093b120ed4",
+      "mvp/models/company.py": "e561a5870087f637a091925dd13d69a3f0935790d69e328f78da54ac1a532bb3",
+      "mvp/models/tender.py": "0accc91c932b19f46119930f3c3ce78b5b78eae614eebbb2741df3558dea2912",
+      "mvp/models/workspace.py": "fa3f6904372fc2b6a4a096a7c9d0d6b8576df6309aecdbf1d2d94a318a37364b",
+      "mvp/session_service.py": "046f1bbee3d333e504a20c27ae4381e85db4f69ced067596de20864f76ff75a4",
+      "scripts/run_mvp_evaluation.py": "bab86625d4a0f1db1c297ba753f6b4a4495bc49b652d23279dcc7fe5f89655c8",
+      "tests/test_mvp_evaluation_fixture.py": "729584d565ff233da0d3d7c6ef5e3edde4774dd5febe3d0dea87b7a1d9abc688",
+      "tests/test_mvp_models.py": "0243444892c23d207bbe8e9ac51b7a4b6a6b9165f1ea83b87019abaa8e7d93d0",
+      "tests/test_qualification_engine.py": "d456105cec0ec319c2126ac2807baffafc273c2fe0de47815ed72f8b8c7cc94e",
+      "tests/test_r2_08b3_source_coverage.py": "f38d023f6da72353fbf08fb984be1b31ad7274f7ceec8d7942c7570d44785cc3",
+      "tests/test_r2_08b4_uncertainty.py": "6fe48e5b8c2733b0170c379712f3b0e9bbb4016d3c749ddff75c430736d627f1",
+      "tests/test_session_service.py": "0cb0589fd293c29b0558bbc68a1094df7f1f082c3589d72a2fc64724299b77fb",
+      "tests/test_source_unit_extraction.py": "2dcb46f8fed4123f919df3247fba69213bff1b7bb392fed0dd828e8d95c0849b",
+      "tests/test_streamlit_app.py": "5c7ca91d414f438e113730f752acbd383f03826529abb3cbfa88dd070a66d286",
+      "tests/test_ted_integration.py": "2b4a318eb36687c3c32df2b78c190cdb0704774779015c626b8184421f446c31",
+      "tests/test_ted_review_authorization.py": "2940a8fc1cbd13df4ff7473a6d7841aac6cdfa8b406cc3b1f202eab88884fe9a"
+    }
+  },
+  "preflight": {
+    "case_count": 12,
+    "unique_case_ids": true,
+    "all_workspaces_validate": true,
+    "all_source_units_parse": true,
+    "expected_status_count": 13,
+    "expected_question_link_count": 7,
+    "expected_labels_separate_from_model_payload": true,
+    "classification": "synthetic"
+  }
+}

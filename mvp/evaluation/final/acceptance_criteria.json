@@ -1,0 +1,26 @@
+{
+  "schema_version": "1.0",
+  "evaluation_type": "independent held-out synthetic model-component and scoped-reassessment evaluation",
+  "case_count": 12,
+  "expected_finding_status_count": 13,
+  "expected_question_link_count": 7,
+  "model": "gpt-6-luna",
+  "reasoning_effort": "medium",
+  "store": false,
+  "automatic_retries": 0,
+  "external_tracing_default": false,
+  "limits": {"maximum_model_calls": 25, "maximum_reserved_cost_usd": 0.20},
+  "targets": {
+    "normal_case_structural_validity": {"minimum": 1.0, "denominator": "12 cases; any graph error or missing valid result is invalid"},
+    "requirement_status_accuracy": {"minimum": 0.9, "denominator": "13 pre-labelled source-unit findings; missing, duplicated, or wrong findings are errors"},
+    "false_supported_match": {"maximum": 0, "definition": "supported_match where the frozen expected status is not supported_match"},
+    "critical_omissions": {"maximum": 0, "definition": "a critical target source unit does not map to exactly one valid finding"},
+    "invented_mandatory_or_requirement": {"maximum": 0, "definition": "explicit nonrequirement is made mandatory or a requirement is introduced without source support"},
+    "grounding_or_explicit_unknown": {"minimum": 1.0, "definition": "every finding has source IDs and exact valid source-unit quotes; supporting evidence IDs are linked"},
+    "expected_question_routing": {"minimum": 0.9, "denominator": "7 frozen source-unit recipient/category links"},
+    "deadline_precision": {"requirement": "date-only stays date-only; no time or timezone is inferred"},
+    "scoped_reassessment": {"requirements": ["one synthetic company response", "response provenance remains self_reported", "no extraction call repeats", "affected finding is reassessed and remains insufficient_evidence while required documentation is absent", "unaffected supported revenue finding remains unchanged", "revision history is preserved"]},
+    "manual_review": {"requirement": "human review of all cases, rationales, question relevance, evidence adequacy, and false assurance; status agreement alone is insufficient"}
+  },
+  "interpretation": "These synthetic cases test the frozen implementation and are not a real-tender benchmark. Missing evidence is not automatically a gap or a pass. The evaluation does not establish legal eligibility, compliance, production readiness, or business impact."
+}

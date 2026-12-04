@@ -1,0 +1,9 @@
+{
+  "scenario_id": "SYN-F12-12-REASSESS-01",
+  "case_id": "SYN-F12-12",
+  "question_source_excerpt_id": "EX-F12-12-A",
+  "synthetic_response": "Synthetic company response: we expect to allocate four engineers across the three workstreams, but no approved staffing schedule or allocation document is available yet.",
+  "response_is_synthetic": true,
+  "response_must_remain_self_reported": true,
+  "expected_labels_are_not_inputs": true
+}
